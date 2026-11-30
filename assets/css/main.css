@@ -1,3 +1,440 @@
+@font-face {
+  font-family: Chulapa;
+  src: url("../fonts/chulapa/Chulapa-Bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+.chulapa {
+  font-family: Chulapa, sans-serif;
+  font-weight: 700;
+  font-variant-ligatures: common-ligatures discretionary-ligatures;
+}
+
+/* Bootstrap's root defaults are unlayered. Keep these rules at :root specificity. */
+:root:where([data-bs-theme="light"]) {
+  --bs-control-checked-bg: var(--bs-primary-bg);
+--bs-control-active-bg: var(--bs-primary-bg);
+
+& :where(.switch) {
+  --bs-switch-checked-indicator-bg: var(--bs-primary-contrast);
+}
+
+& :where(.btn-outline) {
+  --bs-btn-border-color: var(--bs-theme-fg, var(--bs-fg-body));
+}
+
+& :where(:is(.btn-solid, .btn-outline):focus-visible) {
+  outline-color: var(--bs-theme-fg, var(--bs-fg-body));
+}
+
+& :where(.chulapa-navbar .nav-link:focus-visible) {
+  outline-color: currentColor;
+}
+
+@supports (color: contrast-color(white)) {
+  & :where(:is(.btn-solid, .btn-outline):hover) {
+    --bs-btn-hover-color: contrast-color(var(--bs-btn-hover-bg, var(--bs-bg-3)));
+  }
+
+  & :where(:is(.btn-solid, .btn-outline):is(:active, .active, .btn-check:has(input:checked))) {
+    --bs-btn-active-color: contrast-color(var(--bs-btn-active-bg, var(--bs-bg-3)));
+  }
+}
+
+      color-scheme: light;
+--chulapa-footer-bg: #0d1117;
+--chulapa-footer-link-hover-color: rgb(28.6274509804%, 53.4117647059%, 81.8039215686%);
+--bs-bg-body: #ffffff;
+--bs-fg-body: #24292f;
+--bs-fg-3: #6a788a;
+--bs-primary-base: #22272e;
+--bs-primary-fg: #22272e;
+--bs-link-color: #0969da;
+--bs-link-hover-color: #064691;
+--bs-secondary-base: #6c757d;
+--bs-success-base: #277f46;
+--bs-warning-base: #b45306;
+--bs-danger-base: #cf222e;
+--bs-info-base: #8250df;
+--gitdev-status-contrast: #ffffff;
+--gitdev-navbar-bg: var(--bs-primary-base);
+--gitdev-navbar-hover: #8b949e;
+
+--bs-body-font-family: Inter, Roboto, sans-serif;
+--chulapa-footer-color: #8b949e;
+--chulapa-footer-link-color: #58a6ff;
+--bs-heading-font-family: "Inter Tight", Roboto, sans-serif;
+--bs-heading-font-weight: 800;
+--bs-font-mono: "Roboto Mono", monospace;
+--bs-primary-bg: var(--bs-primary-base);
+--bs-primary-contrast: white;
+--bs-primary-fg-emphasis: var(--bs-fg-body);
+--bs-primary-focus-ring: var(--bs-link-color);
+--chulapa-skin-nav-bg: var(--gitdev-navbar-bg);
+--chulapa-skin-nav-fg: #ffffff;
+
+@supports (color: contrast-color(white)) {
+  --bs-primary-contrast: contrast-color(var(--bs-primary-bg));
+}
+
+
+
+--bs-secondary-bg: var(--bs-secondary-base);
+--bs-secondary-fg: color-mix(in srgb, var(--bs-secondary-base) 75%, var(--bs-fg-body));
+--bs-secondary-fg-emphasis: color-mix(in srgb, var(--bs-secondary-base) 50%, var(--bs-fg-body));
+--bs-secondary-bg-subtle: color-mix(in srgb, var(--bs-secondary-base) 15%, var(--bs-bg-body));
+--bs-secondary-bg-muted: color-mix(in srgb, var(--bs-secondary-base) 25%, var(--bs-bg-body));
+--bs-secondary-border: var(--bs-secondary-fg);
+--bs-secondary-focus-ring: var(--bs-secondary-fg);
+--bs-secondary-contrast: var(--gitdev-status-contrast);
+
+--bs-success-bg: var(--bs-success-base);
+--bs-success-fg: color-mix(in srgb, var(--bs-success-base) 75%, var(--bs-fg-body));
+--bs-success-fg-emphasis: color-mix(in srgb, var(--bs-success-base) 50%, var(--bs-fg-body));
+--bs-success-bg-subtle: color-mix(in srgb, var(--bs-success-base) 15%, var(--bs-bg-body));
+--bs-success-bg-muted: color-mix(in srgb, var(--bs-success-base) 25%, var(--bs-bg-body));
+--bs-success-border: var(--bs-success-fg);
+--bs-success-focus-ring: var(--bs-success-fg);
+--bs-success-contrast: var(--gitdev-status-contrast);
+
+--bs-warning-bg: var(--bs-warning-base);
+--bs-warning-fg: color-mix(in srgb, var(--bs-warning-base) 75%, var(--bs-fg-body));
+--bs-warning-fg-emphasis: color-mix(in srgb, var(--bs-warning-base) 50%, var(--bs-fg-body));
+--bs-warning-bg-subtle: color-mix(in srgb, var(--bs-warning-base) 15%, var(--bs-bg-body));
+--bs-warning-bg-muted: color-mix(in srgb, var(--bs-warning-base) 25%, var(--bs-bg-body));
+--bs-warning-border: var(--bs-warning-fg);
+--bs-warning-focus-ring: var(--bs-warning-fg);
+--bs-warning-contrast: var(--gitdev-status-contrast);
+
+--bs-danger-bg: var(--bs-danger-base);
+--bs-danger-fg: color-mix(in srgb, var(--bs-danger-base) 75%, var(--bs-fg-body));
+--bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 50%, var(--bs-fg-body));
+--bs-danger-bg-subtle: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-bg-body));
+--bs-danger-bg-muted: color-mix(in srgb, var(--bs-danger-base) 25%, var(--bs-bg-body));
+--bs-danger-border: var(--bs-danger-fg);
+--bs-danger-focus-ring: var(--bs-danger-fg);
+--bs-danger-contrast: var(--gitdev-status-contrast);
+
+--bs-info-bg: var(--bs-info-base);
+--bs-info-fg: color-mix(in srgb, var(--bs-info-base) 75%, var(--bs-fg-body));
+--bs-info-fg-emphasis: color-mix(in srgb, var(--bs-info-base) 50%, var(--bs-fg-body));
+--bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 15%, var(--bs-bg-body));
+--bs-info-bg-muted: color-mix(in srgb, var(--bs-info-base) 25%, var(--bs-bg-body));
+--bs-info-border: var(--bs-info-fg);
+--bs-info-focus-ring: var(--bs-info-fg);
+--bs-info-contrast: var(--gitdev-status-contrast);
+
+
+& :where(h1, h2, h3, h4, h5, h6) {
+  font-weight: var(--bs-heading-font-weight);
+}
+
+& time {
+  font-family: var(--bs-font-mono);
+  font-style: normal;
+}
+
+& blockquote {
+  padding: 0.25rem 0.5rem;
+  background-color: var(--bs-bg-body);
+  color: var(--bs-fg-body);
+  border-radius: 0;
+  border-inline-start: medium solid var(--bs-link-color);
+}
+
+& :where(.chulapa-navbar) {
+  --bs-bg-1: var(--gitdev-navbar-bg);
+  --bs-navbar-color: #ffffff;
+  --bs-navbar-hover-color: var(--gitdev-navbar-hover);
+  --bs-navbar-active-color: color-mix(in srgb, #ffffff 80%, var(--gitdev-navbar-bg));
+  --bs-navbar-disabled-color: color-mix(in srgb, #ffffff 20%, var(--gitdev-navbar-bg));
+  --bs-navbar-brand-color: #ffffff;
+  --bs-navbar-brand-hover-color: #ffffff;
+  font-family: "Inter Tight", Roboto, sans-serif;
+  font-weight: var(--bs-heading-font-weight);
+}
+
+& :where(.chulapa-navbar .drawer) {
+  --bs-drawer-bg: var(--gitdev-navbar-bg);
+  --bs-drawer-color: #ffffff;
+}
+
+& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
+  --bs-btn-color: #ffffff;
+  --bs-btn-hover-color: var(--gitdev-navbar-hover);
+  --bs-btn-close-color: #ffffff;
+}
+}
+    
+:root:where([data-bs-theme="dark"]) {
+  --bs-control-checked-bg: var(--bs-primary-bg);
+--bs-control-active-bg: var(--bs-primary-bg);
+
+& :where(.switch) {
+  --bs-switch-checked-indicator-bg: var(--bs-primary-contrast);
+}
+
+& :where(.btn-outline) {
+  --bs-btn-border-color: var(--bs-theme-fg, var(--bs-fg-body));
+}
+
+& :where(:is(.btn-solid, .btn-outline):focus-visible) {
+  outline-color: var(--bs-theme-fg, var(--bs-fg-body));
+}
+
+& :where(.chulapa-navbar .nav-link:focus-visible) {
+  outline-color: currentColor;
+}
+
+@supports (color: contrast-color(white)) {
+  & :where(:is(.btn-solid, .btn-outline):hover) {
+    --bs-btn-hover-color: contrast-color(var(--bs-btn-hover-bg, var(--bs-bg-3)));
+  }
+
+  & :where(:is(.btn-solid, .btn-outline):is(:active, .active, .btn-check:has(input:checked))) {
+    --bs-btn-active-color: contrast-color(var(--bs-btn-active-bg, var(--bs-bg-3)));
+  }
+}
+
+      color-scheme: dark;
+--chulapa-footer-link-hover-color: rgb(34.6054901961%, 57.9764705882%, 84.6650980392%);
+--bs-bg-body: #24292f;
+--bs-fg-body: #ffffff;
+--bs-fg-3: #8b949e;
+--bs-primary-base: #373e47;
+--bs-primary-fg: #a8b3c1;
+--bs-link-color: #79b8ff;
+--bs-link-hover-color: #acd3ff;
+--bs-secondary-base: #a8b3c1;
+--bs-success-base: #6fdd8c;
+--bs-warning-base: #e3ba52;
+--bs-danger-base: #ee8f95;
+--bs-info-base: #b8a7e6;
+--bs-code-color: #ff8cc8;
+--gitdev-status-contrast: #24292f;
+--gitdev-navbar-bg: var(--bs-bg-body);
+--gitdev-navbar-hover: #8b949e;
+/* Chulapa's GitDev Dark highlighted the previous and next links in white. */
+--chulapa-post-nav-hover-bg: #ffffff;
+--chulapa-post-nav-hover-color: var(--bs-primary-base);
+
+--bs-body-font-family: Inter, Roboto, sans-serif;
+--chulapa-footer-color: #8b949e;
+--chulapa-footer-link-color: #58a6ff;
+--bs-heading-font-family: "Inter Tight", Roboto, sans-serif;
+--bs-heading-font-weight: 800;
+--bs-font-mono: "Roboto Mono", monospace;
+--bs-primary-bg: var(--bs-primary-base);
+--bs-primary-contrast: white;
+--bs-primary-fg-emphasis: var(--bs-fg-body);
+--bs-primary-focus-ring: var(--bs-link-color);
+--chulapa-skin-nav-bg: var(--gitdev-navbar-bg);
+--chulapa-skin-nav-fg: #ffffff;
+
+@supports (color: contrast-color(white)) {
+  --bs-primary-contrast: contrast-color(var(--bs-primary-bg));
+}
+
+
+
+--bs-secondary-bg: var(--bs-secondary-base);
+--bs-secondary-fg: color-mix(in srgb, var(--bs-secondary-base) 75%, var(--bs-fg-body));
+--bs-secondary-fg-emphasis: color-mix(in srgb, var(--bs-secondary-base) 50%, var(--bs-fg-body));
+--bs-secondary-bg-subtle: color-mix(in srgb, var(--bs-secondary-base) 15%, var(--bs-bg-body));
+--bs-secondary-bg-muted: color-mix(in srgb, var(--bs-secondary-base) 25%, var(--bs-bg-body));
+--bs-secondary-border: var(--bs-secondary-fg);
+--bs-secondary-focus-ring: var(--bs-secondary-fg);
+--bs-secondary-contrast: var(--gitdev-status-contrast);
+
+--bs-success-bg: var(--bs-success-base);
+--bs-success-fg: color-mix(in srgb, var(--bs-success-base) 75%, var(--bs-fg-body));
+--bs-success-fg-emphasis: color-mix(in srgb, var(--bs-success-base) 50%, var(--bs-fg-body));
+--bs-success-bg-subtle: color-mix(in srgb, var(--bs-success-base) 15%, var(--bs-bg-body));
+--bs-success-bg-muted: color-mix(in srgb, var(--bs-success-base) 25%, var(--bs-bg-body));
+--bs-success-border: var(--bs-success-fg);
+--bs-success-focus-ring: var(--bs-success-fg);
+--bs-success-contrast: var(--gitdev-status-contrast);
+
+--bs-warning-bg: var(--bs-warning-base);
+--bs-warning-fg: color-mix(in srgb, var(--bs-warning-base) 75%, var(--bs-fg-body));
+--bs-warning-fg-emphasis: color-mix(in srgb, var(--bs-warning-base) 50%, var(--bs-fg-body));
+--bs-warning-bg-subtle: color-mix(in srgb, var(--bs-warning-base) 15%, var(--bs-bg-body));
+--bs-warning-bg-muted: color-mix(in srgb, var(--bs-warning-base) 25%, var(--bs-bg-body));
+--bs-warning-border: var(--bs-warning-fg);
+--bs-warning-focus-ring: var(--bs-warning-fg);
+--bs-warning-contrast: var(--gitdev-status-contrast);
+
+--bs-danger-bg: var(--bs-danger-base);
+--bs-danger-fg: color-mix(in srgb, var(--bs-danger-base) 75%, var(--bs-fg-body));
+--bs-danger-fg-emphasis: color-mix(in srgb, var(--bs-danger-base) 50%, var(--bs-fg-body));
+--bs-danger-bg-subtle: color-mix(in srgb, var(--bs-danger-base) 15%, var(--bs-bg-body));
+--bs-danger-bg-muted: color-mix(in srgb, var(--bs-danger-base) 25%, var(--bs-bg-body));
+--bs-danger-border: var(--bs-danger-fg);
+--bs-danger-focus-ring: var(--bs-danger-fg);
+--bs-danger-contrast: var(--gitdev-status-contrast);
+
+--bs-info-bg: var(--bs-info-base);
+--bs-info-fg: color-mix(in srgb, var(--bs-info-base) 75%, var(--bs-fg-body));
+--bs-info-fg-emphasis: color-mix(in srgb, var(--bs-info-base) 50%, var(--bs-fg-body));
+--bs-info-bg-subtle: color-mix(in srgb, var(--bs-info-base) 15%, var(--bs-bg-body));
+--bs-info-bg-muted: color-mix(in srgb, var(--bs-info-base) 25%, var(--bs-bg-body));
+--bs-info-border: var(--bs-info-fg);
+--bs-info-focus-ring: var(--bs-info-fg);
+--bs-info-contrast: var(--gitdev-status-contrast);
+
+
+& :where(h1, h2, h3, h4, h5, h6) {
+  font-weight: var(--bs-heading-font-weight);
+}
+
+& time {
+  font-family: var(--bs-font-mono);
+  font-style: normal;
+}
+
+& blockquote {
+  padding: 0.25rem 0.5rem;
+  background-color: var(--bs-bg-body);
+  color: var(--bs-fg-body);
+  border-radius: 0;
+  border-inline-start: medium solid var(--bs-link-color);
+}
+
+& :where(.chulapa-navbar) {
+  --bs-bg-1: var(--gitdev-navbar-bg);
+  --bs-navbar-color: #ffffff;
+  --bs-navbar-hover-color: var(--gitdev-navbar-hover);
+  --bs-navbar-active-color: color-mix(in srgb, #ffffff 80%, var(--gitdev-navbar-bg));
+  --bs-navbar-disabled-color: color-mix(in srgb, #ffffff 20%, var(--gitdev-navbar-bg));
+  --bs-navbar-brand-color: #ffffff;
+  --bs-navbar-brand-hover-color: #ffffff;
+  font-family: "Inter Tight", Roboto, sans-serif;
+  font-weight: var(--bs-heading-font-weight);
+}
+
+& :where(.chulapa-navbar .drawer) {
+  --bs-drawer-bg: var(--gitdev-navbar-bg);
+  --bs-drawer-color: #ffffff;
+}
+
+& :where(.chulapa-navbar :is(.navbar-toggler, .btn-close)) {
+  --bs-btn-color: #ffffff;
+  --bs-btn-hover-color: var(--gitdev-navbar-hover);
+  --bs-btn-close-color: #ffffff;
+}
+}
+    
+/*
+Rouge palettes from chulapa's _sass/highlight directory.
+MIT License
+
+Copyright (c) 2020 dieghernan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/:root .highlight pre {
+  color: #24292f;
+}
+
+
+:root {
+  
+.highlight table td { padding: 5px; }
+.highlight table pre { margin: 0; }
+.highlight .hll { background-color: #ffffcc }
+.highlight pre { background: #f8f8f8; }
+.highlight .c { color: #3D7B7B; font-style: italic } /* Comment */
+.highlight .err { border: 1px solid #F00 } /* Error */
+.highlight .k { color: #008000; font-weight: bold } /* Keyword */
+.highlight .o { color: #666 } /* Operator */
+.highlight .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+.highlight .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+.highlight .cp { color: #9C6500 } /* Comment.Preproc */
+.highlight .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+.highlight .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+.highlight .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+.highlight .gd { color: #A00000 } /* Generic.Deleted */
+.highlight .ge { font-style: italic } /* Generic.Emph */
+.highlight .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #E40000 } /* Generic.Error */
+.highlight .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.highlight .gi { color: #008400 } /* Generic.Inserted */
+.highlight .go { color: #717171 } /* Generic.Output */
+.highlight .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.highlight .gt { color: #04D } /* Generic.Traceback */
+.highlight .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+.highlight .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+.highlight .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+.highlight .kp { color: #008000 } /* Keyword.Pseudo */
+.highlight .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+.highlight .kt { color: #B00040 } /* Keyword.Type */
+.highlight .m { color: #666 } /* Literal.Number */
+.highlight .s { color: #BA2121 } /* Literal.String */
+.highlight .na { color: #687822 } /* Name.Attribute */
+.highlight .nb { color: #008000 } /* Name.Builtin */
+.highlight .nc { color: #00F; font-weight: bold } /* Name.Class */
+.highlight .no { color: #800 } /* Name.Constant */
+.highlight .nd { color: #A2F } /* Name.Decorator */
+.highlight .ni { color: #717171; font-weight: bold } /* Name.Entity */
+.highlight .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+.highlight .nf { color: #00F } /* Name.Function */
+.highlight .nl { color: #767600 } /* Name.Label */
+.highlight .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+.highlight .nt { color: #008000; font-weight: bold } /* Name.Tag */
+.highlight .nv { color: #19177C } /* Name.Variable */
+.highlight .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+.highlight .w { color: #BBB } /* Text.Whitespace */
+.highlight .mb { color: #666 } /* Literal.Number.Bin */
+.highlight .mf { color: #666 } /* Literal.Number.Float */
+.highlight .mh { color: #666 } /* Literal.Number.Hex */
+.highlight .mi { color: #666 } /* Literal.Number.Integer */
+.highlight .mo { color: #666 } /* Literal.Number.Oct */
+.highlight .sa { color: #BA2121 } /* Literal.String.Affix */
+.highlight .sb { color: #BA2121 } /* Literal.String.Backtick */
+.highlight .sc { color: #BA2121 } /* Literal.String.Char */
+.highlight .dl { color: #BA2121 } /* Literal.String.Delimiter */
+.highlight .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: #BA2121 } /* Literal.String.Double */
+.highlight .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+.highlight .sh { color: #BA2121 } /* Literal.String.Heredoc */
+.highlight .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+.highlight .sx { color: #008000 } /* Literal.String.Other */
+.highlight .sr { color: #A45A77 } /* Literal.String.Regex */
+.highlight .s1 { color: #BA2121 } /* Literal.String.Single */
+.highlight .ss { color: #19177C } /* Literal.String.Symbol */
+.highlight .bp { color: #008000 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #00F } /* Name.Function.Magic */
+.highlight .vc { color: #19177C } /* Name.Variable.Class */
+.highlight .vg { color: #19177C } /* Name.Variable.Global */
+.highlight .vi { color: #19177C } /* Name.Variable.Instance */
+.highlight .vm { color: #19177C } /* Name.Variable.Magic */
+.highlight .il { color: #666 } /* Literal.Number.Integer.Long */
+
+
+
+}
+
+
 /* ==========================================================================
    Navbar
    ========================================================================== */
@@ -16,6 +453,10 @@
   --bs-menu-item-active-color: var(--bs-navbar-active-color);
   --bs-menu-item-active-bg: var(--bs-menu-bg);
   --bs-menu-item-disabled-color: var(--bs-navbar-disabled-color);
+  /* As wide as the longest item, as in chulapa, instead of the narrow
+     nav item that positions it. Bootstrap's min-width and max-width still
+     apply, so long titles wrap only when the screen is too narrow. */
+  width: max-content;
 }
 
 :where(.chulapa-navbar .menu-item.active) {
@@ -524,6 +965,35 @@
 }
 .reversefootnote:hover { text-decoration: underline; }
 
+/* Blockquotes without a class look like Bootstrap's .blockquote, so Markdown
+   quotes need no class. This copies the .blockquote rules of Bootstrap
+   6.0.0-alpha.2 and its tokens; review it when updating Bootstrap. The rules
+   sit in Bootstrap's content layer with zero specificity, as .blockquote
+   does, so utilities, skins and components keep their styles. Quotes inside
+   Bootstrap's figure.blockquote keep that markup's own look. */
+@layer content {
+  :where(blockquote:not([class], .blockquote *)) {
+    --bs-blockquote-gap: calc(var(--bs-spacer) / 2);
+    --bs-blockquote-padding-x: var(--bs-spacer);
+    --bs-blockquote-margin-y: var(--bs-spacer);
+    --bs-blockquote-font-size: var(--bs-font-size-md);
+    --bs-blockquote-border-width: 0.25rem;
+    --bs-blockquote-border-color: var(--bs-border-color);
+    --bs-blockquote-footer-font-size: var(--bs-font-size-sm);
+    --bs-blockquote-footer-color: var(--bs-fg-3);
+    display: flex;
+    flex-direction: column;
+    gap: var(--bs-blockquote-gap);
+    padding-inline-start: var(--bs-blockquote-padding-x);
+    margin-bottom: var(--bs-blockquote-margin-y);
+    font-size: var(--bs-blockquote-font-size);
+    border-inline-start: var(--bs-blockquote-border-width) solid var(--bs-blockquote-border-color);
+  }
+  :where(blockquote:not([class], .blockquote *)) > * {
+    margin-bottom: 0;
+  }
+}
+
 /* Content images, as in Chulapa's reboot: centered blocks at most 95% of
    the column, with rounded corners. Images with a class, such as galleries,
    cards, Bootstrap figures and Leaflet's map tiles and markers, keep their
@@ -572,3 +1042,4 @@ article .table > thead {
 article .table > thead > tr > th {
   border-block-end: 2px solid var(--bs-primary-bg);
 }
+
