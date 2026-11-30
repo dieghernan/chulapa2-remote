@@ -6,4 +6,4 @@ permalink: /cheatsheets
 show_breadcrumb: true
 ---
 
-If it is first time using `markdown` and `jekyll`, you may find this pages useful.
+If this is your first time using Markdown and Jekyll, you may find these pages useful.
