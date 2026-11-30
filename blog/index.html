@@ -5,3 +5,76 @@ subtitle: 'News and updates'
 excerpt: Latest news
 og_image: /assets/img/site/banner-blog.png
 ---
+<!-- Chulapa template for pagination -->
+{%- include components/headers.html headertype= page.header_type imghero=page.header_img -%}
+<main class="container pb-5 flex-fill">
+  <div class="row pt-3 mt-5">
+    <section class="col-12 md:col-8 md:offset-2">
+    {% include_cached components/indexcards.html cacheddocs=paginator.posts  cachedlimit=site.paginate %}
+    </section>
+  </div>
+</main>
+{%- assign max_per_page = site.paginator_maxnum | 
+                         default: 3 | at_least: 2 | 
+                         at_most : paginator.total_pages -%}
+                         
+{%- assign prelast = paginator.total_pages | minus: 1 -%}
+
+{%- if paginator.page < max_per_page -%}
+  {%- assign init= 1 -%}
+  {%- assign end= max_per_page -%}
+{%- elsif paginator.page == paginator.total_pages  -%}
+  {%- assign init= paginator.total_pages |
+                          minus: max_per_page | plus: 1 -%}
+  {%- assign end= paginator.total_pages -%}
+{%- else -%}
+  {%- assign init= paginator.page | minus: max_per_page | plus: 2 -%}
+  {%- assign end= paginator.page | plus: 1 -%}
+{%- endif -%}
+{%- if paginator.total_pages > 1 -%}
+	{%- if paginator.page == 1 -%}
+		{%- assign prevclass = "invisible" -%}
+		{%- assign firstclass = "invisible" -%}
+	{%- elsif paginator.page == paginator.total_pages -%}
+		{%- assign nextclass = "invisible" -%}
+		{%- assign lastclass ="invisible" -%}
+	{%- elsif paginator.page == 2 -%}
+			{%- assign firstclass = "invisible" -%}
+	{%- elsif paginator.page == prelast -%}
+			{%- assign lastclass ="invisible" -%}
+  {%- else -%}
+	{%- endif -%}
+	            <nav aria-label="Blog pages" class="container mt-5 mb-5 text-center">
+                <ul class="md:col-8 md:offset-2 pagination justify-content-around">
+                    <li class="page-item {{ firstclass }} ">
+                        <a class="page-link border-0 px-3 sm:px-4" href="{{- site.paginate_path | relative_url | replace: '/page:num/', '' -}}" tabindex="-1">
+                            <i class="bi bi-skip-start-fill" aria-hidden="true"></i><span class="visually-hidden">First</span>
+                        </a>
+                    </li>
+                    <li class="page-item {{ prevclass }}">
+                        <a class="page-link border-0 px-3 sm:px-4" href="{{- paginator.previous_page_path | relative_url -}}">
+                            <i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Previous</span>
+                        </a>
+                    </li>
+                    <li class="d-flex flex-grow-1">
+                    <ul class="list-unstyled d-flex flex-grow-1 justify-content-center">
+                      {% for num in (init..end) -%}
+                      
+                        <li class="page-item{% if num == paginator.page %} active{% endif %}">
+                          <a class="page-link border-0 rounded-0"{% if num == paginator.page %} aria-current="page"{% endif %} href="{%- if num == 1 -%}{{- site.paginate_path | relative_url | replace: '/page:num/', '' -}}
+                          {%- else  -%}{{- site.paginate_path | relative_url | replace: ':num', num -}}{%- endif -%}
+                          ">{{- num -}}</a></li>
+                      {%- endfor %}
+                    </ul>
+                    </li>
+                    <li class="page-item {{ nextclass }}">
+                        <a class="page-link border-0 px-3 sm:px-4" href="{{- paginator.next_page_path | relative_url -}}">
+                            <i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Next</span></a>
+                    </li>
+                    <li class="page-item {{ lastclass }}">
+                        <a class="page-link border-0 px-3 sm:px-4" href="{{- site.paginate_path | relative_url | replace: ':num', paginator.total_pages -}}">
+                            <i class="bi bi-skip-end-fill" aria-hidden="true"></i><span class="visually-hidden">Last</span></a>
+                    </li>
+                </ul>
+            </nav>
+{%- endif %}
