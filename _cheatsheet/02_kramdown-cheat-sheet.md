@@ -209,7 +209,7 @@ example.
 *[HTML]: Hyper Text Markup Language
 
 
-This is **Chulapa**{:.chulapa} *red*{: style="color: red"}.
+This is <span class="chulapa">chulapa2</span> in its typeface and *red*{: style="color: red"} text.
 ```
 
 A [link](https://kramdown.gettalong.org "hp")
@@ -229,7 +229,7 @@ example.
 
 *[HTML]: Hyper Text Markup Language
 
-This is **Chulapa**{:.chulapa} *red*{: style="color: red"}.
+This is <span class="chulapa">chulapa2</span> in its typeface and *red*{: style="color: red"} text.
 
 ```markdown
 <div markdown="1">This is the first part of a para,

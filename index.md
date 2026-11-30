@@ -5,12 +5,12 @@ header_type: hero
 subtitle: A remote-theme example
 ---
 
-Fork or clone [this repository](https://github.com/dieghernan/chulapa2-remote) to start a site with [chulapa2](https://github.com/dieghernan/chulapa2).
+Fork or clone [this repository](https://github.com/dieghernan/chulapa2-remote) to start a site with [<span class="chulapa">chulapa2</span>](https://github.com/dieghernan/chulapa2).
 
 This example contains a basic configuration that gives you a site with:
 
 - Sample posts and a [paginated blog index](./blog/).
-- A sample collection with Markdown and kramdown cheatsheets.
+- A sample collection with [Markdown and kramdown cheatsheets](./cheatsheets).
 - Tag and category clouds for the posts.
 - GitHub Actions workflows for deploying the site.
 - A demo page with the Bootstrap components as they look with the [current skin](./current-skin).

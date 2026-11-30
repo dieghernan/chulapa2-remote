@@ -127,7 +127,7 @@ navbar:
   style     :  #default is the classical top navbar, set "fab" for a floating action button navbar or "dual"
   expand    :  # At which device size expand the navbar menu. sm, md, lg, xl, always or never. default[md]
   brand:
-    title   :  Home # Title in navbar
+    title   : '<span class="chulapa">chulapa2</span> remote' # Title in navbar. HTML is allowed
     url     :  # default["url/baseurl"]
     img     :  # An small image, try 30x30px
   nav:
