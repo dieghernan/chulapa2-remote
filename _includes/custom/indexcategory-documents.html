@@ -1,0 +1,13 @@
+{%- comment -%}
+  Renderer for components/collection-documents.html, ported from chulapa's
+  components/indexcategory-documents.html. Sorts alldocs and shows them with
+  components/indexcards.html.
+{%- endcomment -%}
+{%- assign sort = page.index_sort | default: 'name' -%}
+{%- if page.index_sort_asc -%}
+  {%- assign alldocs = alldocs | sort: sort -%}
+{%- else -%}
+  {%- assign alldocs = alldocs | sort: sort | reverse -%}
+{%- endif -%}
+{%- assign end = page.index_items | default: 10 -%}
+{% include components/indexcards.html cacheddocs=alldocs cachedlimit=end %}

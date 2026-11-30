@@ -151,7 +151,7 @@ and another term
 | cell4   | cell5   | cell6   |
 |=====
 | Foot1   | Foot2   | Foot3
-{: rules="groups"}
+{: .table .table-sm .table-striped}
 
 ```
 
@@ -164,7 +164,7 @@ and another term
 | cell4   | cell5   | cell6   |
 |=====
 | Foot1   | Foot2   | Foot3
-{: rules="groups"}
+{: .table .table-sm .table-striped}
 
 
 ```markdown

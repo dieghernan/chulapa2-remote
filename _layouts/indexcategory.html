@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{%- comment -%}
+  Collection index, ported from chulapa's indexcategory layout, which
+  chulapa2 does not ship. It lists the documents of the collections named in
+  the page's include_collection as cards after the page content.
+  - index_sort: the field to sort by (default name).
+  - index_sort_asc: true sorts ascending (default descending, as in chulapa).
+  - index_items: the most cards to show (default 10).
+{%- endcomment -%}
+{{- content -}}
+
+{%- include components/collection-documents.html renderer='custom/indexcategory-documents.html' -%}
