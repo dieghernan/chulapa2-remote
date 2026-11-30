@@ -2,7 +2,7 @@
 title: "The Acueduct of Segovia"
 subtitle: "20 centuries ago"
 header_type: splash
-header_img: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Acueducto_Segovia_noche.JPG/1024px-Acueducto_Segovia_noche.JPG"
+header_img: "https://picsum.photos/id/1040/1024/768"
 categories: [picture]
 tags: [landscape, trips, downtown, project-links, wikipedia, image]
 project_links:

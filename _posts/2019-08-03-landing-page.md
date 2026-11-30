@@ -3,7 +3,7 @@ layout: landingpage
 title: A landing page
 subtitle: With image header
 header_type: image
-header_img: "https://dieghernan.github.io/chulapa/assets/img/site/transparent.png"
+header_img: "https://picsum.photos/id/1015/1200/400"
 categories: [landing-page]
 tags: [example, demo,layout, guest-author, image]
 author:
@@ -21,4 +21,4 @@ author:
       icon: "fab fa-linkedin"
 ---
 
-A simple landing page with an image on top. Transparencies (`png`) works better on this combination.
+A simple landing page with an image on top.

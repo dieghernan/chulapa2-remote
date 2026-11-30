@@ -290,21 +290,21 @@ Another
 ```markdown
 **Small image**
 
-![Octocat](https://github.githubassets.com/images/icons/emoji/octocat.png)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120)
 
 **Large image**
 
-![Branching](https://guides.github.com/activities/hello-world/branching.png)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400)
 ```
 
 
 **Small image**
 
-![Octocat](https://github.githubassets.com/images/icons/emoji/octocat.png)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120)
 
 **Large image**
 
-![Branching](https://guides.github.com/activities/hello-world/branching.png)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400)
 
 
 ### Definition lists can be used with HTML syntax.
