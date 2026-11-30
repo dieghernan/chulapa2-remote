@@ -16,6 +16,7 @@ show_categories   : true
 show_author       : true
 show_breadcrumb   : true
 show_toc          : true
+show_sidetoc          : true
 ---
 
 This page shows how Bootstrap components look with the current theme
