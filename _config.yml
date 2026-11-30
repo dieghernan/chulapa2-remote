@@ -13,7 +13,7 @@ remote_theme: dieghernan/chulapa2
 locale                  :     #default["en-US"] format language-TERRITORY , e.g fr, en-GB, es-MX, pt-BR
 title                   : Chulapa 101    #default["repository_name"]
 title_separator         :     #default [" | "]
-subtitle                : Chulapa Jekyll Theme starter pack    #default [your-repository-tagline]  
+subtitle                : Chulapa Jekyll Theme starter pack    #default [your-repository-tagline]
 description             : Chulapa Jekyll Theme starter pack #default [your-repository-tagline]
 url                     : "https://dieghernan.github.io"
 baseurl                 : "/chulapa-gem"
@@ -35,8 +35,8 @@ author:
   name                  :  Your Name   # Name Surname Company
   # url: /about/ # Author profile.
   avatar                :     # Try a square file. Info: Your github avatar on https://github.com/[USERNAME].png
-  location              :  "Madrid, Spain"   # New York, USA 
-#  links:                
+  location              :  "Madrid, Spain"   # New York, USA
+#  links:
 #    - url:  #A link or email: https://twitter.com/jack, mail@example.com
 #      icon: # A Fontawesome 5 code: fab fa-twitter - see https://fontawesome.com/
 #    - url:  # Another link
@@ -57,23 +57,23 @@ fa_v4_support: # Set to true for v4 compatibility with hosted stylesheets. With 
 # Web tracking - Google services https://analytics.google.com/analytics/web/
 # gtag_id is the preferred option, see https://developers.google.com/analytics/devguides/collection/gtagjs/migration?hl=en
 # analytics provided for backwards compatibility
-gtag_id                 :  
-analytics_id            :  
+gtag_id                 :
+analytics_id            :
 
 # goatcounter: https://YOUR-CODE.goatcounter.com/count # Production builds only.
 
 # Search providers
 # Available free search engines:
-# - lunr https://lunrjs.com/ 
+# - lunr https://lunrjs.com/
 # - algolia v4 https://www.algolia.com/ - needs further configuration
-# - google custom search engine https://cse.google.es/ 
+# - google custom search engine https://cse.google.es/
 search:
   provider              : lunr # Supported providers: lunr, algolia, google, simplesearch and fusejs.
-  label                 :  #default ["Search"] Text on navbar when search is enabled 
+  label                 :  #default ["Search"] Text on navbar when search is enabled
   landing_page          : /search.html # Matches the existing search page permalink.
   maxwords              : 10000  #default [30] Lunr, Simple-Jekyll-Search and Fuse.js only
-  algolia_logo          :  true #Displays algolia logo. Should be set to true if you are on a community plan, otherwise false. 
-  show_attrib           :    
+  algolia_logo          :  true #Displays algolia logo. Should be set to true if you are on a community plan, otherwise false.
+  show_attrib           :
 
   # Legacy provider-specific limits take precedence over maxwords.
   # lunr_maxwords: 30
@@ -83,10 +83,10 @@ search:
 google_cse_id: #Your cse id
 # This site uses jekyll-algolia plugin https://community.algolia.com/jekyll-algolia/
 # Recommended additional configuration provided, could be modified. Add your own parameters
-algolia:                                                                   
-  application_id        : 
-  index_name            : 
-  search_only_api_key   : 
+algolia:
+  application_id        :
+  index_name            :
+  search_only_api_key   :
   files_to_exclude:         #Optional
     - _layouts/*.html
     - _includes/*.html
@@ -108,7 +108,7 @@ algolia:
       - desc(title)
       - desc(content)
       - desc(subtitle)
-    
+
 comments:
   provider:         # disqus, cusdis, giscus, cactus or welcomments
   disqus_shortname: #Your site id : check your address https://{{ disqus.shortname }}.disqus.com/admin/
@@ -116,11 +116,11 @@ comments:
   # cusdis_app_id: your-app-id
   # cusdis_host: https://comments.example.org
   # website_id: your-welcomments-id
-  
+
 # B. Navigation
 # Configure your navbar and the footer of your site
 
-# Navbar: 
+# Navbar:
 #   "brand" options would be set on the left side of your navbar
 #   "nav" would be set on the right side. Two-level nav links available
 navbar:
@@ -132,7 +132,7 @@ navbar:
     img     :  # An small image, try 30x30px
   nav:
   - title   : Blog # Label
-    url     : /blog/ # url	
+    url     : /blog/ # url
   - title   : Cheatsheets
     url     : /cheatsheets
   - title   : Extras
@@ -150,11 +150,11 @@ navbar:
   - title   : Use this template
     url     : https://github.com/dieghernan/chulapa-101/generate
 #  - title   : # Label submenu
-#    child:		
-#    - title: # Child label		
-#      url  : # child url	
-#    - title: # Child label		
-#      url  : # child url	
+#    child:
+#    - title: # Child label
+#      url  : # child url
+#    - title: # Child label
+#      url  : # child url
 #Social links to be placed on your site footer
 footer:
   links:
@@ -164,24 +164,25 @@ footer:
     - label: "RSS"
       icon: "fa fa-rss"
       url:  "./atom.xml"
-  copyright: # default is © <year> <name> 
-  
+  copyright: # default is © <year> <name>
+
 # C. Theme Settings
 # Google Fonts https://fonts.google.com/, add as many as you need
 googlefonts:
   # - url: 'https://fonts.googleapis.com/css2?family=Raleway&family=Rubik&display=swap'
 
 # Theme and colors
-chulapa-skin: 
+chulapa-skin:
   highlight     :  # default["default"]
-  skin         :  listen # Optional predefined skins
+  skin         :  gitdev # Optional predefined skins
+  use-dual-mode: true
   autothemer    :  false # Bool: Use autotheming
   # vars:
   #   font-family-base: "Rubik, sans-serif"
   #   headings-font-family: "Raleway, sans-serif"
   # For more Sass variables, see docs/variable-dictionary.
-  
-    
+
+
 # Optional second skin (see docs/22-choose-skin).
 # chulapa-skin-dark:
 #   skin: gitdev-dark
@@ -201,7 +202,7 @@ collections:
   cheatsheet:
     output: true
     permalink: /cheatsheets/:name
-collections_dir     : 
+collections_dir     :
 permalink           : /:year:month:day_:title/
 
 
@@ -320,4 +321,3 @@ kramdown:
 sass:
   sass_dir: _sass
   style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
-
