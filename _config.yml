@@ -159,10 +159,10 @@ navbar:
 footer:
   links:
     - label : Repo on GitHub # Label
-      icon  : fab fa-github # Icon class: Bootstrap Icons in chulapa2, e.g. bi bi-github
+      icon  : bi bi-github # A Bootstrap Icons class
       url   : https://github.com/dieghernan/chulapa2-remote # A link or email: https://x.com/jack, mail@example.com
     - label: "RSS"
-      icon: "fa fa-rss"
+      icon: "bi bi-rss"
       url:  "./atom.xml"
   copyright: # default is © <year> <name>
 

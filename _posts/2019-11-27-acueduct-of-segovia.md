@@ -7,7 +7,7 @@ categories: [picture]
 tags: [landscape, trips, downtown, project-links, wikipedia, image]
 project_links:
   - url: https://en.wikipedia.org/wiki/Aqueduct_of_Segovia
-    icon: "fab fa-wikipedia-w"
+    icon: "bi bi-wikipedia"
     label: See on Wikipedia
 author:
   location: "Acueducto de Segovia, Spain"

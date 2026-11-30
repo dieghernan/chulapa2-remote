@@ -194,8 +194,8 @@ inline {::nomarkdown}**see**{:/}!
 A [link](https://kramdown.gettalong.org "hp")
 to the homepage.
 
-A simple info alert **check it out!**
-{: #myid .alert .alert-info .p-3 .mx-2 .mb-3}
+A simple note callout **check it out!**
+{: #myid .callout-note}
 
 This is a text with a
 footnote[^1].
@@ -215,8 +215,8 @@ This is **Chulapa**{:.chulapa} *red*{: style="color: red"}.
 A [link](https://kramdown.gettalong.org "hp")
 to the homepage.
 
-A simple info alert **check it out!**
-{: #myid .alert .alert-info .p-3 .mx-2 .mb-3}
+A simple note callout **check it out!**
+{: #myid .callout-note}
 
 This is a text with a
 footnote[^1].

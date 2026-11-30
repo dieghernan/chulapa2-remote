@@ -914,8 +914,8 @@
           <a class="nav-link{% if forloop.first %} active{% endif %}" href="#bsd-scroll-{{ i }}">Section {{ i }}</a>
           {%- endfor %}
         </nav>
-        <div class="ratio ratio-16x9 border rounded-5">
-          <div class="overflow-auto p-4" data-bs-spy="scroll" data-bs-target="#bsd-scrollspy-nav" tabindex="0" role="region" aria-label="Scrollable sections">
+        <div class="ratio-16x9 border rounded-5">
+          <div class="h-100 overflow-auto p-4" data-bs-spy="scroll" data-bs-target="#bsd-scrollspy-nav" tabindex="0" role="region" aria-label="Scrollable sections">
             {%- for i in (1..3) %}
             <h4 id="bsd-scroll-{{ i }}" class="h6">Section {{ i }}</h4>
             <p>Scroll this panel to update the active link. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
@@ -1557,8 +1557,8 @@
     </div>
     <div class="row g-4">
       <div class="col-12 md:col-6">
-        <div class="ratio ratio-16x9 bg-3 rounded-5">
-          <div class="d-flex align-items-center justify-content-center">.ratio-16x9</div>
+        <div class="ratio-16x9 bg-3 rounded-5">
+          <div class="h-100 d-flex align-items-center justify-content-center">.ratio-16x9</div>
         </div>
       </div>
       <div class="col-12 md:col-6">

@@ -12,13 +12,13 @@ author:
   location: Pennsylvania, United States
   links:                
     - url: https://github.com/github/
-      icon: "fab fa-github"
+      icon: "bi bi-github"
     - url: https://x.com/github
-      icon: fab fa-twitter
+      icon: "bi bi-twitter-x"
     - url: https://github.com/facebook
-      icon: "fab fa-facebook"
+      icon: "bi bi-facebook"
     - url: https://www.linkedin.com
-      icon: "fab fa-linkedin"
+      icon: "bi bi-linkedin"
 ---
 
 A simple landing page with an image on top.
