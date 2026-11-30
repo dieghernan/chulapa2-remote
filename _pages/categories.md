@@ -1,7 +1,7 @@
 ---
 layout: cloudcategory
 title: Categories
-subtitle: Adapted to Jekyll >= 4.1.0, see Chulapa Docs for info
+subtitle: Posts by category
 permalink: /categories
 show_breadcrumb   : true
 ---

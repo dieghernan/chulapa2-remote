@@ -1,5 +1,5 @@
 ---
-title: "The Acueduct of Segovia"
+title: "The Aqueduct of Segovia"
 subtitle: "20 centuries ago"
 header_type: splash
 header_img: "https://picsum.photos/id/1040/1024/768"

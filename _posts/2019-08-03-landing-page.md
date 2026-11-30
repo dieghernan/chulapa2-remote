@@ -13,7 +13,7 @@ author:
   links:                
     - url: https://github.com/github/
       icon: "fab fa-github"
-    - url: https://twitter.com/github
+    - url: https://x.com/github
       icon: fab fa-twitter
     - url: https://github.com/facebook
       icon: "fab fa-facebook"

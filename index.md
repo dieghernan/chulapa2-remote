@@ -1,25 +1,23 @@
 ---
 layout: default
-title: Chulapa on remote
+title: chulapa2 on remote
 header_type: hero
-subtitle: Starter pack
+subtitle: A remote-theme example
 ---
 
-Click [**Use this template**](https://github.com/dieghernan/chulapa-101/generate) button above for cloning this repo and get started with [Chulapa Jekyll theme](https://github.com/dieghernan/chulapa).
+Fork or clone [this repository](https://github.com/dieghernan/chulapa2-remote) to start a site with [chulapa2](https://github.com/dieghernan/chulapa2).
 
-Contains basic configuration to get you a site with:
+This example contains a basic configuration that gives you a site with:
 
-- Sample posts and [paginated blog index](./blog/).
-- Sample collection with Markdown and kramdown cheatsheets and [collection index](./cheatsheets).
-- Archive pages for posts grouped by year, category, and tag.
-- Github Action for deploying the site.
-- Demo page with the different Bootstrap components and how they look with the actual skin settings.
-- Sample 404 page.
-- Site search with Lunr.
-- Sample `_config` with minimal configuration. `primary` color is set to <span class="text-primary">LightSkyBlue</span> and `autothemer` is enabled. [Learn how to customize your site](https://dieghernan.github.io/chulapa/docs/03-theming).
-- Sample `algolia-search.yml` for using Algolia+GitHub Actions.
-- Sample files for extending the theme with your own scripts and css.
+- Sample posts and a [paginated blog index](./blog/).
+- A sample collection with Markdown and kramdown cheatsheets.
+- Tag and category clouds for the posts.
+- GitHub Actions workflows for deploying the site.
+- A demo page with the Bootstrap components as they look with the [current skin](./current-skin).
+- A sample 404 page.
+- A sample `_config.yml`. The site uses the GitDev skin with a dark variant. [Learn how to customize the skin](https://github.com/dieghernan/chulapa2#choose-a-bundled-skin).
+- Sample files for extending the theme with your own scripts and CSS.
 
-On addition, `jekyll-sitemap` generates your sitemap on [./sitemap.xml](./sitemap.xml), and Chulapa generates an Atom feed on [./atom.xml](./atom.xml) and a RSS 2.0 feed on [./rss.xml](./rss.xml).
+In addition, `jekyll-sitemap` generates your sitemap at [./sitemap.xml](./sitemap.xml).
 
-[Configure as necessary](https://dieghernan.github.io/chulapa/docs/02-config) and replace sample content with your own.
+[Configure the site](https://github.com/dieghernan/chulapa2#readme) as necessary and replace the sample content with your own.

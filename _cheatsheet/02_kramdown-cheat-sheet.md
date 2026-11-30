@@ -10,14 +10,14 @@ tags: [starter,syntax,kramdown]
 
 **kramdown** supercharges Markdown with some interesting features.
 
-**kramdown** is the default Jekyll Markdown processor. When creating your site with Jekyll, you can use the standard Markdown syntax plus some specific **kramdown** syntax. Jekyll would render your Markdown/**kramdown** into HTML.
+**kramdown** is the default Jekyll Markdown processor. When creating your site with Jekyll, you can use the standard Markdown syntax plus some specific **kramdown** syntax. Jekyll renders your Markdown/**kramdown** into HTML.
 
 <https://kramdown.gettalong.org/quickref.html>
 
 ```markdown
 The first paragraph.
 
-Another paragraph
+Another paragraph.
 
 This is a paragraph  
 which contains a hard line break.
@@ -44,7 +44,7 @@ Second level header
 
 The first paragraph.
 
-Another paragraph
+Another paragraph.
 
 This is a paragraph  
 which contains a hard line break.
@@ -68,9 +68,9 @@ Second level header
 ###### H6 header
 
 
-## Create a table of contents:
+## Create a table of contents
 
-On your `_config.yaml`, define the levels of your toc:
+In your `_config.yml`, define the heading levels of the TOC:
 
 ```yaml
 kramdown:
@@ -79,19 +79,19 @@ kramdown:
 
 ```
 
-Ignore specific headers:
+Exclude specific headings:
 
 ```markdown
 
-## This header would be ignored on the toc.
+## This heading is excluded from the TOC.
 {:.no_toc}
 
 ```
 
-### This header would be ignored on the toc.
+### This heading is excluded from the TOC.
 {:.no_toc}
 
-Add this to generate table
+Add this to generate the table of contents:
 
 ```markdown
 
@@ -177,9 +177,6 @@ completely ignored.
 
 Extensions can also be used
 inline {::nomarkdown}**see**{:/}!
-This is a paragraph … paragraph continues here.
-
-Extensions can also be used inline **see**!
 ```
 
 This is a paragraph
@@ -191,17 +188,14 @@ completely ignored.
 
 Extensions can also be used
 inline {::nomarkdown}**see**{:/}!
-This is a paragraph … paragraph continues here.
-
-Extensions can also be used inline **see**!
 
 
 ```markdown
-A [link](http://kramdown.gettalong.org "hp")
+A [link](https://kramdown.gettalong.org "hp")
 to the homepage.
 
 A simple info alert **check it out!**
-{: #myid .alert .alert-info .p-3 .mx-2 mb-3}
+{: #myid .alert .alert-info .p-3 .mx-2 .mb-3}
 
 This is a text with a
 footnote[^1].
@@ -218,11 +212,11 @@ example.
 This is **Chulapa**{:.chulapa} *red*{: style="color: red"}.
 ```
 
-A [link](http://kramdown.gettalong.org "hp")
+A [link](https://kramdown.gettalong.org "hp")
 to the homepage.
 
 A simple info alert **check it out!**
-{: #myid .alert .alert-info .p-3 .mx-2 mb-3}
+{: #myid .alert .alert-info .p-3 .mx-2 .mb-3}
 
 This is a text with a
 footnote[^1].

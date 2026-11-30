@@ -23,10 +23,10 @@ Text can be **bold**, _italic_, or ~~strikethrough~~.
 
 
 ```markdown
-[Link to another page](./another-page.html).
+[Link to another page](./02-kramdown-cheat-sheet.html).
 ```
 
-[Link to another page](./another-page.html).
+[Link to another page](./02-kramdown-cheat-sheet.html).
 
 ```markdown
 There should be whitespace between this paragraph
@@ -39,39 +39,39 @@ There should be whitespace between this paragraph
 and this paragraph.
 
 ```markdown
-# Header 1
+# Heading 1
 
-## Header 2
+## Heading 2
 
-### Header 3
+### Heading 3
 
-#### Header 4
+#### Heading 4
 
-##### Header 5
+##### Heading 5
 
-###### Header 6
+###### Heading 6
 ```
 
-# Header 1
+# Heading 1
 
-## Header 2
+## Heading 2
 
-### Header 3
+### Heading 3
 
-#### Header 4
+#### Heading 4
 
-##### Header 5
+##### Heading 5
 
-###### Header 6
+###### Heading 6
 
 
 ```markdown
-> This is a blockquote following a header.
+> This is a blockquote following a heading.
 >
 > When something is important enough, you do it even if the odds are not in your favor.
 ```
 
-> This is a blockquote.
+> This is a blockquote following a heading.
 >
 > When something is important enough, you do it even if the odds are not in your favor.
 
@@ -139,13 +139,13 @@ end
 * This is an unordered list.
 * This is an unordered list.
 
-An a two-level ordered list:
+And a two-level ordered list:
 
 1.  This is an ordered list.
 2.  This is an ordered list.
     * Unordered sub-list.
     * Unordered sub-list. 
-12. Actual numbers don't matter, just that it's a numbet or not.
+12. Actual numbers don't matter, just that it's a number or not.
 4.  And another item.
 
     You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.
@@ -172,13 +172,13 @@ And a task list:
 * This is an unordered list.
 * This is an unordered list.
 
-An a two-level ordered list:
+And a two-level ordered list:
 
 1.  This is an ordered list.
 2.  This is an ordered list.
     * Unordered sub-list.
     * Unordered sub-list. 
-12. Actual numbers don't matter, just that it's a numbet or not.
+12. Actual numbers don't matter, just that it's a number or not.
 4.  And another item.
 
     You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.

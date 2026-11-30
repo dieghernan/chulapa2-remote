@@ -5,16 +5,16 @@ remote_theme: dieghernan/chulapa2
 
 # Find errors on this file with http://www.yamllint.com/
 
-# Chulapa docs: https://dieghernan.github.io/chulapa/docs/02-config
+# chulapa2 docs: https://github.com/dieghernan/chulapa2#readme
 
 # A. Site Settings /SEO options
 # Overall options for your site, would affect your site SEO
 # Default values are explained
-locale                  :     #default["en-US"] format language-TERRITORY , e.g fr, en-GB, es-MX, pt-BR
-title                   : Chulapa 101    #default["repository_name"]
+locale                  :     #default["en-US"] format language-TERRITORY , e.g. fr, en-GB, es-MX, pt-BR
+title                   : chulapa2 remote #default["repository_name"]
 title_separator         :     #default [" | "]
-subtitle                : Chulapa Jekyll Theme starter pack    #default [your-repository-tagline]
-description             : Chulapa Jekyll Theme starter pack #default [your-repository-tagline]
+subtitle                : chulapa2 remote-theme example #default [your-repository-tagline]
+description             : chulapa2 remote-theme example #default [your-repository-tagline]
 url                     : "https://dieghernan.github.io"
 baseurl                 : "/chulapa2-remote"
 repository              : dieghernan/chulapa2-remote # Needs to be set (e.g. dieghernan/chulapa)
@@ -38,9 +38,9 @@ author:
   location              :  "Madrid, Spain"   # New York, USA
 #  links:
 #    - url:  #A link or email: https://twitter.com/jack, mail@example.com
-#      icon: # A Fontawesome 5 code: fab fa-twitter - see https://fontawesome.com/
+#      icon: # A Bootstrap Icons class: bi bi-twitter-x - see https://icons.getbootstrap.com/
 #    - url:  # Another link
-#      icon: # Anothet FontAwesome code
+#      icon: # Another Bootstrap Icons class
 
 # Optional JSON-LD publisher (see docs/02-config#publisher).
 # publisher:
@@ -125,7 +125,7 @@ comments:
 #   "nav" would be set on the right side. Two-level nav links available
 navbar:
   style     :  #default is the classical top navbar, set "fab" for a floating action button navbar or "dual"
-  expand    :  # At which device size expand the navbar menu. default[md] https://getbootstrap.com/docs/4.6/layout/overview/
+  expand    :  # At which device size expand the navbar menu. sm, md, lg, xl, always or never. default[md]
   brand:
     title   :  Home # Title in navbar
     url     :  # default["url/baseurl"]
@@ -146,9 +146,9 @@ navbar:
       - title : Current skin
         url   : /current-skin
   - title   : Docs
-    url     : https://dieghernan.github.io/chulapa/docs/01-install
-  - title   : Use this template
-    url     : https://github.com/dieghernan/chulapa-101/generate
+    url     : https://github.com/dieghernan/chulapa2#readme
+  - title   : Source code
+    url     : https://github.com/dieghernan/chulapa2-remote
 #  - title   : # Label submenu
 #    child:
 #    - title: # Child label
@@ -158,9 +158,9 @@ navbar:
 #Social links to be placed on your site footer
 footer:
   links:
-    - label : Repo on Github # Label
-      icon  : fab fa-github # Fontawesome 5 icon
-      url   : https://github.com/dieghernan/chulapa-gem # A link or email: https://twitter.com/jack, mail@example.com
+    - label : Repo on GitHub # Label
+      icon  : fab fa-github # Icon class: Bootstrap Icons in chulapa2, e.g. bi bi-github
+      url   : https://github.com/dieghernan/chulapa2-remote # A link or email: https://x.com/jack, mail@example.com
     - label: "RSS"
       icon: "fa fa-rss"
       url:  "./atom.xml"
