@@ -225,6 +225,13 @@ defaults:
       include_on_search   : false
       cloudtag_url        : /tags #This is where the link on tags would redirect
       cloudcategory_url   : /categories #This is where the link on categories would redirect
+  # chulapa2 serves Liquid-processed .css files (auto-themer.css, highlighter.css).
+  # Jekyll wraps any non-Sass page in its layout, so keep assets out of "default".
+  -
+    scope:
+      path: "assets"
+    values:
+      layout: none
   -
     scope:
       path: ""
