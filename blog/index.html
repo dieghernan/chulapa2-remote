@@ -9,7 +9,7 @@ og_image: /assets/img/site/banner-blog.png
 {%- include components/headers.html headertype= page.header_type imghero=page.header_img -%}
 <main class="container pb-5 flex-fill">
   <div class="row pt-3 mt-5">
-    <section class="col-12 md:col-8 md:offset-2">
+    <section class="col-12 md:col-8 md:offset-2" aria-label="Posts">
     {% include_cached components/indexcards.html cacheddocs=paginator.posts  cachedlimit=site.paginate %}
     </section>
   </div>
@@ -44,16 +44,16 @@ og_image: /assets/img/site/banner-blog.png
 			{%- assign lastclass ="invisible" -%}
   {%- else -%}
 	{%- endif -%}
-	            <nav aria-label="Blog pages" class="container mt-5 mb-5 text-center">
+	            <nav aria-label="Blog pages" class="container chulapa-pagination my-5">
                 <ul class="md:col-8 md:offset-2 pagination justify-content-around">
                     <li class="page-item {{ firstclass }} ">
                         <a class="page-link border-0 px-3 sm:px-4" href="{{- site.paginate_path | relative_url | replace: '/page:num/', '' -}}" tabindex="-1">
-                            <i class="bi bi-skip-start-fill" aria-hidden="true"></i><span class="visually-hidden">First</span>
+                            <i class="bi bi-skip-start-fill" aria-hidden="true"></i><span class="visually-hidden">First page</span>
                         </a>
                     </li>
                     <li class="page-item {{ prevclass }}">
                         <a class="page-link border-0 px-3 sm:px-4" href="{{- paginator.previous_page_path | relative_url -}}">
-                            <i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Previous</span>
+                            <i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Previous page</span>
                         </a>
                     </li>
                     <li class="d-flex flex-grow-1">
@@ -63,17 +63,17 @@ og_image: /assets/img/site/banner-blog.png
                         <li class="page-item{% if num == paginator.page %} active{% endif %}">
                           <a class="page-link border-0 rounded-0"{% if num == paginator.page %} aria-current="page"{% endif %} href="{%- if num == 1 -%}{{- site.paginate_path | relative_url | replace: '/page:num/', '' -}}
                           {%- else  -%}{{- site.paginate_path | relative_url | replace: ':num', num -}}{%- endif -%}
-                          ">{{- num -}}</a></li>
+                          "><span class="visually-hidden">Page </span>{{- num -}}</a></li>
                       {%- endfor %}
                     </ul>
                     </li>
                     <li class="page-item {{ nextclass }}">
                         <a class="page-link border-0 px-3 sm:px-4" href="{{- paginator.next_page_path | relative_url -}}">
-                            <i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Next</span></a>
+                            <i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Next page</span></a>
                     </li>
                     <li class="page-item {{ lastclass }}">
                         <a class="page-link border-0 px-3 sm:px-4" href="{{- site.paginate_path | relative_url | replace: ':num', paginator.total_pages -}}">
-                            <i class="bi bi-skip-end-fill" aria-hidden="true"></i><span class="visually-hidden">Last</span></a>
+                            <i class="bi bi-skip-end-fill" aria-hidden="true"></i><span class="visually-hidden">Last page</span></a>
                     </li>
                 </ul>
             </nav>
