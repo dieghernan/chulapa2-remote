@@ -835,10 +835,13 @@ body {
   --bs-breadcrumb-link-hover-bg: transparent;
 }
 
-/* Chulapa's tables of contents: show_toc, show_sidetoc and Kramdown's {:toc}. */
-.chulapa-toc {
+/* Chulapa's tables of contents: show_toc, show_sidetoc and Kramdown's {:toc}.
+   Bootstrap's .nav sets its link tokens on itself, so they go on the .nav
+   for show_toc's links to share Kramdown's colors. */
+.chulapa-toc .nav {
   --bs-nav-link-color: var(--bs-fg-body);
   --bs-nav-link-hover-color: var(--bs-link-hover-color);
+  --bs-nav-link-hover-bg: transparent;
 }
 
 .chulapa-toc > .nav > .nav-item > .nav-link,
@@ -851,21 +854,33 @@ body {
   font-size: 0.9em;
 }
 
+/* Kramdown's index looks like the show_toc box (.bg-1 .rounded-5 .py-3
+   .px-5), and its entries take the show_toc links' spacing: Bootstrap's
+   nav gap and link border, the 0.25rem link padding and the .ms-5 indent. */
 #markdown-toc {
-  padding: 1rem 1.5rem;
-  border-radius: var(--bs-radius-5);
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding: var(--bs-spacer-3) var(--bs-spacer-5);
+  border-radius: 0.5rem;
   background-color: var(--bs-bg-1);
   list-style: none;
 }
 
 #markdown-toc ul {
-  padding-inline-start: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding-inline-start: var(--bs-spacer-5);
   list-style: none;
 }
 
 #markdown-toc a {
+  display: block;
+  padding-block: 0.25rem;
   color: var(--bs-fg-body);
   text-decoration: none;
+  border: var(--bs-border-width) solid transparent;
 }
 
 #markdown-toc a:hover {
@@ -1014,6 +1029,136 @@ body {
 
 .chulapa-pagination .page-link {
   border-radius: var(--bs-pagination-border-radius);
+}
+
+/* Chulapa's series navigation (snippets/series-chapters.html): one column
+   per series, up to three side by side on wide screens. */
+.chulapa-series-indices {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--bs-spacer-4) var(--bs-spacer-5);
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 992px) {
+  .chulapa-series-columns-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .chulapa-series-columns-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.chulapa-series-controls {
+  inline-size: max-content;
+  max-inline-size: 100%;
+}
+
+/* The progress bar fills with the primary on a darker track. */
+.chulapa-series-progress {
+  display: block;
+  inline-size: 100%;
+  block-size: 9px;
+  margin-block: var(--bs-spacer-2);
+  appearance: none;
+  overflow: hidden;
+  color: var(--bs-primary-bg);
+  background-color: var(--bs-bg-3);
+  border: 0;
+  border-radius: var(--bs-radius-pill);
+}
+
+.chulapa-series-progress::-webkit-progress-bar {
+  background-color: var(--bs-bg-3);
+}
+
+.chulapa-series-progress::-webkit-progress-value {
+  background-color: var(--bs-primary-bg);
+}
+
+.chulapa-series-progress::-moz-progress-bar {
+  background-color: var(--bs-primary-bg);
+}
+
+@media (forced-colors: active) {
+  .chulapa-series-progress {
+    appearance: auto;
+  }
+}
+
+/* Previous and next share the progress bar's width in two equal halves. */
+.chulapa-series-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--bs-spacer-1);
+}
+
+/* Previous and next: outlined in the text color, as in chulapa. */
+.chulapa-series-link {
+  --bs-theme-fg: var(--bs-fg-body);
+  --bs-theme-border: var(--bs-fg-body);
+  --bs-theme-bg: var(--bs-fg-body);
+  --bs-theme-contrast: var(--bs-bg-body);
+  justify-content: center;
+}
+
+/* The step that does not apply on the first or last chapter. */
+.chulapa-series-link:disabled {
+  --bs-theme-fg: var(--bs-fg-3);
+  --bs-theme-border: var(--bs-border-color);
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.chulapa-series-item {
+  display: block;
+  min-block-size: 24px;
+  padding-block: 0.125rem;
+}
+
+/* The index sits on the tinted panel, where some skins' link color falls
+   short of 4.5:1 (Focal 4.46:1, Twitter 4.24:1). Mixing in the text color
+   keeps the skin's hue, as chulapa's authored contrast fix did. */
+.chulapa-series-index a {
+  color: color-mix(in oklch, var(--bs-link-color) 70%, var(--bs-fg-body));
+}
+
+.chulapa-series-index a:hover {
+  color: color-mix(in oklch, var(--bs-link-hover-color) 70%, var(--bs-fg-body));
+}
+
+/* Disclosures (series index, BibTeX) mark their state with a chevron that
+   points down once open, in place of the browser's triangle. */
+.chulapa-disclosure > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--bs-spacer-1);
+  inline-size: fit-content;
+  min-block-size: 24px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.chulapa-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.chulapa-disclosure-marker {
+  display: inline-block;
+}
+
+.chulapa-disclosure-marker:dir(rtl) {
+  transform: scaleX(-1);
+}
+
+.chulapa-disclosure[open] > summary > .chulapa-disclosure-marker {
+  transform: rotate(90deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .chulapa-disclosure-marker {
+    transition: transform 0.15s ease-in-out;
+  }
 }
 
 /* Chulapa's cloud entries keep their titles in the text color until hovered. */
@@ -1254,6 +1399,10 @@ body {
   :where(blockquote:not([class], .blockquote *)) > * {
     margin-bottom: 0;
   }
+  /* A quote inside a quote indents without drawing a second border. */
+  :where(blockquote:not([class], .blockquote *) blockquote:not([class])) {
+    border-inline-start: 0;
+  }
 }
 
 /* Content images, as in Chulapa's reboot: centered blocks at most 95% of
@@ -1285,12 +1434,86 @@ article figcaption:is(:not([class]), .caption, .figcaption) {
   margin-block-start: var(--bs-spacer-3);
 }
 
+/* A Markdown image and its .caption, wrapped in a figure at build time
+   (snippets/figure-captions.html). As a table, the figure takes the image's
+   width, up to the 95% box, and the caption, as its table caption, wraps to
+   that width instead of widening it. Narrow images keep a readable caption
+   width, with the image at its start. The caption sits a paragraph's margin
+   below the image, as in chulapa. */
+article .chulapa-figure {
+  display: table;
+  max-inline-size: 95%;
+  min-inline-size: min(20em, 95%);
+  margin: 0 auto var(--bs-spacer-5);
+}
+
+article .chulapa-figure img:not([class]) {
+  max-inline-size: 100%;
+  margin-inline: 0;
+}
+
+article .chulapa-figure > figcaption.caption {
+  display: table-caption;
+  caption-side: bottom;
+  max-inline-size: none;
+  margin: var(--bs-spacer-5) 0 0;
+}
+
 /* Highlighted code blocks: Bootstrap 6 leaves pre without padding, so the
    code would touch the edge of the highlighter background. The padding and
    corners match the callouts. */
 .highlight pre {
   padding: var(--bs-spacer-5);
   border-radius: var(--bs-radius-5);
+}
+
+/* chulapa's copy button, at the top end of a code block in the code's own
+   color. The code scrolls sideways inside the block, so the button stays put,
+   and the block leaves room for it beside the first line. */
+.chulapa-copy-pre {
+  position: relative;
+  padding-inline-end: calc(var(--bs-spacer-5) + 2.25rem);
+  overflow: visible;
+}
+
+.chulapa-copy-pre > code {
+  display: block;
+  overflow-x: auto;
+}
+
+.chulapa-copy-pre > code:focus-visible {
+  outline: var(--bs-focus-ring-width) solid currentcolor;
+  outline-offset: var(--bs-spacer-1);
+}
+
+.chulapa-copy-code {
+  position: absolute;
+  inset-block-start: var(--bs-spacer-3);
+  inset-inline-end: var(--bs-spacer-3);
+  padding: var(--bs-spacer-1) var(--bs-spacer-2);
+  font-size: var(--bs-font-size-sm);
+  line-height: 1;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: var(--bs-radius-3);
+}
+
+.chulapa-copy-code:hover {
+  background: color-mix(in oklch, currentcolor 12%, transparent);
+}
+
+/* The ring takes the code's color: the skin's focus color is meant for the
+   page surface, and a light code block on a dark skin would hide it. */
+.chulapa-copy-code:focus-visible {
+  outline: var(--bs-focus-ring-width) solid currentcolor;
+  outline-offset: 0;
+}
+
+@media print {
+  .chulapa-copy-code {
+    display: none;
+  }
 }
 
 /* Table headers on a soft surface, underlined in the primary color. Chulapa
