@@ -137,6 +137,12 @@ navbar:
         url   : /archive
       - title : Current skin
         url   : /current-skin
+      - title : Minimal header
+        url   : /minimal-header
+      - title : Diagrams and photo viewers
+        url   : /theme-22
+      - title : Metadata and video examples
+        url   : /theme-options
   - title   : Docs
     url     : https://github.com/dieghernan/chulapa2#readme
   - title   : Source code
@@ -290,6 +296,7 @@ exclude:
   - README.md
   - Gemfile
   - vendor
+  - .Rproj
 
 include:
  - _pages

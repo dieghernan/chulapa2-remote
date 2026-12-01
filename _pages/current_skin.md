@@ -16,10 +16,14 @@ show_categories   : true
 show_author       : true
 show_breadcrumb   : true
 show_toc          : true
-show_sidetoc          : true
+show_sidetoc      : true
 ---
 
 This page shows how Bootstrap components look with the current theme
 configuration.
 
-{% include demos/bootstrap-demo.html -%}
+{% include components/navbeforeafter.html -%}
+{% include components/categories.html-%}
+{% include components/tags.html-%}
+
+{% include demos/bootstrap-demo.html  -%}
