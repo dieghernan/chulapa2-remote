@@ -4,7 +4,12 @@ subtitle: Beyond Markdown
 excerpt: kramdown supercharges Markdown with some interesting features.
 categories: [tutorial]
 tags: [starter,syntax,kramdown]
+series:
+  - id: cheatsheets
+    order: 2
 ---
+
+{% include snippets/series-chapters.html %}
 
 ## What’s kramdown?
 

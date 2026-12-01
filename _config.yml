@@ -208,11 +208,11 @@ permalink           : /:year:month:day_:title/
 
 # Optional series map used by the series navigation snippet.
 # Set each series label here and use its ID with a unique integer order in each page's front matter.
-# series:
-#   first-site:
-#     label: First-site guide
-#     part_label: Part
-#     index_label: Series index
+series:
+  cheatsheets:
+    label: Markdown and kramdown cheatsheets
+    part_label: Part
+    index_label: All the cheatsheets
 
 # Defaults https://jekyllrb.com/docs/configuration/front-matter-defaults/
 defaults:
@@ -235,15 +235,19 @@ defaults:
       include_on_feed   : true
       show_date         : true
       show_related      : true
+      related_label     : <h2 class="fs-xl">Related posts</h2>
+      show_random       : true
+      random_label      : <h2 class="fs-xl">More posts</h2>
       show_bottomnavs   : true
       show_sociallinks  : true
       show_comments     : true
       show_tags         : true
       show_categories   : true
       show_author       : true
-      # Enable a citation block on every post (see docs/04-layouts#make-a-post-citable).
-      # citation:
-      #   type: post-weblog
+      # "How to cite this post" after every post, and Google Scholar's meta tags.
+      citation:
+        type: post-weblog
+      google-scholar    : true
       show_breadcrumb   : true
       breadcrumb_list   :
         - label: Blog

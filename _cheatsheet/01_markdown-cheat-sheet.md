@@ -4,7 +4,12 @@ subtitle: The basic syntax of your page
 excerpt: A demo page checking Markdown
 categories: [tutorial]
 tags: [starter,syntax,markdown]
+series:
+  - id: cheatsheets
+    order: 1
 ---
+
+{% include snippets/series-chapters.html %}
 
 ## What’s Markdown?
 
