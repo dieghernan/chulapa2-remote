@@ -29,5 +29,9 @@ These sample images are served by Picsum Photos and require a network connection
 Enable the viewer by passing the unquoted boolean `photoswipe=true` to
 `snippets/masonry.html` or `snippets/carousel.html`.
 
-See the [page and snippet reference](https://dieghernan.github.io/chulapa/docs/04-layouts)
-for configuration details. Both features require Chulapa 2.2.0 or later.
+chulapa2 does not render Mermaid diagrams or open the PhotoSwipe viewer yet:
+the diagram shows as code and the images open as plain links. Both wait for
+the optional behaviors audit in
+[dieghernan/chulapa2#58](https://github.com/dieghernan/chulapa2/issues/58).
+See the [migration guide](https://github.com/dieghernan/chulapa2/blob/main/development/migrating-from-chulapa.md) for the
+current status of each option.

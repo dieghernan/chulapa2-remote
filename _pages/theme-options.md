@@ -39,4 +39,8 @@ ISO 8601 and durations use ISO 8601 durations, such as `PT2M52S`.
    description="Exploring Menorca with a Mavic Pro drone in 2019."
    duration="PT2M52S" %}
 
-[Read the page and snippet reference](https://dieghernan.github.io/chulapa/docs/04-layouts).
+chulapa2 plays the video, but the metadata parameters, `seo_title`, the
+`og_*` options and `schema_image` wait for the metadata audit in
+[dieghernan/chulapa2#58](https://github.com/dieghernan/chulapa2/issues/58).
+See the [migration guide](https://github.com/dieghernan/chulapa2/blob/main/development/migrating-from-chulapa.md) for the
+current status of each option.

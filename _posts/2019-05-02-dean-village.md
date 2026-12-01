@@ -15,7 +15,7 @@ author:
 > From [Wikipedia](https://en.wikipedia.org/wiki/Dean_Village)
 > {: .blockquote-footer }
 
-That was a blockquote with a footer added via kramdown. See [Bootstrap Typography](https://getbootstrap.com/docs/5.3/content/typography/#naming-a-source)
+That was a blockquote with a footer added via kramdown. See [Bootstrap Typography](https://getbootstrap.com/docs/6.0/content/typography/#sources)
 to learn about the `.blockquote-footer` class.
 
 ![Sample photo from Lorem Picsum](https://picsum.photos/id/1031/800/600)
