@@ -62,23 +62,15 @@ analytics_id            :
 
 # goatcounter: https://YOUR-CODE.goatcounter.com/count # Production builds only.
 
-# Search providers
-# Available free search engines:
-# - lunr https://lunrjs.com/
-# - algolia v4 https://www.algolia.com/ - needs further configuration
-# - google custom search engine https://cse.google.es/
+# Search: a navbar icon opens a dialog (also Ctrl+K or Cmd+K), and
+# _pages/search.md lists every result. chulapa2 supports minisearch and fusejs;
+# lunr is retired, and algolia, google and simplesearch are not available yet.
 search:
-  provider              : lunr # Supported providers: lunr, algolia, google, simplesearch and fusejs.
-  label                 :  #default ["Search"] Text on navbar when search is enabled
-  landing_page          : /search.html # Matches the existing search page permalink.
-  maxwords              : 10000  #default [30] Lunr, Simple-Jekyll-Search and Fuse.js only
-  algolia_logo          :  true #Displays algolia logo. Should be set to true if you are on a community plan, otherwise false.
-  show_attrib           :
-
-  # Legacy provider-specific limits take precedence over maxwords.
-  # lunr_maxwords: 30
-  # simplesearch_maxwords: 30
-  # fusejs_maxwords: 30
+  provider              : minisearch # minisearch or fusejs
+  label                 :  #default ["Search"] Name of the navbar icon and placeholder of the search box
+  landing_page          : /search.html # Matches the search page permalink.
+  maxwords              : 10000  #default [30] Words of each page's text in the index
+  show_attrib           :  #default [true] false hides "Powered by MiniSearch"
 
 google_cse_id: #Your cse id
 # This site uses jekyll-algolia plugin https://community.algolia.com/jekyll-algolia/
