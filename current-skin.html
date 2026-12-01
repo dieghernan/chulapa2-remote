@@ -35,6 +35,11 @@
       
       <span><span class="chulapa">chulapa2</span> remote</span>
     </a>
+    <a class="btn-icon chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-remote/search.html"
+       aria-label="Search" title="Search"
+       data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+      <i class="bi bi-search" aria-hidden="true"></i>
+    </a>
     
     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
@@ -137,6 +142,27 @@
     
   </div>
 </nav>
+<dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+  <div class="dialog-header">
+    <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+  </div>
+  <div class="dialog-body">
+    <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+     data-index="/chulapa2-remote/assets/search.json"
+     data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+  <form role="search" action="/chulapa2-remote/search.html" method="get">
+    <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+    <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+           autocomplete="off" spellcheck="false" autofocus>
+  </form>
+  <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+  <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+  <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-remote/search.html">See all results</a></p>
+  <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+</div>
+  </div>
+</dialog>
 
 
     </header>
@@ -2616,6 +2642,25 @@ configuration.</p>
 </div>
 
       </article>
+      <div class="chulapa-sidetoc lg:col-2 print:d-none">
+        <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+          <button class="btn-solid theme-inverse rounded-pill" type="button"
+                  data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+            <i class="bi bi-list" aria-hidden="true"></i>On this page
+          </button>
+        </div>
+        <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+          <div class="drawer-header">
+            <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+          </div>
+          <div class="drawer-body">
+            <nav id="sidetoc" aria-label="Side table of contents">
+              <ul class="nav flex-column"><li class="nav-item d-block"><a href="#bsd-navbars" class="nav-link">Navbars</a></li><li class="nav-item d-block"><a href="#bsd-buttons" class="nav-link">Buttons</a></li><li class="nav-item d-block"><a href="#bsd-typography" class="nav-link">Typography</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#bsd-prose-title" class="nav-link">Prose wrapper</a></li></ul></li><li class="nav-item d-block"><a href="#bsd-tables" class="nav-link">Tables</a></li><li class="nav-item d-block"><a href="#bsd-forms" class="nav-link">Forms</a></li><li class="nav-item d-block"><a href="#bsd-navs" class="nav-link">Navs</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#bsd-scroll-1" class="nav-link">Section 1</a></li><li class="nav-item d-block"><a href="#bsd-scroll-2" class="nav-link">Section 2</a></li><li class="nav-item d-block"><a href="#bsd-scroll-3" class="nav-link">Section 3</a></li></ul></li></ul></li><li class="nav-item d-block"><a href="#bsd-indicators" class="nav-link">Indicators</a></li><li class="nav-item d-block"><a href="#bsd-progress" class="nav-link">Progress</a></li><li class="nav-item d-block"><a href="#bsd-containers" class="nav-link">Containers</a></li><li class="nav-item d-block"><a href="#bsd-overlays" class="nav-link">Dialogs and overlays</a></li><li class="nav-item d-block"><a href="#bsd-helpers" class="nav-link">Helpers and utilities</a></li></ul>
+            </nav>
+          </div>
+        </dialog>
+      </div>
     </div>
     <div class="row justify-content-center">
       <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
@@ -2640,24 +2685,6 @@ configuration.</p>
       </div>
     </div>
   </div>
-  <div class="chulapa-navbar chulapa-sidetoc">
-    <button class="btn-solid theme-primary chulapa-sidetoc-toggle position-fixed start-0 z-fixed rounded-start-0 rounded-end opacity-50" type="button"
-            data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc"
-            aria-label="Open the table of contents" title="Table of contents">
-      <i class="bi bi-plus-lg" aria-hidden="true"></i>
-    </button>
-    <dialog class="drawer drawer-start" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
-      <div class="drawer-header">
-        <h2 class="drawer-title fs-lg" id="chulapa-sidetoc-title">Current skin</h2>
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
-      </div>
-      <div class="drawer-body">
-        <nav id="sidetoc" aria-label="Side table of contents">
-          <ul class="navbar-nav"><li class="nav-item d-block"><a href="#bsd-navbars" class="nav-link">Navbars</a></li><li class="nav-item d-block"><a href="#bsd-buttons" class="nav-link">Buttons</a></li><li class="nav-item d-block"><a href="#bsd-typography" class="nav-link">Typography</a><ul class="navbar-nav ms-5"><li class="nav-item d-block"><a href="#bsd-prose-title" class="nav-link">Prose wrapper</a></li></ul></li><li class="nav-item d-block"><a href="#bsd-tables" class="nav-link">Tables</a></li><li class="nav-item d-block"><a href="#bsd-forms" class="nav-link">Forms</a></li><li class="nav-item d-block"><a href="#bsd-navs" class="nav-link">Navs</a><ul class="navbar-nav ms-5"><li class="nav-item d-block"><a href="#bsd-scroll-1" class="nav-link">Section 1</a></li><li class="nav-item d-block"><a href="#bsd-scroll-2" class="nav-link">Section 2</a></li><li class="nav-item d-block"><a href="#bsd-scroll-3" class="nav-link">Section 3</a></li></ul></li></ul></li><li class="nav-item d-block"><a href="#bsd-indicators" class="nav-link">Indicators</a></li><li class="nav-item d-block"><a href="#bsd-progress" class="nav-link">Progress</a></li><li class="nav-item d-block"><a href="#bsd-containers" class="nav-link">Containers</a></li><li class="nav-item d-block"><a href="#bsd-overlays" class="nav-link">Dialogs and overlays</a></li><li class="nav-item d-block"><a href="#bsd-helpers" class="nav-link">Helpers and utilities</a></li></ul>
-        </nav>
-      </div>
-    </dialog>
-  </div>
 </main>
 
     <footer class="chulapa-footer mt-auto py-3">
@@ -2680,6 +2707,8 @@ configuration.</p>
     <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/sidetoc.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/search.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js"></script>
     <!-- start custom scripts to be placed at the bottom of the page -->
 

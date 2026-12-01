@@ -39,6 +39,11 @@
       
       <span><span class="chulapa">chulapa2</span> remote</span>
     </a>
+    <a class="btn-icon chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-remote/search.html"
+       aria-label="Search" title="Search"
+       data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+      <i class="bi bi-search" aria-hidden="true"></i>
+    </a>
     
     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
@@ -141,6 +146,27 @@
     
   </div>
 </nav>
+<dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+  <div class="dialog-header">
+    <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+  </div>
+  <div class="dialog-body">
+    <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+     data-index="/chulapa2-remote/assets/search.json"
+     data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+  <form role="search" action="/chulapa2-remote/search.html" method="get">
+    <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+    <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+           autocomplete="off" spellcheck="false" autofocus>
+  </form>
+  <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+  <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+  <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-remote/search.html">See all results</a></p>
+  <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+</div>
+  </div>
+</dialog>
 
 
     </header>
@@ -251,7 +277,7 @@
           <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
             <div class="d-flex align-items-center gap-3">
               <h2 class="fs-xl">Related posts</h2>
-              <div class="d-flex gap-2 ms-auto">
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
                 <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="prev" aria-label="Previous related articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
                 <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-related" data-bs-slide="next" aria-label="Next related articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
               </div>
@@ -276,7 +302,7 @@
           <div class="carousel contains-inline chulapa-recommendations" id="chulapa-random" data-bs-ends="stop">
             <div class="d-flex align-items-center gap-3">
               <h2 class="fs-xl">More posts</h2>
-              <div class="d-flex gap-2 ms-auto">
+              <div class="chulapa-recommendations-controls gap-2 ms-auto">
                 <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-random" data-bs-slide="prev" aria-label="Previous random articles"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
                 <button class="btn-icon btn-sm" type="button" data-bs-target="#chulapa-random" data-bs-slide="next" aria-label="Next random articles"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
               </div>
@@ -323,6 +349,7 @@
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/navbar.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/carousel.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/search.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js"></script>
     <!-- start custom scripts to be placed at the bottom of the page -->
 
