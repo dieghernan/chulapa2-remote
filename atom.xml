@@ -1,0 +1,870 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-US">
+  <generator uri="https://dieghernan.github.io/chulapa2/">chulapa2</generator>
+  <link href="https://dieghernan.github.io/chulapa2-remote/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://dieghernan.github.io/chulapa2-remote/" rel="alternate" type="text/html" />
+  <updated>2026-12-01T00:00:00+00:00</updated>
+  <id>https://dieghernan.github.io/chulapa2-remote/atom.xml</id>
+  <title type="text">chulapa2 remote | chulapa2 remote-theme example</title>
+  <subtitle type="text">chulapa2 remote-theme example</subtitle>
+  
+  <author>
+    <name>Your Name</name>
+    
+  </author>
+  
+  <rights>(c) 2026, Your Name</rights>
+  
+  <entry>
+    <title type="text">Un post en español</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/" rel="alternate" type="text/html" title="Un post en español" />
+    <published>2026-12-01T00:00:00+00:00</published>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/">&lt;p&gt;El idioma de cada página&lt;/p&gt;&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;Este post fija &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;lang: es&lt;/code&gt; en su front matter. La página se declara en
+español y la fecha de la cabecera usa los nombres de los meses en español,
+mientras el resto del sitio sigue en inglés.&lt;/p&gt;
+
+&lt;div class=&quot;language-yaml highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;na&quot;&gt;lang&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;es&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;Este post fija &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;lang: es&lt;/code&gt; en su front matter. La página se declara en
+español y la fecha de la cabecera usa los nombres de los meses en español,
+mientras el resto del sitio sigue en inglés.&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="demo" />
+    <category term="language" />
+    </entry>
+  <entry>
+    <title type="text">Media and callouts</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20261201_media-and-callouts/" rel="alternate" type="text/html" title="Media and callouts" />
+    <published>2026-12-01T00:00:00+00:00</published>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20261201_media-and-callouts/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20261201_media-and-callouts/">&lt;p&gt;Videos, Spotify, galleries and the five callouts&lt;/p&gt;&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;chulapa2 keeps chulapa’s media snippets at their paths, so a post includes
+them with one line of Liquid. Callouts are Kramdown classes on any block.&lt;/p&gt;
+
+&lt;h2 id=&quot;callouts&quot;&gt;Callouts&lt;/h2&gt;
+
+&lt;p&gt;Add a callout class after a paragraph, as in &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;{: .callout-note}&lt;/code&gt;.&lt;/p&gt;
+
+&lt;p class=&quot;callout-note&quot; role=&quot;note&quot; aria-label=&quot;Note&quot;&gt;Check the &lt;a href=&quot;https://github.com/dieghernan/chulapa2#readme&quot;&gt;snippet reference&lt;/a&gt; for every parameter.&lt;/p&gt;
+
+&lt;p class=&quot;callout-tip&quot; role=&quot;note&quot; aria-label=&quot;Tip&quot;&gt;Pin the theme to a commit with &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;remote_theme: dieghernan/chulapa2@&amp;lt;commit&amp;gt;&lt;/code&gt;.&lt;/p&gt;
+
+&lt;p class=&quot;callout-important&quot; role=&quot;note&quot; aria-label=&quot;Important&quot;&gt;Galleries take external URLs or images of the site itself.&lt;/p&gt;
+
+&lt;p class=&quot;callout-warning&quot; role=&quot;note&quot; aria-label=&quot;Warning&quot;&gt;Players load their provider’s page when they come into view.&lt;/p&gt;
+
+&lt;p class=&quot;callout-caution&quot; role=&quot;note&quot; aria-label=&quot;Caution&quot;&gt;Font Awesome icons need the opt-in integration, which chulapa2 does not have yet.&lt;/p&gt;
+
+&lt;h2 id=&quot;video&quot;&gt;Video&lt;/h2&gt;
+
+&lt;div class=&quot;language-liquid highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;cp&quot;&gt;{%&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;include&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;snippets/video.html&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;provider&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;youtube&quot;&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;id&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;1hXYuWTWVww&quot;&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;name&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;Menorca - Isla Bonita&quot;&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;cp&quot;&gt;%}&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;iframe class=&quot;d-block w-100 ratio-16x9 rounded-5 border-0 my-5&quot; src=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; title=&quot;Menorca - Isla Bonita&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+
+&lt;p&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;provider&lt;/code&gt; also accepts &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;vimeo&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;dailymotion&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;google-drive&lt;/code&gt; and
+&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;bilibili&lt;/code&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;fileurl&lt;/code&gt; plays a video file. &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;snippets/youtube.html&lt;/code&gt; is a
+shortcut for YouTube.&lt;/p&gt;
+
+&lt;h2 id=&quot;spotify&quot;&gt;Spotify&lt;/h2&gt;
+
+&lt;div class=&quot;language-liquid highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;cp&quot;&gt;{%&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;include&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;snippets/spotify.html&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;id&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;51UMKmK4msZFxtUhOu06zs&quot;&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;title&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;Belief by John Mayer on Spotify&quot;&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;cp&quot;&gt;%}&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;iframe class=&quot;chulapa-spotify d-block w-100 rounded-5 border-0 my-5&quot; src=&quot;https://open.spotify.com/embed/track/51UMKmK4msZFxtUhOu06zs&quot; title=&quot;Belief by John Mayer on Spotify&quot; height=&quot;152&quot; loading=&quot;lazy&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture&quot;&gt;&lt;/iframe&gt;
+&lt;p class=&quot;visually-hidden-focusable&quot;&gt;&lt;a href=&quot;https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs&quot;&gt;Open Belief by John Mayer on Spotify&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;galleries&quot;&gt;Galleries&lt;/h2&gt;
+
+&lt;p&gt;Both galleries take a comma-separated list of image URLs in &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;external&lt;/code&gt;, or
+the site’s own images through &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;internal&lt;/code&gt;.&lt;/p&gt;
+
+&lt;h3 id=&quot;masonry&quot;&gt;Masonry&lt;/h3&gt;
+
+&lt;div class=&quot;language-liquid highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;cp&quot;&gt;{%&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;include&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;snippets/masonry.html&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;external&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;sample_gallery&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;cp&quot;&gt;%}&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;div class=&quot;chulapa-masonry my-5&quot;&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;Gallery image 1&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;Gallery image 2&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;Gallery image 3&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;Gallery image 4&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;Gallery image 5&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;Gallery image 6&quot; loading=&quot;lazy&quot; /&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;carousel&quot;&gt;Carousel&lt;/h3&gt;
+
+&lt;div class=&quot;language-liquid highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;cp&quot;&gt;{%&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;include&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;snippets/carousel.html&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;external&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;sample_gallery&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;controls&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;kc&quot;&gt;true&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;indicators&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;kc&quot;&gt;true&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;cp&quot;&gt;%}&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;div class=&quot;carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5&quot; id=&quot;chulapa-carousel-228&quot; role=&quot;region&quot; aria-roledescription=&quot;carousel&quot; aria-label=&quot;Images&quot; data-bs-autoplay=&quot;true&quot; data-bs-interval=&quot;5000&quot;&gt;
+  &lt;div class=&quot;carousel-inner&quot;&gt;
+    &lt;div class=&quot;carousel-item active&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 1 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 2 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 3 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 4 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 5 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 6 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;d-flex flex-wrap align-items-center justify-content-center gap-3&quot;&gt;
+    &lt;button class=&quot;btn-icon&quot; type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide=&quot;prev&quot; aria-label=&quot;Previous image&quot;&gt;&lt;span class=&quot;carousel-icon-prev&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+    &lt;button class=&quot;btn-icon carousel-control-play-pause&quot; type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; aria-label=&quot;Pause slideshow&quot; data-bs-pause-label=&quot;Pause slideshow&quot; data-bs-play-label=&quot;Play slideshow&quot;&gt;&lt;span class=&quot;carousel-icon-pause&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;carousel-icon-play&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+    &lt;div class=&quot;carousel-indicators&quot;&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;0&quot; aria-label=&quot;Show image 1&quot; class=&quot;active&quot; aria-current=&quot;true&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;1&quot; aria-label=&quot;Show image 2&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;2&quot; aria-label=&quot;Show image 3&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;3&quot; aria-label=&quot;Show image 4&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;4&quot; aria-label=&quot;Show image 5&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;5&quot; aria-label=&quot;Show image 6&quot;&gt;&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;button class=&quot;btn-icon&quot; type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide=&quot;next&quot; aria-label=&quot;Next image&quot;&gt;&lt;span class=&quot;carousel-icon-next&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">The media snippets and callout classes that chulapa2 brings back from chulapa.</summary>
+    <category term="posts" />
+    <category term="demo" />
+    <category term="image" />
+    <category term="kramdown" />
+    <category term="media" />
+    </entry>
+  <entry>
+    <title type="text">Chulapa components sink</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20201231_chulapa-sink/" rel="alternate" type="text/html" title="Chulapa components sink" />
+    <published>2020-12-31T00:00:00+00:00</published>
+    <updated>2026-11-20T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20201231_chulapa-sink/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20201231_chulapa-sink/">&lt;p&gt;Every Chulapa feature rebuilt so far&lt;/p&gt;&lt;img src=&quot;https://picsum.photos/id/1018/2000/2000&quot; alt=&quot;&quot;&gt;&lt;p&gt;2 min.&lt;/p&gt;
+    
+&lt;!-- chulapa-search-skip --&gt;
+&lt;div class=&quot;chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5&quot;&gt;
+  &lt;div class=&quot;chulapa-series&quot;&gt;
+    
+    &lt;p class=&quot;fw-bold mb-0&quot;&gt;Demos&lt;/p&gt;
+    &lt;p class=&quot;mb-0&quot;&gt;Demo 1 of 2&lt;/p&gt;
+    &lt;div class=&quot;chulapa-series-controls&quot;&gt;
+      &lt;progress class=&quot;chulapa-series-progress&quot; value=&quot;1&quot; max=&quot;2&quot; aria-label=&quot;Demos progress, Demo 1 of 2&quot;&gt;1 of 2&lt;/progress&gt;
+      &lt;nav class=&quot;chulapa-series-nav&quot; aria-label=&quot;Demos previous and next&quot;&gt;
+        &lt;button type=&quot;button&quot; class=&quot;btn-outline btn-sm chulapa-series-link&quot; disabled=&quot;&quot;&gt;&lt;i class=&quot;bi bi-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Previous&lt;/button&gt;
+        &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+    &lt;details class=&quot;chulapa-series-index chulapa-disclosure mt-2&quot;&gt;
+      &lt;summary&gt;&lt;i class=&quot;bi bi-chevron-right chulapa-disclosure-marker&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
+      &lt;nav aria-label=&quot;Demos&quot;&gt;
+        &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
+        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;Chulapa components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a class=&quot;chulapa-series-item&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/nav&gt;
+    &lt;/details&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- /chulapa-search-skip --&gt;
+
+&lt;ul id=&quot;markdown-toc&quot;&gt;
+  &lt;li&gt;&lt;a href=&quot;#the-market&quot; id=&quot;markdown-toc-the-market&quot;&gt;The market&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#the-tables&quot; id=&quot;markdown-toc-the-tables&quot;&gt;The tables&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#callouts&quot; id=&quot;markdown-toc-callouts&quot;&gt;Callouts&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#task-list-and-footnotes&quot; id=&quot;markdown-toc-task-list-and-footnotes&quot;&gt;Task list and footnotes&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#table&quot; id=&quot;markdown-toc-table&quot;&gt;Table&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#code&quot; id=&quot;markdown-toc-code&quot;&gt;Code&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#series-navigation&quot; id=&quot;markdown-toc-series-navigation&quot;&gt;Series navigation&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#media&quot; id=&quot;markdown-toc-media&quot;&gt;Media&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#galleries&quot; id=&quot;markdown-toc-galleries&quot;&gt;Galleries&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#external&quot; id=&quot;markdown-toc-external&quot;&gt;External&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#internal&quot; id=&quot;markdown-toc-internal&quot;&gt;Internal&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#masonry&quot; id=&quot;markdown-toc-masonry&quot;&gt;Masonry&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#carousel&quot; id=&quot;markdown-toc-carousel&quot;&gt;Carousel&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#internal-1&quot; id=&quot;markdown-toc-internal-1&quot;&gt;Internal&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#map&quot; id=&quot;markdown-toc-map&quot;&gt;Map&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;the-market&quot;&gt;The market&lt;/h2&gt;
+
+&lt;p&gt;The stalls open early, and &lt;a href=&quot;#the-tables&quot;&gt;the shared tables&lt;/a&gt; fill before noon.&lt;/p&gt;
+
+&lt;h3 id=&quot;the-tables&quot;&gt;The tables&lt;/h3&gt;
+
+&lt;p&gt;Visitors compare prices and stay for a second round.&lt;/p&gt;
+
+&lt;figure&gt;
+  &lt;blockquote class=&quot;blockquote&quot;&gt;
+    &lt;p&gt;The market is the heart of the square.&lt;/p&gt;
+  &lt;/blockquote&gt;
+  &lt;figcaption class=&quot;blockquote-footer&quot;&gt;A local vendor&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;Ask for the market’s own bread.&lt;/p&gt;
+
+  &lt;blockquote&gt;
+    &lt;p&gt;A nested quote keeps its indent without a second border.&lt;/p&gt;
+  &lt;/blockquote&gt;
+
+  &lt;p&gt;Then find a table outside.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;figure class=&quot;figure&quot;&gt;
+  &lt;img class=&quot;figure-img img-fluid rounded&quot; src=&quot;https://picsum.photos/id/289/800/500&quot; width=&quot;800&quot; height=&quot;500&quot; alt=&quot;A test photograph&quot; /&gt;
+  &lt;figcaption class=&quot;figure-caption&quot;&gt;Stalls at opening time&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://picsum.photos/id/289/800/500&quot; alt=&quot;A test photograph&quot; /&gt;&lt;/p&gt;
+
+&lt;p class=&quot;caption&quot;&gt;Stalls at closing time, after the last round of the day.&lt;/p&gt;
+
+&lt;h2 id=&quot;callouts&quot;&gt;Callouts&lt;/h2&gt;
+
+&lt;p class=&quot;callout-note&quot; role=&quot;note&quot; aria-label=&quot;Note&quot;&gt;Review the &lt;a href=&quot;#task-list-and-footnotes&quot;&gt;opening hours&lt;/a&gt; before you go.&lt;/p&gt;
+
+&lt;p class=&quot;callout-tip&quot; role=&quot;note&quot; aria-label=&quot;Tip&quot;&gt;Arrive early to &lt;a href=&quot;#task-list-and-footnotes&quot;&gt;find a table&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p class=&quot;callout-important&quot; role=&quot;note&quot; aria-label=&quot;Important&quot;&gt;Some stalls &lt;a href=&quot;#task-list-and-footnotes&quot;&gt;close on Mondays&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p class=&quot;callout-warning&quot; role=&quot;note&quot; aria-label=&quot;Warning&quot;&gt;Card payments may need a &lt;a href=&quot;#task-list-and-footnotes&quot;&gt;minimum amount&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p class=&quot;callout-caution&quot; role=&quot;note&quot; aria-label=&quot;Caution&quot;&gt;Do not leave &lt;a href=&quot;#task-list-and-footnotes&quot;&gt;bags&lt;/a&gt; unattended.&lt;/p&gt;
+
+&lt;h2 id=&quot;task-list-and-footnotes&quot;&gt;Task list and footnotes&lt;/h2&gt;
+
+&lt;ul class=&quot;task-list&quot;&gt;
+  &lt;li class=&quot;task-list-item&quot;&gt;&lt;input type=&quot;checkbox&quot; class=&quot;task-list-item-checkbox&quot; disabled=&quot;disabled&quot; checked=&quot;checked&quot; /&gt;Check the opening hours.&lt;/li&gt;
+  &lt;li class=&quot;task-list-item&quot;&gt;&lt;input type=&quot;checkbox&quot; class=&quot;task-list-item-checkbox&quot; disabled=&quot;disabled&quot; /&gt;Bring a reusable bag.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;The market opens on Sundays and public holidays.&lt;sup id=&quot;fnref:hours&quot;&gt;&lt;a href=&quot;#fn:hours&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;table&quot;&gt;Table&lt;/h2&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Stall&lt;/th&gt;
+      &lt;th&gt;Opens&lt;/th&gt;
+      &lt;th&gt;Closes&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Fruit&lt;/td&gt;
+      &lt;td&gt;08:00&lt;/td&gt;
+      &lt;td&gt;14:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Bakery&lt;/td&gt;
+      &lt;td&gt;07:30&lt;/td&gt;
+      &lt;td&gt;13:30&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;h2 id=&quot;code&quot;&gt;Code&lt;/h2&gt;
+
+&lt;div class=&quot;language-ruby highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nb&quot;&gt;puts&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;The market opens at 08:00&quot;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;series-navigation&quot;&gt;Series navigation&lt;/h2&gt;
+
+&lt;!-- chulapa-search-skip --&gt;
+&lt;div class=&quot;chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5&quot;&gt;
+  &lt;div class=&quot;chulapa-series&quot;&gt;
+    
+    &lt;p class=&quot;fw-bold mb-0&quot;&gt;Demos&lt;/p&gt;
+    &lt;p class=&quot;mb-0&quot;&gt;Demo 1 of 2&lt;/p&gt;
+    &lt;div class=&quot;chulapa-series-controls&quot;&gt;
+      &lt;progress class=&quot;chulapa-series-progress&quot; value=&quot;1&quot; max=&quot;2&quot; aria-label=&quot;Demos progress, Demo 1 of 2&quot;&gt;1 of 2&lt;/progress&gt;
+      &lt;nav class=&quot;chulapa-series-nav&quot; aria-label=&quot;Demos previous and next&quot;&gt;
+        &lt;button type=&quot;button&quot; class=&quot;btn-outline btn-sm chulapa-series-link&quot; disabled=&quot;&quot;&gt;&lt;i class=&quot;bi bi-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Previous&lt;/button&gt;
+        &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+    &lt;details class=&quot;chulapa-series-index chulapa-disclosure mt-2&quot;&gt;
+      &lt;summary&gt;&lt;i class=&quot;bi bi-chevron-right chulapa-disclosure-marker&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
+      &lt;nav aria-label=&quot;Demos&quot;&gt;
+        &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
+        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;Chulapa components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a class=&quot;chulapa-series-item&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/nav&gt;
+    &lt;/details&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- /chulapa-search-skip --&gt;
+
+&lt;h2 id=&quot;media&quot;&gt;Media&lt;/h2&gt;
+
+&lt;iframe class=&quot;d-block w-100 ratio-16x9 rounded-5 border-0 my-5&quot; src=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; title=&quot;Menorca - Isla Bonita&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+
+&lt;iframe class=&quot;chulapa-spotify d-block w-100 rounded-5 border-0 my-5&quot; src=&quot;https://open.spotify.com/embed/track/51UMKmK4msZFxtUhOu06zs&quot; title=&quot;Belief by John Mayer on Spotify&quot; height=&quot;152&quot; loading=&quot;lazy&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture&quot;&gt;&lt;/iframe&gt;
+&lt;p class=&quot;visually-hidden-focusable&quot;&gt;&lt;a href=&quot;https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs&quot;&gt;Open Belief by John Mayer on Spotify&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;galleries&quot;&gt;Galleries&lt;/h2&gt;
+
+&lt;h3 id=&quot;external&quot;&gt;External&lt;/h3&gt;
+
+&lt;div class=&quot;chulapa-masonry my-5&quot;&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;Gallery image 1&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;Gallery image 2&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;Gallery image 3&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;Gallery image 4&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;Gallery image 5&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;Gallery image 6&quot; loading=&quot;lazy&quot; /&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;internal&quot;&gt;Internal&lt;/h3&gt;
+
+&lt;h2 id=&quot;masonry&quot;&gt;Masonry&lt;/h2&gt;
+
+&lt;h3 id=&quot;carousel&quot;&gt;Carousel&lt;/h3&gt;
+
+&lt;div class=&quot;carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5&quot; id=&quot;chulapa-carousel-228&quot; role=&quot;region&quot; aria-roledescription=&quot;carousel&quot; aria-label=&quot;Images&quot; data-bs-autoplay=&quot;true&quot; data-bs-interval=&quot;4000&quot;&gt;
+  &lt;div class=&quot;carousel-inner&quot;&gt;
+    &lt;div class=&quot;carousel-item active&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 1 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 2 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 3 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 4 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 5 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 6 of 6&quot;&gt;
+      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;d-flex flex-wrap align-items-center justify-content-center gap-3&quot;&gt;
+    &lt;button class=&quot;btn-icon&quot; type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide=&quot;prev&quot; aria-label=&quot;Previous image&quot;&gt;&lt;span class=&quot;carousel-icon-prev&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+    &lt;button class=&quot;btn-icon carousel-control-play-pause&quot; type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; aria-label=&quot;Pause slideshow&quot; data-bs-pause-label=&quot;Pause slideshow&quot; data-bs-play-label=&quot;Play slideshow&quot;&gt;&lt;span class=&quot;carousel-icon-pause&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;carousel-icon-play&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+    &lt;div class=&quot;carousel-indicators&quot;&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;0&quot; aria-label=&quot;Show image 1&quot; class=&quot;active&quot; aria-current=&quot;true&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;1&quot; aria-label=&quot;Show image 2&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;2&quot; aria-label=&quot;Show image 3&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;3&quot; aria-label=&quot;Show image 4&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;4&quot; aria-label=&quot;Show image 5&quot;&gt;&lt;/button&gt;
+      &lt;button type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide-to=&quot;5&quot; aria-label=&quot;Show image 6&quot;&gt;&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;button class=&quot;btn-icon&quot; type=&quot;button&quot; data-bs-target=&quot;#chulapa-carousel-228&quot; data-bs-slide=&quot;next&quot; aria-label=&quot;Next image&quot;&gt;&lt;span class=&quot;carousel-icon-next&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;internal-1&quot;&gt;Internal&lt;/h3&gt;
+
+&lt;h2 id=&quot;map&quot;&gt;Map&lt;/h2&gt;
+
+&lt;p&gt;A Leaflet map, as in Chulapa’s skin demo. Its tiles and markers keep
+Leaflet’s square corners.&lt;/p&gt;
+
+&lt;link rel=&quot;stylesheet&quot; href=&quot;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&quot; integrity=&quot;sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=&quot; crossorigin=&quot;anonymous&quot; /&gt;
+
+&lt;div id=&quot;sink-leaflet-map&quot; class=&quot;leaflet-container my-3&quot; style=&quot;height: 22rem&quot; role=&quot;region&quot; aria-label=&quot;Leaflet map&quot; hidden=&quot;&quot;&gt;&lt;/div&gt;
+&lt;p&gt;&lt;span id=&quot;sink-leaflet-status&quot; role=&quot;status&quot;&gt;&lt;/span&gt;&lt;a href=&quot;https://www.openstreetmap.org/#map=13/40.4153/-3.7074&quot;&gt;Open the map on OpenStreetMap&lt;/a&gt;&lt;/p&gt;
+&lt;script src=&quot;https://unpkg.com/leaflet@1.9.4/dist/leaflet.js&quot; integrity=&quot;sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=&quot; crossorigin=&quot;anonymous&quot; defer=&quot;&quot;&gt;&lt;/script&gt;
+
+&lt;script&gt;
+  document.addEventListener(&quot;DOMContentLoaded&quot;, () =&gt; {
+    const container = document.getElementById(&quot;sink-leaflet-map&quot;);
+    // Leaflet needs its stylesheet to position and clip the map tiles.
+    if (!window.L || getComputedStyle(container).overflowX !== &quot;hidden&quot;) return;
+    container.hidden = false;
+    const map = L.map(container, { scrollWheelZoom: false }).setView([40.4153, -3.7074], 13);
+    const tiles = L.tileLayer(&quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;, {
+      attribution: &apos;&amp;copy; &lt;a href=&quot;https://www.openstreetmap.org/copyright&quot;&gt;OpenStreetMap&lt;/a&gt; contributors&apos;
+    });
+    let loadedTile = false;
+    tiles.once(&quot;tileload&quot;, () =&gt; { loadedTile = true; });
+    tiles.once(&quot;load&quot;, () =&gt; {
+      if (!loadedTile) document.getElementById(&quot;sink-leaflet-status&quot;).textContent = &quot;Map imagery could not be loaded. &quot;;
+    });
+    tiles.addTo(map);
+    L.marker([40.4153, -3.7074]).addTo(map).bindPopup(&quot;Plaza Mayor&quot;).openPopup();
+  });
+&lt;/script&gt;
+
+&lt;div class=&quot;footnotes&quot; role=&quot;doc-endnotes&quot;&gt;
+  &lt;ol&gt;
+    &lt;li id=&quot;fn:hours&quot;&gt;
+      &lt;p&gt;Some stalls open later in winter. &lt;a href=&quot;#fnref:hours&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;uarr;&lt;/a&gt;&lt;/p&gt;
+    &lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/div&gt;
+</content>
+    <author>
+      <name>Guest Author</name>
+      <uri>https://example.com/guest/</uri>
+    </author>
+    <summary type="html">
+&lt;!-- chulapa-search-skip --&gt;
+&lt;div class=&quot;chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5&quot;&gt;
+  &lt;div class=&quot;chulapa-series&quot;&gt;
+    
+    &lt;p class=&quot;fw-bold mb-0&quot;&gt;Demos&lt;/p&gt;
+    &lt;p class=&quot;mb-0&quot;&gt;Demo 1 of 2&lt;/p&gt;
+    &lt;div class=&quot;chulapa-series-controls&quot;&gt;
+      &lt;progress class=&quot;chulapa-series-progress&quot; value=&quot;1&quot; max=&quot;2&quot; aria-label=&quot;Demos progress, Demo 1 of 2&quot;&gt;1 of 2&lt;/progress&gt;
+      &lt;nav class=&quot;chulapa-series-nav&quot; aria-label=&quot;Demos previous and next&quot;&gt;
+        &lt;button type=&quot;button&quot; class=&quot;btn-outline btn-sm chulapa-series-link&quot; disabled=&quot;&quot;&gt;&lt;i class=&quot;bi bi-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Previous&lt;/button&gt;
+        &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+    &lt;details class=&quot;chulapa-series-index chulapa-disclosure mt-2&quot;&gt;
+      &lt;summary&gt;&lt;i class=&quot;bi bi-chevron-right chulapa-disclosure-marker&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
+      &lt;nav aria-label=&quot;Demos&quot;&gt;
+        &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
+        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;Chulapa components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a class=&quot;chulapa-series-item&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/nav&gt;
+    &lt;/details&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- /chulapa-search-skip --&gt;
+</summary>
+    <category term="posts" />
+    <category term="current-theme" />
+    <category term="demo" />
+    <category term="header-hero" />
+    <category term="image" />
+    <category term="madrid" />
+    <category term="skin" />
+    </entry>
+  <entry>
+    <title type="text">The Aqueduct of Segovia</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20191127_acueduct-of-segovia/" rel="alternate" type="text/html" title="The Aqueduct of Segovia" />
+    <published>2019-11-27T00:00:00+00:00</published>
+    <updated>2019-11-27T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20191127_acueduct-of-segovia/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20191127_acueduct-of-segovia/">&lt;p&gt;20 centuries ago&lt;/p&gt;&lt;img src=&quot;https://picsum.photos/id/1040/1024/768&quot; alt=&quot;&quot;&gt;&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;The &lt;strong&gt;Aqueduct of Segovia&lt;/strong&gt; (Spanish: &lt;em&gt;Acueducto de Segovia&lt;/em&gt;; more accurately, the aqueduct bridge) is a Roman aqueduct in Segovia, Spain. It is one of the best-preserved elevated Roman aqueducts and the foremost symbol of Segovia, as evidenced by its presence on the city’s coat of arms.&lt;/p&gt;
+</content>
+    <author>
+      <name>Guest author</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;The &lt;strong&gt;Aqueduct of Segovia&lt;/strong&gt; (Spanish: &lt;em&gt;Acueducto de Segovia&lt;/em&gt;; more accurately, the aqueduct bridge) is a Roman aqueduct in Segovia, Spain. It is one of the best-preserved elevated Roman aqueducts and the foremost symbol of Segovia, as evidenced by its presence on the city’s coat of arms.&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="downtown" />
+    <category term="image" />
+    <category term="landscape" />
+    <category term="project-links" />
+    <category term="trips" />
+    <category term="wikipedia" />
+    </entry>
+  <entry>
+    <title type="text">A landing page</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20190803_landing-page/" rel="alternate" type="text/html" title="A landing page" />
+    <published>2019-08-03T00:00:00+00:00</published>
+    <updated>2019-08-03T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20190803_landing-page/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20190803_landing-page/">&lt;p&gt;With image header&lt;/p&gt;&lt;img src=&quot;https://picsum.photos/id/1015/1200/400&quot; alt=&quot;&quot;&gt;&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;A simple landing page with an image on top.&lt;/p&gt;
+</content>
+    <author>
+      <name>Octocat</name>
+      <uri>https://github.com/github/</uri>
+    </author>
+    <summary type="html">&lt;p&gt;A simple landing page with an image on top.&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="demo" />
+    <category term="example" />
+    <category term="guest-author" />
+    <category term="image" />
+    <category term="layout" />
+    </entry>
+  <entry>
+    <title type="text">Dean Village</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/" rel="alternate" type="text/html" title="Dean Village" />
+    <published>2019-05-02T00:00:00+00:00</published>
+    <updated>2019-05-02T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/">&lt;img src=&quot;https://picsum.photos/id/1031/800/600&quot; alt=&quot;&quot;&gt;&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;Dean Village&lt;/strong&gt; (from &lt;em&gt;dene&lt;/em&gt;, meaning ‘&lt;em&gt;deep valley&lt;/em&gt;’) is a former village immediately northwest of the city centre of Edinburgh, Scotland. It was known as the “Water of Leith Village” and was the centre of a successful grain milling area for more than 800 years. At one time there were no fewer than eleven working mills there, driven by the strong currents of the Water of Leith.&lt;/p&gt;
+
+  &lt;p class=&quot;blockquote-footer&quot;&gt;From &lt;a href=&quot;https://en.wikipedia.org/wiki/Dean_Village&quot;&gt;Wikipedia&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;That was a blockquote with a footer added via kramdown. See &lt;a href=&quot;https://getbootstrap.com/docs/6.0/content/typography/#sources&quot;&gt;Bootstrap Typography&lt;/a&gt;
+to learn about the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;.blockquote-footer&lt;/code&gt; class.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://picsum.photos/id/1031/800/600&quot; alt=&quot;Sample photo from Lorem Picsum&quot; /&gt;&lt;/p&gt;
+</content>
+    <author>
+      <name>Guest author</name>
+      
+    </author>
+    <summary type="html">&lt;blockquote&gt;
+  &lt;p&gt;&lt;strong&gt;Dean Village&lt;/strong&gt; (from &lt;em&gt;dene&lt;/em&gt;, meaning ‘&lt;em&gt;deep valley&lt;/em&gt;’) is a former village immediately northwest of the city centre of Edinburgh, Scotland. It was known as the “Water of Leith Village” and was the centre of a successful grain milling area for more than 800 years. At one time there were no fewer than eleven working mills there, driven by the strong currents of the Water of Leith.&lt;/p&gt;
+
+  &lt;p class=&quot;blockquote-footer&quot;&gt;From &lt;a href=&quot;https://en.wikipedia.org/wiki/Dean_Village&quot;&gt;Wikipedia&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+</summary>
+    <category term="posts" />
+    <category term="bootstrap" />
+    <category term="demo" />
+    <category term="downtown" />
+    <category term="edinburgh" />
+    <category term="image" />
+    <category term="kramdown" />
+    <category term="landscape" />
+    <category term="trips" />
+    <category term="wikipedia" />
+    </entry>
+  <entry>
+    <title type="text">Urban art</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20181109_urban_art/" rel="alternate" type="text/html" title="Urban art" />
+    <published>2018-11-09T00:00:00+00:00</published>
+    <updated>2018-11-09T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20181109_urban_art/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20181109_urban_art/">&lt;p&gt;Creativity is everywhere&lt;/p&gt;&lt;img src=&quot;https://picsum.photos/id/1067/800/600&quot; alt=&quot;&quot;&gt;&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;Urban artists can use anything as a canvas to express their art.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://picsum.photos/id/1067/800/600&quot; alt=&quot;Sample photo from Lorem Picsum&quot; /&gt;&lt;/p&gt;
+
+&lt;p class=&quot;caption&quot;&gt;Photo from &lt;a href=&quot;https://picsum.photos/&quot;&gt;Lorem Picsum&lt;/a&gt;.&lt;/p&gt;
+</content>
+    <author>
+      <name>Guest author</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;Urban artists can use anything as a canvas to express their art.&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="downtown" />
+    <category term="image" />
+    <category term="street" />
+    <category term="urban art" />
+    </entry>
+  <entry>
+    <title type="text">Flake it till you make it</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20150226_flake-it-till-you-make-it/" rel="alternate" type="text/html" title="Flake it till you make it" />
+    <published>2015-02-26T00:00:00+00:00</published>
+    <updated>2018-09-21T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20150226_flake-it-till-you-make-it/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20150226_flake-it-till-you-make-it/">&lt;p&gt;Excerpt from Soulshaping by Jeff Brown&lt;/p&gt;&lt;p&gt;3 min.&lt;/p&gt;
+    &lt;p&gt;Under what circumstances should we step off a path? When is it essential that we finish what we start? If I bought a bag of peanuts and had an allergic reaction, no one would fault me if I threw it out. If I ended a relationship with a woman who hit me, no one would say that I had a commitment problem. But if I walk away from a seemingly secure route because my soul has other ideas, I am a flake?&lt;/p&gt;
+
+&lt;p&gt;The truth is that no one else can definitively know the path we are here to walk. It’s tempting to listen—many of us long for the omnipotent other—but unless they are genuine psychic intuitives, they can’t know. All others can know is their own truth, and if they’ve actually done the work to excavate it, they will have the good sense to know that they cannot genuinely know anyone else’s. Only soul knows the path it is here to walk. Since you are the only one living in your temple, only you can know its scriptures and interpretive structure.&lt;/p&gt;
+
+&lt;p&gt;At the heart of the struggle are two very different ideas of success—survival-driven and soul-driven. For survivalists, success is security, pragmatism, power over others. Success is the absence of material suffering, the nourishing of the soul be damned. It is an odd and ironic thing that most of the material power in our world often resides in the hands of younger souls. Still working in the egoic and material realms, they love the sensations of power and focus most of their energy on accumulation. Older souls tend not to be as materially driven. They have already played the worldly game in previous lives and they search for more subtle shades of meaning in this one—authentication rather than accumulation. They are often ignored by the culture at large, although they really are the truest warriors.&lt;/p&gt;
+
+&lt;p&gt;A soulful notion of success rests on the actualization of our innate image. Success is simply the completion of a soul step, however unsightly it may be. We have finished what we started when the lesson is learned. What a fear-based culture calls a wonderful opportunity may be fruitless and misguided for the soul. Staying in a passionless relationship may satisfy our need for comfort, but it may stifle the soul. Becoming a famous lawyer is only worthwhile if the soul demands it. It is an essential failure if you are called to be a monastic this time around. If you need to explore and abandon ten careers in order to stretch your soul toward its innate image, then so be it. Flake it till you make it.&lt;/p&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;Under what circumstances should we step off a path? When is it essential that we finish what we start? If I bought a bag of peanuts and had an allergic reaction, no one would fault me if I threw it out. If I ended a relationship with a woman who hit me, no one would say that I had a commitment problem. But if I walk away from a seemingly secure route because my soul has other ideas, I am a flake?&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="manuscript" />
+    <category term="random" />
+    </entry>
+  <entry>
+    <title type="text">Test markdown</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20150220_test-markdown/" rel="alternate" type="text/html" title="Test markdown" />
+    <published>2015-02-20T00:00:00+00:00</published>
+    <updated>2015-02-20T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20150220_test-markdown/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20150220_test-markdown/">&lt;p&gt;Each post also has a subtitle&lt;/p&gt;&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;You can write regular &lt;a href=&quot;https://www.markdowntutorial.com/&quot;&gt;Markdown&lt;/a&gt; here and Jekyll will automatically convert it to a nice webpage.  I strongly encourage you to &lt;a href=&quot;https://www.markdowntutorial.com/&quot;&gt;take 5 minutes to learn how to write in Markdown&lt;/a&gt; — it’ll teach you how to transform regular text into bold/italics/headings/tables/etc.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Here is some bold text&lt;/strong&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;here-is-a-secondary-heading&quot;&gt;Here is a secondary heading&lt;/h2&gt;
+
+&lt;p&gt;Here’s a useless table:&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: left&quot;&gt;Number&lt;/th&gt;
+      &lt;th style=&quot;text-align: left&quot;&gt;Next number&lt;/th&gt;
+      &lt;th style=&quot;text-align: left&quot;&gt;Previous number&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Five&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Six&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Four&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Ten&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Eleven&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Nine&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Seven&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Eight&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Six&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Two&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;Three&lt;/td&gt;
+      &lt;td style=&quot;text-align: left&quot;&gt;One&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;How about a yummy crepe?&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;https://picsum.photos/id/292/348/232&quot; alt=&quot;Sample photo from Lorem Picsum&quot; /&gt;&lt;/p&gt;
+
+&lt;p&gt;Here’s a code chunk:&lt;/p&gt;
+
+&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;var foo = function(x) {
+  return(x + 5);
+}
+foo(3)
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;And here is the same code with syntax highlighting:&lt;/p&gt;
+
+&lt;div class=&quot;language-javascript highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;kd&quot;&gt;var&lt;/span&gt; &lt;span class=&quot;nx&quot;&gt;foo&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;kd&quot;&gt;function&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;nx&quot;&gt;x&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
+  &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;nx&quot;&gt;x&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;5&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
+&lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
+&lt;span class=&quot;nf&quot;&gt;foo&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;3&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;You can write regular &lt;a href=&quot;https://www.markdowntutorial.com/&quot;&gt;Markdown&lt;/a&gt; here and Jekyll will automatically convert it to a nice webpage.  I strongly encourage you to &lt;a href=&quot;https://www.markdowntutorial.com/&quot;&gt;take 5 minutes to learn how to write in Markdown&lt;/a&gt; — it’ll teach you how to transform regular text into bold/italics/headings/tables/etc.&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="exciting-stuff" />
+    <category term="markdown" />
+    </entry>
+  <entry>
+    <title type="text">To be</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20150213_hamlet-monologue/" rel="alternate" type="text/html" title="To be" />
+    <published>2015-02-13T00:00:00+00:00</published>
+    <updated>2015-02-13T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20150213_hamlet-monologue/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20150213_hamlet-monologue/">&lt;p&gt;… or not to be?&lt;/p&gt;&lt;p&gt;2 min.&lt;/p&gt;
+    &lt;p&gt;To be, or not to be—that is the question:
+Whether ‘tis nobler in the mind to suffer
+The slings and arrows of outrageous fortune
+Or to take arms against a sea of troubles
+And by opposing end them. To die, to sleep—
+No more—and by a sleep to say we end
+The heartache, and the thousand natural shocks
+That flesh is heir to. ‘Tis a consummation
+Devoutly to be wished. To die, to sleep—
+To sleep—perchance to dream: ay, there’s the rub,
+For in that sleep of death what dreams may come
+When we have shuffled off this mortal coil,
+Must give us pause. There’s the respect
+That makes calamity of so long life.
+For who would bear the whips and scorns of time,
+Th’ oppressor’s wrong, the proud man’s contumely
+The pangs of despised love, the law’s delay,
+The insolence of office, and the spurns
+That patient merit of th’ unworthy takes,
+When he himself might his quietus make
+With a bare bodkin? Who would fardels bear,
+To grunt and sweat under a weary life,
+But that the dread of something after death,
+The undiscovered country, from whose bourn
+No traveller returns, puzzles the will,
+And makes us rather bear those ills we have
+Than fly to others that we know not of?
+Thus conscience does make cowards of us all,
+And thus the native hue of resolution
+Is sicklied o’er with the pale cast of thought,
+And enterprise of great pitch and moment
+With this regard their currents turn awry
+And lose the name of action. — Soft you now,
+The fair Ophelia! — Nymph, in thy orisons
+Be all my sins remembered.&lt;/p&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;To be, or not to be—that is the question:
+Whether ‘tis nobler in the mind to suffer
+The slings and arrows of outrageous fortune
+Or to take arms against a sea of troubles
+And by opposing end them. To die, to sleep—
+No more—and by a sleep to say we end
+The heartache, and the thousand natural shocks
+That flesh is heir to. ‘Tis a consummation
+Devoutly to be wished. To die, to sleep—
+To sleep—perchance to dream: ay, there’s the rub,
+For in that sleep of death what dreams may come
+When we have shuffled off this mortal coil,
+Must give us pause. There’s the respect
+That makes calamity of so long life.
+For who would bear the whips and scorns of time,
+Th’ oppressor’s wrong, the proud man’s contumely
+The pangs of despised love, the law’s delay,
+The insolence of office, and the spurns
+That patient merit of th’ unworthy takes,
+When he himself might his quietus make
+With a bare bodkin? Who would fardels bear,
+To grunt and sweat under a weary life,
+But that the dread of something after death,
+The undiscovered country, from whose bourn
+No traveller returns, puzzles the will,
+And makes us rather bear those ills we have
+Than fly to others that we know not of?
+Thus conscience does make cowards of us all,
+And thus the native hue of resolution
+Is sicklied o’er with the pale cast of thought,
+And enterprise of great pitch and moment
+With this regard their currents turn awry
+And lose the name of action. — Soft you now,
+The fair Ophelia! — Nymph, in thy orisons
+Be all my sins remembered.&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="manuscript" />
+    <category term="wikipedia" />
+    </entry>
+  <entry>
+    <title type="text">Dear diary</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/" rel="alternate" type="text/html" title="Dear diary" />
+    <published>2015-01-27T00:00:00+00:00</published>
+    <updated>2015-01-27T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/">&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;What is it with that Mary girl?  Dragging me to school every day. As if I had a choice.  What you don’t hear in those nursery rhymes is that she starves me if I don’t go to school with her; it’s the only way I can stay alive!  I’m thinking about being adopted by Little Bo Peep, sure I may get lost, but anything is better than being with Mary and those little brats at school (shudder, shudder).&lt;/p&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;What is it with that Mary girl?  Dragging me to school every day. As if I had a choice.  What you don’t hear in those nursery rhymes is that she starves me if I don’t go to school with her; it’s the only way I can stay alive!  I’m thinking about being adopted by Little Bo Peep, sure I may get lost, but anything is better than being with Mary and those little brats at school (shudder, shudder).&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="diary" />
+    <category term="manuscript" />
+    <category term="random" />
+    <category term="school" />
+    </entry>
+  <entry>
+    <title type="text">Soccer</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20150119_soccer/" rel="alternate" type="text/html" title="Soccer" />
+    <published>2015-01-19T00:00:00+00:00</published>
+    <updated>2015-01-19T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20150119_soccer/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20150119_soccer/">&lt;p&gt;Best sport ever!&lt;/p&gt;&lt;p&gt;2 min.&lt;/p&gt;
+    &lt;blockquote&gt;
+  &lt;p&gt;Association football, more commonly known as football or soccer, is a sport played between two teams of eleven players with a spherical ball. It is played by 250 million players in over 200 countries, making it the world’s most popular sport. The game is played on a rectangular field with a goal at each end. The object of the game is to score by getting the ball into the opposing goal.&lt;/p&gt;
+
+  &lt;p&gt;The goalkeepers are the only players allowed to touch the ball with their hands or arms while it is in play and then only in their penalty area. Outfield players mostly use their feet to strike or pass the ball, but may use their head or torso to strike the ball instead. The team that scores the most goals by the end of the match wins. If the score is level at the end of the game, either a draw is declared or the game goes into extra time and/or a penalty shootout depending on the format of the competition. The Laws of the Game were originally codified in England by The Football Association in 1863. Association football is governed internationally by the International Federation of Association Football (FIFA; French: Fédération Internationale de Football Association) which organises a World Cup every four years.&lt;/p&gt;
+
+  &lt;p class=&quot;blockquote-footer&quot;&gt;From &lt;a href=&quot;https://en.wikipedia.org/wiki/Association_football&quot;&gt;Wikipedia&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;blockquote&gt;
+  &lt;p&gt;Association football, more commonly known as football or soccer, is a sport played between two teams of eleven players with a spherical ball. It is played by 250 million players in over 200 countries, making it the world’s most popular sport. The game is played on a rectangular field with a goal at each end. The object of the game is to score by getting the ball into the opposing goal.&lt;/p&gt;
+
+  &lt;p&gt;The goalkeepers are the only players allowed to touch the ball with their hands or arms while it is in play and then only in their penalty area. Outfield players mostly use their feet to strike or pass the ball, but may use their head or torso to strike the ball instead. The team that scores the most goals by the end of the match wins. If the score is level at the end of the game, either a draw is declared or the game goes into extra time and/or a penalty shootout depending on the format of the competition. The Laws of the Game were originally codified in England by The Football Association in 1863. Association football is governed internationally by the International Federation of Association Football (FIFA; French: Fédération Internationale de Football Association) which organises a World Cup every four years.&lt;/p&gt;
+
+  &lt;p class=&quot;blockquote-footer&quot;&gt;From &lt;a href=&quot;https://en.wikipedia.org/wiki/Association_football&quot;&gt;Wikipedia&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+</summary>
+    <category term="posts" />
+    <category term="exciting-stuff" />
+    <category term="random" />
+    <category term="wikipedia" />
+    </entry>
+  <entry>
+    <title type="text">Pirates arrrr</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20150115_pirates/" rel="alternate" type="text/html" title="Pirates arrrr" />
+    <published>2015-01-15T00:00:00+00:00</published>
+    <updated>2015-01-15T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20150115_pirates/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20150115_pirates/">&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;Piracy is typically an act of robbery or criminal violence at sea. The term can
+include acts committed on land, in the air, or in other major bodies of water or
+on a shore. It does not normally include crimes committed against persons
+traveling on the same vessel as the perpetrator (e.g. one passenger stealing
+from others on the same vessel). The term has been used throughout history to
+refer to raids across land borders by non-state agents.&lt;/p&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;Piracy is typically an act of robbery or criminal violence at sea. The term can
+include acts committed on land, in the air, or in other major bodies of water or
+on a shore. It does not normally include crimes committed against persons
+traveling on the same vessel as the perpetrator (e.g. one passenger stealing
+from others on the same vessel). The term has been used throughout history to
+refer to raids across land borders by non-state agents.&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="pirates" />
+    <category term="random" />
+    <category term="wikipedia" />
+    </entry>
+  <entry>
+    <title type="text">First post!</title>
+    <link href="https://dieghernan.github.io/chulapa2-remote/20150104_first-post/" rel="alternate" type="text/html" title="First post!" />
+    <published>2015-01-04T00:00:00+00:00</published>
+    <updated>2015-01-04T00:00:00+00:00</updated>
+    <id>https://dieghernan.github.io/chulapa2-remote/20150104_first-post/</id>
+    <content type="html" xml:base="https://dieghernan.github.io/chulapa2-remote/20150104_first-post/">&lt;p&gt;1 min.&lt;/p&gt;
+    &lt;p&gt;This is my first post, how exciting!&lt;/p&gt;
+</content>
+    <author>
+      <name>Your Name</name>
+      
+    </author>
+    <summary type="html">&lt;p&gt;This is my first post, how exciting!&lt;/p&gt;
+</summary>
+    <category term="posts" />
+    <category term="exciting-stuff" />
+    <category term="random" />
+    </entry>
+</feed>
