@@ -22,6 +22,8 @@ series:
     order: 2
 ---
 
+{% include snippets/series-chapters.html %}
+
 This page shows how Bootstrap components look with the current theme
 configuration.
 

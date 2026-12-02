@@ -5,8 +5,8 @@ title: Chulapa components sink
 subtitle: Every Chulapa feature rebuilt so far
 header_type: post
 project_links:
-  - label: '<span class="chulapa">chulapa2</span> docs'
-    url: https://dieghernan.github.io/chulapa2/
+  - label: 'Read the docs'
+    url: https://getbootstrap.com/docs/6.0/getting-started/install/
     icon: bi bi-bootstrap-fill
 last_modified_at: 2026-11-20
 tags: [skin, current-theme, header-hero, image, demo, madrid]
@@ -39,6 +39,8 @@ series:
     order: 1
 ---
 
+
+{% include snippets/series-chapters.html %}
 
 * Kramdown index
 {:toc}
