@@ -53,8 +53,22 @@ function keepFuseRange(text, [start, end], words) {
     && fragment.includes(word.slice(0, 2)));
 }
 
-async function fuseEngine(url, documents) {
-  const { default: Fuse } = await import(url);
+// Fuse.js ships only as an ES module. A failed import() stays failed for the
+// page, so the module is fetched with its integrity checked, then imported
+// from a blob: each retry makes a new request.
+async function importChecked(url, integrity) {
+  const response = await fetch(url, { integrity });
+  if (!response.ok) throw new Error(`${url}: ${response.status}`);
+  const source = URL.createObjectURL(new Blob([await response.text()], { type: "text/javascript" }));
+  try {
+    return await import(source);
+  } finally {
+    URL.revokeObjectURL(source);
+  }
+}
+
+async function fuseEngine(url, integrity, documents) {
+  const { default: Fuse } = await importChecked(url, integrity);
   const fuse = new Fuse(documents, {
     keys: fields.map(([name, weight]) => ({ name, weight })),
     useTokenSearch: true,
@@ -140,22 +154,27 @@ async function miniSearchEngine(url, integrity, documents) {
   };
 }
 
-// The index and the engine load once; a failed load is forgotten, so the
-// next keystroke tries again.
-let engine = null;
+// Boxes using the same provider and index share a load. A failed load is
+// forgotten, so the next keystroke tries again.
+const engines = new Map();
 function loadEngine(box) {
-  engine ??= (async () => {
-    const response = await fetch(box.dataset.index);
+  const { chulapaSearch: provider, index, engine, integrity } = box.dataset;
+  const key = JSON.stringify([provider, index]);
+  if (engines.has(key)) return engines.get(key);
+
+  const loading = (async () => {
+    const response = await fetch(index);
     if (!response.ok) throw new Error(`Search index: ${response.status}`);
     const documents = await response.json();
-    return box.dataset.chulapaSearch === "minisearch"
-      ? miniSearchEngine(box.dataset.engine, box.dataset.integrity, documents)
-      : fuseEngine(box.dataset.engine, documents);
+    return provider === "minisearch"
+      ? miniSearchEngine(engine, integrity, documents)
+      : fuseEngine(engine, integrity, documents);
   })().catch((error) => {
-    engine = null;
+    engines.delete(key);
     throw error;
   });
-  return engine;
+  engines.set(key, loading);
+  return loading;
 }
 
 function render(box, query, results) {

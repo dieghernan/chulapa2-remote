@@ -32,231 +32,175 @@
   <body class="d-flex flex-column min-vh-100">
     <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
     <header class="sticky-top" id="site-header">
-      
-<nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
-  <div class="container">
-    <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="https://dieghernan.github.io/chulapa2-remote/">
-      
-      <span><span class="chulapa">chulapa2</span> remote</span>
-    </a>
-    <a class="btn-icon chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-remote/search.html"
-       aria-label="Search" title="Search"
-       data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
-      <i class="bi bi-search" aria-hidden="true"></i>
-    </a>
-    
-    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon" aria-hidden="true"></span>
-    </button>
-    <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
-      <div class="drawer-header">
-        <h2 class="drawer-title" id="primary-menu-title"><span><span class="chulapa">chulapa2</span> remote</span></h2>
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
-      </div>
-      <div class="drawer-body">
-        <ul class="navbar-nav text-start md:ms-auto">
-          
-          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="https://dieghernan.github.io/chulapa2-remote/blog/"><span>Blog</span></a>
-          </li>
-          
-          
-          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets"><span>Cheatsheets</span></a>
-          </li>
-          
-          
-          
-          
-          
-          <li class="nav-item position-relative">
-            <button class="nav-link" type="button" data-bs-toggle="menu"
-                    data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-3"
-                    aria-controls="primary-submenu-3-items">
-              <span>Extras</span> <span aria-hidden="true">▾</span>
-            </button>
-            <div class="menu" id="primary-submenu-3-items" aria-labelledby="primary-submenu-3">
-              
-              
-              <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/tags"><span>Tags</span></a>
-              
-              
-              <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/categories"><span>Categories</span></a>
-              
-              
-              <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/archive"><span>Archive</span></a>
-              
-              
-              <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/current-skin"><span>Current skin</span></a>
-              
-              
-              <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/minimal-header"><span>Minimal header</span></a>
-              
-              
-              <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/theme-22"><span>Diagrams and photo viewers</span></a>
-              
-              
-              <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/theme-options"><span>Metadata and video examples</span></a>
-              
+      <nav class="chulapa-navbar navbar md:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="https://dieghernan.github.io/chulapa2-remote/">
+            <span><span class="chulapa">chulapa2</span> remote</span>
+          </a>
+          <a class="btn-icon btn-text chulapa-search-toggle ms-auto md:order-last" href="https://dieghernan.github.io/chulapa2-remote/search.html"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span><span class="chulapa">chulapa2</span> remote</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
             </div>
-          </li>
-          
-          
-          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="https://github.com/dieghernan/chulapa2#readme"><span>Docs</span></a>
-          </li>
-          
-          
-          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="https://github.com/dieghernan/chulapa2-remote"><span>Source code</span></a>
-          </li>
-          
-          
-          
-
-
-
-
-
-
-
-<li class="nav-item position-relative" id="site-color-mode-control" hidden>
-  <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
-          data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
-          aria-label="Color mode">
-    <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
-    <span class="bi bi-chevron-expand" aria-hidden="true"></span>
-  </button>
-  <div class="menu" id="site-color-mode-options" aria-labelledby="site-color-mode">
-    <button type="button" class="menu-item" data-color-mode="light" aria-pressed="false">
-      <span class="bi bi-sun-fill" aria-hidden="true"></span> Light theme
-    </button>
-    <button type="button" class="menu-item" data-color-mode="dark" aria-pressed="false">
-      <span class="bi bi-moon-stars-fill" aria-hidden="true"></span> Dark theme
-    </button>
-    <button type="button" class="menu-item" data-color-mode="system" aria-pressed="false">
-      <span class="bi bi-circle-half" aria-hidden="true"></span> System theme
-    </button>
-  </div>
-</li>
-
-
-        </ul>
-      </div>
-    </dialog>
-    
-  </div>
-</nav>
-<dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
-  <div class="dialog-header">
-    <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
-    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
-  </div>
-  <div class="dialog-body">
-    <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
-     data-index="/chulapa2-remote/assets/search.json"
-     data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
-  <form role="search" action="/chulapa2-remote/search.html" method="get">
-    <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
-    <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
-           autocomplete="off" spellcheck="false" autofocus>
-  </form>
-  <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-  <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
-  <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-remote/search.html">See all results</a></p>
-  <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
-</div>
-  </div>
-</dialog>
-
-
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start md:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/chulapa2-remote/blog/"><span>Blog</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets"><span>Cheatsheets</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-3"
+                          aria-controls="primary-submenu-3-items">
+                    <span>Extras</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-3-items" aria-labelledby="primary-submenu-3">
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/tags"><span>Tags</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/categories"><span>Categories</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/archive"><span>Archive</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/current-skin"><span>Current skin</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/minimal-header"><span>Minimal header</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/theme-22"><span>Diagrams and photo viewers</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/chulapa2-remote/theme-options"><span>Metadata and video examples</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://github.com/dieghernan/chulapa2#readme"><span>Docs</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://github.com/dieghernan/chulapa2-remote"><span>Source code</span></a>
+                </li>
+                <li class="nav-item position-relative" id="site-color-mode-control" hidden>
+                  <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
+                          aria-label="Color mode">
+                    <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
+                    <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="site-color-mode-options" aria-labelledby="site-color-mode">
+                    <button type="button" class="menu-item" data-color-mode="light" aria-pressed="false">
+                      <span class="bi bi-sun-fill" aria-hidden="true"></span> Light theme
+                    </button>
+                    <button type="button" class="menu-item" data-color-mode="dark" aria-pressed="false">
+                      <span class="bi bi-moon-stars-fill" aria-hidden="true"></span> Dark theme
+                    </button>
+                    <button type="button" class="menu-item" data-color-mode="system" aria-pressed="false">
+                      <span class="bi bi-circle-half" aria-hidden="true"></span> System theme
+                    </button>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/chulapa2-remote/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/chulapa2-remote/search.html" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-remote/search.html">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
     </header>
     <div id="chulapa-content" tabindex="-1"></div>
-    
-<main>
-  <header class="chulapa-header text-start">
-    
-    <div class="container pt-7">
-      <div class="row justify-content-center">
-        <div class="col-12 lg:col-8">
-          <h1 class="fs-4xl">Dear diary</h1>
-          
-          
-          
-          <hr class="mb-0">
-          
-        </div>
-      </div>
-    </div>
-  </header>
-  <div class="container">
-    <div class="row my-1 small">
-      <div class="col lg:col-5 lg:offset-2">
-        <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
-          <ol class="breadcrumb">
-            <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-remote/blog/">Blog</a></li>
-            <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-            <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/">Dear diary</a></li>
-          </ol>
-        </nav>
-        <p class="mb-0">
-          <time datetime="2015-01-27T00:00:00+00:00">27 Jan 2015</time>
-        </p>
-      </div>
-      <div class="col-auto lg:col-3 d-flex flex-wrap justify-content-end align-self-start gap-3 fs-lg chulapa-share-links">
-        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F&amp;text=Dear+diary&amp;hashtags=random%2Cdiary%2Cschool%2Cmanuscript" title="Share on X" aria-label="Share on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
-        <a href="https://bsky.app/intent/compose?text=Dear+diary+https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F+%23random+%23diary+%23school+%23manuscript" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="bi bi-bluesky" aria-hidden="true"></i></a>
-        <a class="d-none sm:d-inline" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F" title="Share on Facebook" aria-label="Share on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
-        <a class="d-none sm:d-inline" href="https://api.whatsapp.com/send?text=Dear+diary+https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F" title="Share on WhatsApp" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
-        <a class="d-none sm:d-inline" href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F&amp;title=Dear+diary" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
-      </div>
-    </div>
-    <div class="row">
-      <aside class="col-12 lg:col-2 pt-5" aria-label="Author">
-        <div class="chulapa-author d-flex flex-column gap-2 lg:text-center small">
-          <div class="d-flex lg:flex-column align-items-center gap-2">
-            <span class="fw-bold">Your Name</span>
-          </div>
-          <div class="d-flex lg:flex-column flex-wrap align-items-center gap-2">
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Madrid%2C+Spain"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid, Spain</a>
+    <main>
+      <header class="chulapa-header text-start">
+        <div class="container pt-7">
+          <div class="row justify-content-center">
+            <div class="col-12 lg:col-8">
+              <h1 class="fs-4xl">Dear diary</h1>
+              <hr class="mb-0">
+            </div>
           </div>
         </div>
-      </aside>
-      <article class="col-12 lg:col-8 py-5">
-        
-        <p>What is it with that Mary girl?  Dragging me to school every day. As if I had a choice.  What you don’t hear in those nursery rhymes is that she starves me if I don’t go to school with her; it’s the only way I can stay alive!  I’m thinking about being adopted by Little Bo Peep, sure I may get lost, but anything is better than being with Mary and those little brats at school (shudder, shudder).</p>
+      </header>
+      <div class="container">
+        <div class="row my-1 small">
+          <div class="col lg:col-5 lg:offset-2">
+            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-remote/blog/">Blog</a></li>
+                <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/">Dear diary</a></li>
+              </ol>
+            </nav>
+            <p class="chulapa-page-date mb-0">
+              <time datetime="2015-01-27T00:00:00+00:00">27 Jan 2015</time>
+            </p>
+          </div>
+          <div class="col-auto lg:col-3 d-flex flex-wrap justify-content-end align-self-start gap-3 fs-lg chulapa-share-links">
+            <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F&amp;text=Dear+diary&amp;hashtags=random%2Cdiary%2Cschool%2Cmanuscript" title="Share on X" aria-label="Share on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="https://bsky.app/intent/compose?text=Dear+diary+https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F+%23random+%23diary+%23school+%23manuscript" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="bi bi-bluesky" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F" title="Share on Facebook" aria-label="Share on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://api.whatsapp.com/send?text=Dear+diary+https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F" title="Share on WhatsApp" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+            <a class="d-none sm:d-inline" href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa2-remote%2F20150127_dear-diary%2F&amp;title=Dear+diary" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="row">
+          <aside class="col-12 lg:col-2 pt-5" aria-label="Author">
+            <div class="chulapa-author d-flex flex-column gap-2 lg:text-center small">
+              <div class="d-flex lg:flex-column align-items-center gap-2">
+                <span class="fw-bold">Your Name</span>
+              </div>
+              <div class="d-flex lg:flex-column flex-wrap align-items-center gap-2">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Madrid%2C+Spain"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid, Spain</a>
+              </div>
+            </div>
+          </aside>
+          <article class="col-12 lg:col-8 py-5">
+            <p>What is it with that Mary girl?  Dragging me to school every day. As if I had a choice.  What you don’t hear in those nursery rhymes is that she starves me if I don’t go to school with her; it’s the only way I can stay alive!  I’m thinking about being adopted by Little Bo Peep, sure I may get lost, but anything is better than being with Mary and those little brats at school (shudder, shudder).</p>
 
-        <section class="chulapa-citation mt-7 border-start border-3 ps-5 small" lang="en" aria-labelledby="chulapa-citation-label">
-  <h2 class="fs-md fw-bold mb-2" id="chulapa-citation-label">How to cite this post</h2>
-  <p class="fg-2 mb-2">For attribution, please cite this work as:</p>
-  <p class="chulapa-citation-text ps-5 mb-0">
-    Your Name. (2015, January 27). Dear diary. <cite>chulapa2 remote</cite>. <a class="text-break" href="https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/">https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/</a>
-  </p>
-  <details class="chulapa-disclosure mt-3">
-    <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>BibTeX</summary>
-    <div class="language-bibtex highlighter-rouge mt-3"><div class="highlight"><pre class="highlight"><code><span class="nc">@misc</span>{<span class="nl">post20150127-dear-diary</span>,
+            <section class="chulapa-citation mt-7 border-start border-3 ps-5 small" lang="en" aria-labelledby="chulapa-citation-label">
+              <h2 class="fs-md fw-bold mb-2" id="chulapa-citation-label">How to cite this post</h2>
+              <p class="fg-2 mb-2">For attribution, please cite this work as:</p>
+              <p class="chulapa-citation-text ps-5 mb-0">
+                Your Name. (2015, January 27). Dear diary. <cite>chulapa2 remote</cite>. <a class="text-break" href="https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/">https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/</a>
+              </p>
+              <details class="chulapa-disclosure mt-3">
+                <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>BibTeX</summary>
+                <div class="language-bibtex highlighter-rouge mt-3">
+                  <div class="highlight">
+                    <pre class="highlight"><code><span class="nc">@misc</span>{<span class="nl">post20150127-dear-diary</span>,
   <span class="na">author</span> = <span class="s">{Your Name}</span>,
   <span class="na">title</span> = <span class="s">{Dear diary}</span>,
   <span class="na">year</span> = <span class="s">{2015}</span>,
   <span class="na">month</span> = <span class="s">jan</span>,
   <span class="na">howpublished</span> = <span class="s">{chulapa2 remote}</span>,
   <span class="na">url</span> = <span class="s">{https://dieghernan.github.io/chulapa2-remote/20150127_dear-diary/}</span>,
-}</code></pre></div></div>
-  </details>
-</section>
-      </article>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
-        <nav class="chulapa-post-nav" aria-label="Adjacent pages">
+}</code></pre>
+                  </div>
+                </div>
+              </details>
+            </section>
+          </article>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-12 lg:col-8 d-flex flex-column gap-5 pb-5">
+            <nav class="chulapa-post-nav" aria-label="Adjacent pages">
           <ul class="row g-3 list-unstyled mb-0">
             <li class="col-6">
               <a class="btn-solid theme-primary w-100 justify-content-start rounded-start rounded-end-0" href="https://dieghernan.github.io/chulapa2-remote/20150119_soccer/" rel="prev">
@@ -272,8 +216,8 @@
             </li>
           </ul>
         </nav>
-        <div class="d-flex flex-column gap-2">
-          <div class="d-flex align-items-baseline gap-2">
+            <div class="d-flex flex-column gap-2">
+              <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-tag small" aria-hidden="true"></i>
             <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#random" rel="tag">random</a></li>
@@ -282,8 +226,8 @@
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#manuscript" rel="tag">manuscript</a></li>
             </ul>
           </div>
-        </div>
-        <nav class="pt-5 border-top" aria-label="Related articles">
+            </div>
+            <nav class="pt-5 border-top" aria-label="Related articles">
           <div class="carousel contains-inline chulapa-recommendations" id="chulapa-related" data-bs-ends="stop">
             <div class="d-flex align-items-center gap-3">
               <h2 class="fs-xl">Related posts</h2>
@@ -308,7 +252,7 @@
             </ul>
           </div>
         </nav>
-        <nav class="pt-5 border-top" aria-label="Random articles">
+            <nav class="pt-5 border-top" aria-label="Random articles">
           <div class="carousel contains-inline chulapa-recommendations" id="chulapa-random" data-bs-ends="stop">
             <div class="d-flex align-items-center gap-3">
               <h2 class="fs-xl">More posts</h2>
@@ -333,10 +277,10 @@
             </ul>
           </div>
         </nav>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</main>
+    </main>
 
     <footer class="chulapa-footer mt-auto py-3">
       <div class="container text-center">
@@ -359,7 +303,7 @@
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/navbar.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/carousel.js"></script>
-    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/search.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/chulapa_search.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js"></script>
     <!-- start custom scripts to be placed at the bottom of the page -->
 
