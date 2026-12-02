@@ -50,7 +50,7 @@ author:
 #   logo: /assets/img/logo.png
 #   image: /assets/img/publisher.jpg
 
-fa_version: # Defaults to 7. Set to 6 or 5 to use an older version.
+fa_version: 7 # Defaults to 7. Set to 6 or 5 to use an older version.
 fa_kit_code: # Optional Font Awesome kit code. Without a kit, load the free hosted version.
 fa_v4_support: # Set to true for v4 compatibility with hosted stylesheets. With a kit, configure compatibility in the kit settings.
 # fa5_kit_code: your-kit-code # Legacy kit key. Takes precedence over fa_kit_code.
@@ -159,8 +159,11 @@ footer:
     - label : Repo on GitHub # Label
       icon  : bi bi-github # A Bootstrap Icons class
       url   : https://github.com/dieghernan/chulapa2-remote # A link or email: https://x.com/jack, mail@example.com
+    - label : Repo on GitHub test # Label
+      icon  : fab fa-github # A Bootstrap Icons class
+      url   : https://github.com/dieghernan/chulapa2 # A link or email: https://x
     - label: "RSS"
-      icon: "bi bi-rss"
+      icon: fa fa-rss
       url:  "./atom.xml"
   copyright: # default is © <year> <name>
 
@@ -300,6 +303,7 @@ exclude:
   - Gemfile
   - vendor
   - .Rproj
+  - .Rproj.user
 
 include:
  - _pages
