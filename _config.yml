@@ -211,7 +211,10 @@ series:
     label: Markdown and kramdown cheatsheets
     part_label: Part
     index_label: All the cheatsheets
-
+  demos:
+    label: Demos
+    part_label: Demo
+    index_label: Explore our looks
 # Defaults https://jekyllrb.com/docs/configuration/front-matter-defaults/
 defaults:
   -

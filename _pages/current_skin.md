@@ -17,6 +17,9 @@ show_author       : true
 show_breadcrumb   : true
 show_toc          : true
 show_sidetoc      : true
+series:
+  - id: demos
+    order: 2
 ---
 
 This page shows how Bootstrap components look with the current theme
