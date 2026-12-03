@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-02 -->
+    <!-- Page build 2026-12-03 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -211,14 +211,16 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main>
+    <main class="h-entry" id="chulapa-content" tabindex="-1">
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20261201_media-and-callouts/" hidden></a>
+      
+<data class="dt-published" value="2026-12-01T00:00:00+00:00" hidden></data>
       <header class="chulapa-header text-start">
         <div class="container pt-7">
           <div class="row justify-content-center">
             <div class="col-12 lg:col-8">
-              <h1 class="fs-4xl">Media and callouts</h1>
-              <p class="chulapa-subtitle fs-lg">Videos, Spotify, galleries and the five callouts</p>
+              <h1 class="p-name fs-4xl">Media and callouts</h1>
+              <p class="chulapa-subtitle p-summary fs-lg">Videos, Spotify, galleries and the five callouts</p>
               <hr class="mb-0">
             </div>
           </div>
@@ -248,18 +250,19 @@
         </div>
         <div class="row">
           <aside class="col-12 lg:col-2 pt-5" aria-label="Author">
-            <div class="chulapa-author d-flex flex-column gap-2 lg:text-center small">
+            <div class="chulapa-author p-author h-card d-flex flex-column gap-2 lg:text-center small">
               <div class="d-flex lg:flex-column align-items-center gap-2">
-                <span class="fw-bold">Your Name</span>
+                <span class="fw-bold p-name">Your Name</span>
               </div>
               <div class="d-flex lg:flex-column flex-wrap align-items-center gap-2">
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=Madrid%2C+Spain"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid, Spain</a>
+                <a class="p-region" href="https://www.google.com/maps/search/?api=1&amp;query=Madrid%2C+Spain"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid, Spain</a>
               </div>
             </div>
           </aside>
           <article class="col-12 lg:col-8 py-5">
-            <p>chulapa2 keeps chulapa’s media snippets at their paths, so a post includes
-them with one line of Liquid. Callouts are Kramdown classes on any block.</p><h2 id="callouts">Callouts<a href="#callouts" class="chulapa-heading-anchor" title="Permalink to Callouts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Callouts</span></a></h2>
+            <div class="e-content">
+              <p>chulapa2 keeps chulapa’s media snippets at their paths, so a post includes
+them with one line of Liquid. Callouts are Kramdown classes on any block.</p><h2 id="callouts" aria-label="Callouts">Callouts<a href="#callouts" class="chulapa-heading-anchor" title="Permalink to Callouts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Callouts</span></a></h2>
 
 <p>Add a callout class after a paragraph, as in <code class="language-plaintext highlighter-rouge">{: .callout-note}</code>.</p>
 
@@ -271,59 +274,57 @@ them with one line of Liquid. Callouts are Kramdown classes on any block.</p><h2
 
 <p class="callout-warning" role="note" aria-label="Warning">Players load their provider’s page when they come into view.</p>
 
-<p class="callout-caution" role="note" aria-label="Caution">Font Awesome icons need the opt-in integration, which chulapa2 does not have yet.</p><h2 id="video">Video<a href="#video" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h2>
+<p class="callout-caution" role="note" aria-label="Caution">Font Awesome icons need the opt-in integration, which chulapa2 does not have yet.</p><h2 id="video" aria-label="Video">Video<a href="#video" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h2>
 
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/video.html<span class="w"> </span><span class="na">provider</span><span class="o">=</span><span class="s2">"youtube"</span><span class="w"> </span><span class="na">id</span><span class="o">=</span><span class="s2">"1hXYuWTWVww"</span><span class="w"> </span><span class="na">name</span><span class="o">=</span><span class="s2">"Menorca - Isla Bonita"</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
 
-<iframe class="d-block w-100 ratio-16x9 rounded-5 border-0 my-5" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+<div class="my-5" itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video">
+  <meta itemprop="name" content="Menorca - Isla Bonita" />
+  <link itemprop="thumbnailUrl" href="https://i.ytimg.com/vi/1hXYuWTWVww/hqdefault.jpg" />
+  <iframe class="d-block w-100 ratio-16x9 rounded-5 border-0" itemprop="embedUrl" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+</div>
 
 <p><code class="language-plaintext highlighter-rouge">provider</code> also accepts <code class="language-plaintext highlighter-rouge">vimeo</code>, <code class="language-plaintext highlighter-rouge">dailymotion</code>, <code class="language-plaintext highlighter-rouge">google-drive</code> and
 <code class="language-plaintext highlighter-rouge">bilibili</code>, and <code class="language-plaintext highlighter-rouge">fileurl</code> plays a video file. <code class="language-plaintext highlighter-rouge">snippets/youtube.html</code> is a
-shortcut for YouTube.</p><h2 id="spotify">Spotify<a href="#spotify" class="chulapa-heading-anchor" title="Permalink to Spotify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spotify</span></a></h2>
+shortcut for YouTube.</p><h2 id="spotify" aria-label="Spotify">Spotify<a href="#spotify" class="chulapa-heading-anchor" title="Permalink to Spotify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spotify</span></a></h2>
 
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/spotify.html<span class="w"> </span><span class="na">id</span><span class="o">=</span><span class="s2">"51UMKmK4msZFxtUhOu06zs"</span><span class="w"> </span><span class="na">title</span><span class="o">=</span><span class="s2">"Belief by John Mayer on Spotify"</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
 
 <iframe class="chulapa-spotify d-block w-100 rounded-5 border-0 my-5" src="https://open.spotify.com/embed/track/51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-<p class="visually-hidden-focusable"><a href="https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs">Open Belief by John Mayer on Spotify</a></p><h2 id="galleries">Galleries<a href="#galleries" class="chulapa-heading-anchor" title="Permalink to Galleries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Galleries</span></a></h2>
+<p class="visually-hidden-focusable"><a href="https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs">Open Belief by John Mayer on Spotify</a></p><h2 id="galleries" aria-label="Galleries">Galleries<a href="#galleries" class="chulapa-heading-anchor" title="Permalink to Galleries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Galleries</span></a></h2>
 
 <p>Both galleries take a comma-separated list of image URLs in <code class="language-plaintext highlighter-rouge">external</code>, or
-the site’s own images through <code class="language-plaintext highlighter-rouge">internal</code>.</p><h3 id="masonry">Masonry<a href="#masonry" class="chulapa-heading-anchor" title="Permalink to Masonry"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Masonry</span></a></h3>
+the site’s own images through <code class="language-plaintext highlighter-rouge">internal</code>.</p><h3 id="masonry" aria-label="Masonry">Masonry<a href="#masonry" class="chulapa-heading-anchor" title="Permalink to Masonry"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Masonry</span></a></h3>
 
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">external</span><span class="o">=</span><span class="nv">sample_gallery</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
 
 <div class="chulapa-masonry my-5">
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1015/1200/800" alt="Gallery image 1" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1016/800/1200" alt="Gallery image 2" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1018/1200/800" alt="Gallery image 3" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1019/800/1000" alt="Gallery image 4" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1036/1200/800" alt="Gallery image 5" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1039/800/1200" alt="Gallery image 6" loading="lazy" />
-</div><h3 id="carousel">Carousel<a href="#carousel" class="chulapa-heading-anchor" title="Permalink to Carousel"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Carousel</span></a></h3>
+  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1015/1200/800" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1016/800/1200" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1018/1200/800" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1019/800/1000" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1036/1200/800" alt="" loading="lazy" />
+  <img class="d-block w-100 rounded-5" src="https://picsum.photos/id/1039/800/1200" alt="" loading="lazy" />
+</div><h3 id="carousel" aria-label="Carousel">Carousel<a href="#carousel" class="chulapa-heading-anchor" title="Permalink to Carousel"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Carousel</span></a></h3>
 
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/carousel.html<span class="w"> </span><span class="na">external</span><span class="o">=</span><span class="nv">sample_gallery</span><span class="w"> </span><span class="na">controls</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">indicators</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
 
 <div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-228" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="true" data-bs-interval="5000">
-  <div class="carousel-inner">
-    <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 6">
+  <div class="carousel-inner"><div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 6">
       <img class="d-block object-fit-cover rounded-5" src="https://picsum.photos/id/1015/1200/800" alt="" loading="lazy" />
-    </div>
-    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 6">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 6">
       <img class="d-block object-fit-cover rounded-5" src="https://picsum.photos/id/1016/800/1200" alt="" loading="lazy" />
-    </div>
-    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 6">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 6">
       <img class="d-block object-fit-cover rounded-5" src="https://picsum.photos/id/1018/1200/800" alt="" loading="lazy" />
-    </div>
-    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 4 of 6">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 4 of 6">
       <img class="d-block object-fit-cover rounded-5" src="https://picsum.photos/id/1019/800/1000" alt="" loading="lazy" />
-    </div>
-    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 5 of 6">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 5 of 6">
       <img class="d-block object-fit-cover rounded-5" src="https://picsum.photos/id/1036/1200/800" alt="" loading="lazy" />
-    </div>
-    <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 6 of 6">
+    </div><div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 6 of 6">
       <img class="d-block object-fit-cover rounded-5" src="https://picsum.photos/id/1039/800/1200" alt="" loading="lazy" />
     </div>
   </div>
@@ -342,6 +343,7 @@ the site’s own images through <code class="language-plaintext highlighter-roug
   </div>
 </div>
 
+            </div>
             <section class="chulapa-citation mt-7 border-start border-3 ps-5 small" lang="en" aria-labelledby="chulapa-citation-label">
               <h2 class="fs-md fw-bold mb-2" id="chulapa-citation-label">How to cite this post</h2>
               <p class="fg-2 mb-2">For attribution, please cite this work as:</p>
@@ -371,9 +373,9 @@ the site’s own images through <code class="language-plaintext highlighter-roug
             <nav class="chulapa-post-nav" aria-label="Adjacent pages">
           <ul class="row g-3 list-unstyled mb-0">
             <li class="col-6">
-              <a class="btn-solid theme-primary w-100 justify-content-start rounded-start rounded-end-0" href="https://dieghernan.github.io/chulapa2-remote/20201231_chulapa-sink/" rel="prev">
+              <a class="btn-solid theme-primary w-100 justify-content-start rounded-start rounded-end-0" href="https://dieghernan.github.io/chulapa2-remote/sink" rel="prev">
                 <i class="bi bi-chevron-left" aria-hidden="true"></i>
-                <span class="text-truncate"><span class="visually-hidden">Previous: </span>Chulapa components sink</span>
+                <span class="text-truncate"><span class="visually-hidden">Previous: </span>chulapa2 components sink</span>
               </a>
             </li>
             <li class="col-6 ms-auto">
@@ -426,8 +428,8 @@ the site’s own images through <code class="language-plaintext highlighter-roug
                 <div class="card chulapa-related h-100 overflow-hidden">
                   <img class="card-img-top d-block w-100 object-fit-cover" src="https://picsum.photos/id/1018/2000/2000" alt="" loading="lazy">
                   <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/20201231_chulapa-sink/">Chulapa components sink</a></p>
-                    <p class="card-text small mb-0">Every Chulapa feature rebuilt so far</p>
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/sink"><span class="chulapa">chulapa2</span> components sink</a></p>
+                    <p class="card-text small mb-0">Every <span class="chulapa">chulapa2</span> feature rebuilt so far</p>
                   </div>
                   <div class="card-footer bg-transparent small">
                     <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-12-31T00:00:00+00:00">December 31, 2020</time>
@@ -461,24 +463,24 @@ the site’s own images through <code class="language-plaintext highlighter-roug
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://picsum.photos/id/1018/2000/2000" alt="" loading="lazy">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/20201231_chulapa-sink/">Chulapa components sink</a></p>
-                    <p class="card-text small mb-0">Every Chulapa feature rebuilt so far</p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-12-31T00:00:00+00:00">December 31, 2020</time>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
                   <img class="card-img-top d-block w-100 object-fit-cover" src="https://picsum.photos/id/1031/800/600" alt="" loading="lazy">
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/">Dean Village</a></p>
                   </div>
                   <div class="card-footer bg-transparent small">
                     <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2019-05-02T00:00:00+00:00">May 02, 2019</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://picsum.photos/id/1018/2000/2000" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/sink"><span class="chulapa">chulapa2</span> components sink</a></p>
+                    <p class="card-text small mb-0">Every <span class="chulapa">chulapa2</span> feature rebuilt so far</p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-12-31T00:00:00+00:00">December 31, 2020</time>
                   </div>
                 </div>
               </li>
@@ -505,10 +507,10 @@ the site’s own images through <code class="language-plaintext highlighter-roug
     <footer class="chulapa-footer mt-auto py-3">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
-            <li><a href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+            <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
           </ul>
         </nav>
         <p class="mt-2 mb-3">

@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-02 -->
+    <!-- Page build 2026-12-03 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -176,14 +176,19 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main>
+    <main class="h-entry" id="chulapa-content" tabindex="-1">
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/theme-22" hidden></a>
+      
+      <span class="p-author h-card" hidden>
+  <span class="p-name">Your Name</span>
+  <span class="p-region">Madrid, Spain</span>
+</span>
       <header class="chulapa-header text-center">
         <div class="container pt-7">
           <div class="row justify-content-center">
             <div class="col-12 lg:col-8">
-              <h1 class="fs-4xl">Diagrams and photo viewers</h1>
-              <p class="chulapa-subtitle fs-lg">Examples introduced in Chulapa 2.2.0</p>
+              <h1 class="p-name fs-4xl">Diagrams and photo viewers</h1>
+              <p class="chulapa-subtitle p-summary fs-lg">Examples introduced in Chulapa 2.2.0</p>
               <hr class="mb-0">
             </div>
           </div>
@@ -192,22 +197,27 @@
       <div class="container">
         <div class="row justify-content-center">
           <article class="col-12 lg:col-8 py-5">
-            <h2 id="mermaid-diagram">Mermaid diagram<a href="#mermaid-diagram" class="chulapa-heading-anchor" title="Permalink to Mermaid diagram"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Mermaid diagram</span></a></h2>
+            <div class="e-content">
+              <h2 id="mermaid-diagram" aria-label="Mermaid diagram">Mermaid diagram<a href="#mermaid-diagram" class="chulapa-heading-anchor" title="Permalink to Mermaid diagram"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Mermaid diagram</span></a></h2>
 
 <p>Set <code class="language-plaintext highlighter-rouge">mermaid: true</code> in a page’s front matter and add a Mermaid code block.</p>
 
 <pre><code class="language-mermaid">flowchart LR
   A[Write content] --&gt; B[Build with Jekyll]
   B --&gt; C[Publish your site]
-</code></pre><h2 id="photoswipe-gallery">PhotoSwipe gallery<a href="#photoswipe-gallery" class="chulapa-heading-anchor" title="Permalink to PhotoSwipe gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PhotoSwipe gallery</span></a></h2>
+</code></pre><h2 id="photoswipe-gallery" aria-label="PhotoSwipe gallery">PhotoSwipe gallery<a href="#photoswipe-gallery" class="chulapa-heading-anchor" title="Permalink to PhotoSwipe gallery"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to PhotoSwipe gallery</span></a></h2>
 
 <p>Select an image to open the viewer. Use the arrow keys to move between images
 and Escape to close it. Without JavaScript, each link opens the original image.
 These sample images are served by Picsum Photos and require a network connection.</p>
 
-<div class="chulapa-masonry my-5">
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/seed/chulapa22a/900/600" alt="Gallery image 1" loading="lazy" />
-  <img class="d-block w-100 rounded-5" src="https://picsum.photos/seed/chulapa22b/900/600" alt="Gallery image 2" loading="lazy" />
+<div class="chulapa-masonry my-5" data-photoswipe-gallery="masonry">
+  <a class="chulapa-photoswipe-item d-block" href="https://picsum.photos/seed/chulapa22a/900/600" aria-label="Open image 1">
+    <img class="d-block w-100 rounded-5" src="https://picsum.photos/seed/chulapa22a/900/600" alt="" loading="lazy" />
+  </a>
+  <a class="chulapa-photoswipe-item d-block" href="https://picsum.photos/seed/chulapa22b/900/600" aria-label="Open image 2">
+    <img class="d-block w-100 rounded-5" src="https://picsum.photos/seed/chulapa22b/900/600" alt="" loading="lazy" />
+  </a>
 </div>
 
 <p>Enable the viewer by passing the unquoted boolean <code class="language-plaintext highlighter-rouge">photoswipe=true</code> to
@@ -220,6 +230,7 @@ the optional behaviors audit in
 See the <a href="https://github.com/dieghernan/chulapa2/blob/main/development/migrating-from-chulapa.md">migration guide</a> for the
 current status of each option.</p>
 
+            </div>
           </article>
         </div>
       </div>
@@ -228,10 +239,10 @@ current status of each option.</p>
     <footer class="chulapa-footer mt-auto py-3">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
-            <li><a href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+            <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
           </ul>
         </nav>
         <p class="mt-2 mb-3">
@@ -246,8 +257,10 @@ current status of each option.</p>
     <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/chulapa_photoswipe.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/chulapa_search.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/chulapa_mermaid.js"></script>
     <!-- start custom scripts to be placed at the bottom of the page -->
 
 

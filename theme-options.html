@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-02 -->
+    <!-- Page build 2026-12-03 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -185,14 +185,19 @@
         </div>
       </dialog>
     </header>
-    <div id="chulapa-content" tabindex="-1"></div>
-    <main>
+    <main class="h-entry" id="chulapa-content" tabindex="-1">
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/theme-options" hidden></a>
+      <img class="u-photo u-featured" src="https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg" alt="" hidden>
+      <span class="p-author h-card" hidden>
+  <span class="p-name">Your Name</span>
+  <span class="p-region">Madrid, Spain</span>
+</span>
       <header class="chulapa-header text-center">
         <div class="container pt-7">
           <div class="row justify-content-center">
             <div class="col-12 lg:col-8">
-              <h1 class="fs-4xl">Metadata and video examples</h1>
-              <p class="chulapa-subtitle fs-lg">Page options in <span class="chulapa">Chulapa</span> 2.1.0</p>
+              <h1 class="p-name fs-4xl">Metadata and video examples</h1>
+              <p class="chulapa-subtitle p-summary fs-lg">Page options in <span class="chulapa">Chulapa</span> 2.1.0</p>
               <hr class="mb-0">
             </div>
           </div>
@@ -201,17 +206,25 @@
       <div class="container">
         <div class="row justify-content-center">
           <article class="col-12 lg:col-8 py-5">
-            <p>The visible heading, browser title and social title can be configured
+            <div class="e-content">
+              <p>The visible heading, browser title and social title can be configured
 independently.
 This page also declares its language and article type. The video thumbnail
 represents
-its content in social previews and article structured data.</p><h2 id="video-metadata">Video metadata<a href="#video-metadata" class="chulapa-heading-anchor" title="Permalink to Video metadata"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video metadata</span></a></h2>
+its content in social previews and article structured data.</p><h2 id="video-metadata" aria-label="Video metadata">Video metadata<a href="#video-metadata" class="chulapa-heading-anchor" title="Permalink to Video metadata"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video metadata</span></a></h2>
 
 <p>This example uses the video metadata provided in the <span class="chulapa">Chulapa</span> documentation.
 Replace all metadata together when embedding your own video. Upload dates use
 ISO 8601 and durations use ISO 8601 durations, such as <code class="language-plaintext highlighter-rouge">PT2M52S</code>.</p>
 
-<iframe class="d-block w-100 ratio-16x9 rounded-5 border-0 my-5" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+<div class="my-5" itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video">
+  <meta itemprop="name" content="Menorca - Isla Bonita" />
+  <link itemprop="thumbnailUrl" href="https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg" />
+  <meta itemprop="uploadDate" content="2019-07-27T19:44:00+00:00" />
+  <meta itemprop="description" content="Exploring Menorca with a Mavic Pro drone in 2019." />
+  <meta itemprop="duration" content="PT2M52S" />
+  <iframe class="d-block w-100 ratio-16x9 rounded-5 border-0" itemprop="embedUrl" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" title="Menorca - Isla Bonita" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen=""></iframe>
+</div>
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -233,6 +246,7 @@ ISO 8601 and durations use ISO 8601 durations, such as <code class="language-pla
 See the <a href="https://github.com/dieghernan/chulapa2/blob/main/development/migrating-from-chulapa.md">migration guide</a> for the
 current status of each option.</p>
 
+            </div>
           </article>
         </div>
       </div>
@@ -241,10 +255,10 @@ current status of each option.</p>
     <footer class="chulapa-footer mt-auto py-3">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-2">
-            <li><a href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
-            <li><a href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+            <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
           </ul>
         </nav>
         <p class="mt-2 mb-3">

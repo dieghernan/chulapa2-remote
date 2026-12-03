@@ -536,6 +536,16 @@ SOFTWARE.
   outline-offset: 0.15em;
 }
 
+.chulapa-footer nav a:has(> :is(i, svg)) {
+  text-decoration: none;
+}
+
+/* Center the icon glyphs without relying on either font's inline baseline. */
+.chulapa-footer nav a > i {
+  display: inline-flex;
+  line-height: 1;
+}
+
 .chulapa-footer-brand {
   font-size: calc(var(--bs-body-font-size) * 0.8);
 }
@@ -1053,10 +1063,17 @@ body {
   text-align: end;
 }
 
-/* The search page's thumbnail, beside the result, as in chulapa. */
+/* Use the official InstantSearch logo colors for each color mode. */
+.chulapa-algolia-logo {
+  fill: light-dark(#003dff, #fff);
+}
+
+.chulapa-algolia-logo path:first-child {
+  fill: light-dark(#36395a, #fff);
+}
+
 .chulapa-search-img {
-  flex-shrink: 0;
-  inline-size: clamp(5rem, 25%, 10rem);
+  inline-size: clamp(4rem, 20%, 7.5rem);
   aspect-ratio: 3 / 2;
 }
 
@@ -1411,6 +1428,7 @@ body {
 :is(.callout-note, .callout-tip, .callout-important, .callout-warning, .callout-caution) {
   --bs-link-color: var(--chulapa-callout-title-color);
   --bs-link-hover-color: color-mix(in oklch, var(--chulapa-callout-title-color), var(--bs-fg-body) 40%);
+  display: block;
   position: relative;
   padding: var(--bs-spacer-5);
   padding-inline-start: var(--bs-spacer-8);
