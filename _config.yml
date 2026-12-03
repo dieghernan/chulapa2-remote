@@ -102,7 +102,7 @@ algolia:
       - desc(subtitle)
 
 comments:
-  provider:         # disqus, cusdis, giscus, cactus or welcomments
+  provider: giscus         # disqus, cusdis, giscus, cactus or welcomments
   disqus_shortname: #Your site id : check your address https://{{ disqus.shortname }}.disqus.com/admin/
   cactus_shortname: #Your site id as registered with Cactus.chat
   # cusdis_app_id: your-app-id
@@ -175,7 +175,7 @@ googlefonts:
 # Theme and colors
 chulapa-skin:
   highlight     :  # default["default"]
-  skin         :  gitdev # Optional predefined skins
+  skin         :  media # Optional predefined skins
   use-dual-mode: true
   autothemer    :  false # Bool: Use autotheming
   # vars:
