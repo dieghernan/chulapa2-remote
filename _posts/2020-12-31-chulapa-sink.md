@@ -1,8 +1,8 @@
 ---
 header_type: "hero"
 header_img : "https://picsum.photos/id/1018/2000/2000"
-title: Chulapa components sink
-subtitle: Every Chulapa feature rebuilt so far
+title: '<span class="chulapa">chulapa2</span> components sink'
+subtitle: 'Every <span class="chulapa">chulapa2</span> feature rebuilt so far'
 header_type: post
 project_links:
   - label: 'Read the docs'
@@ -34,6 +34,9 @@ author:
       label: Twitter
 show_toc: true
 show_sidetoc: true
+mathjax: true
+mermaid: true
+permalink: /sink
 series:
   - id: demos
     order: 1
@@ -115,13 +118,38 @@ The market opens on Sundays and public holidays.[^hours]
 puts "The market opens at 08:00"
 ```
 
+## Mathematics
+
+For a right triangle, the Pythagorean theorem states that $$a^2 + b^2 = c^2$$.
+
+The area under the line $$y = x$$ on the unit interval is
+
+$$
+\int_0^1 x\,dx = \frac{1}{2}.
+$$
+
+## Diagrams
+
+```mermaid
+flowchart LR
+  accTitle: Planning a market visit
+  accDescr: Check the opening hours, then browse the stalls and find a table.
+  A[Check the hours] -->|Market is open| B[Browse the stalls]
+  B --> C[Find a table]
+```
+
 ## Series navigation
 
 {% include snippets/series-chapters.html %}
 
 ## Media
 
-{% include snippets/video.html provider="youtube" id="1hXYuWTWVww" name="Menorca - Isla Bonita" %}
+{% include snippets/video.html provider="youtube" id="1hXYuWTWVww"
+   name="Menorca - Isla Bonita"
+   description="Aerial footage of Menorca, filmed in 2019 with a Mavic Pro drone."
+   thumbnail_url="https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg"
+   upload_date="2019-07-27T12:44:00-07:00"
+   duration="PT2M52S" %}
 
 {% include snippets/spotify.html id="51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" %}
 
