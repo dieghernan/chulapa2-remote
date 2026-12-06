@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-04 -->
+    <!-- Page build 2026-12-06 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -43,7 +43,7 @@
         "@graph": [
           {
             "@type": "WebPage",
-            "@id": "https://dieghernan.github.io/chulapa2-remote/sink#webpage",
+            "@id": "https://dieghernan.github.io/chulapa2-remote/sink",
             "url": "https://dieghernan.github.io/chulapa2-remote/sink",
             "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-remote/#website" },
             "inLanguage": "en-US",
@@ -51,6 +51,7 @@
             "description": "Demos Demo 1 of 2 1 of 2 Previous Next: Current skin Explore our looks: Demos chulapa2 components sink Current skin",
             "primaryImageOfPage": {
               "@type": "ImageObject",
+              "@id": "https://dieghernan.github.io/chulapa2-remote/sink#primaryimage",
               "url": "https://picsum.photos/id/1018/2000/2000"
             },
             "breadcrumb": { "@id": "https://dieghernan.github.io/chulapa2-remote/sink#breadcrumb" },
@@ -59,24 +60,13 @@
           {
             "@type": "BlogPosting",
             "@id": "https://dieghernan.github.io/chulapa2-remote/sink#article",
-            "mainEntityOfPage": { "@id": "https://dieghernan.github.io/chulapa2-remote/sink#webpage" },
+            "mainEntityOfPage": { "@id": "https://dieghernan.github.io/chulapa2-remote/sink" },
             "headline": "chulapa2 components sink",
+            "inLanguage": "en-US",
+            "description": "Demos Demo 1 of 2 1 of 2 Previous Next: Current skin Explore our looks: Demos chulapa2 components sink Current skin",
             "datePublished": "2020-12-31T00:00:00+00:00",
             "dateModified": "2026-11-20T00:00:00+00:00",
-            "author": {
-              "@type": "Person",
-              "name": "Guest Author",
-              "url": "https://example.com/guest/",
-              "image": "https://github.com/dieghernan.png",
-              "homeLocation": {
-                "@type": "Place",
-                "name": "Madrid"
-              },
-              "sameAs": [
-                "https://github.com/example",
-                "https://twitter.com/example"
-              ]
-            },
+            "author": { "@id": "https://dieghernan.github.io/chulapa2-remote/sink#author" },
             "keywords": [
               "skin",
               "current-theme",
@@ -93,17 +83,34 @@
             ]
           },
           {
+            "@type": "Person",
+            "@id": "https://dieghernan.github.io/chulapa2-remote/sink#author",
+            "name": "Guest Author",
+            "url": "https://example.com/guest/",
+            "image": "https://github.com/dieghernan.png",
+            "homeLocation": {
+              "@type": "Place",
+              "name": "Madrid"
+            },
+            "sameAs": [
+              "https://github.com/example",
+              "https://twitter.com/example"
+            ]
+          },
+          {
             "@type": "BreadcrumbList",
             "@id": "https://dieghernan.github.io/chulapa2-remote/sink#breadcrumb",
             "itemListElement": [
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/chulapa2-remote/sink#breadcrumb-1",
                 "position": 1,
                 "name": "Demos",
                 "item": "https://dieghernan.github.io/chulapa2-remote/"
               },
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/chulapa2-remote/sink#breadcrumb-2",
                 "position": 2,
                 "name": "chulapa2 components sink"
               }
@@ -115,7 +122,7 @@
             "name": "Demos",
             "hasPart": [
               { "@id": "https://dieghernan.github.io/chulapa2-remote/sink#article" },
-              { "@id": "https://dieghernan.github.io/chulapa2-remote/current-skin#webpage" }
+              { "@id": "https://dieghernan.github.io/chulapa2-remote/current-skin" }
             ]
           }
         ]
@@ -303,8 +310,8 @@
               <div class="d-flex lg:flex-column flex-wrap align-items-center gap-2">
                 <a class="p-region" href="https://www.google.com/maps/search/?api=1&amp;query=Madrid"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Madrid</a>
                 <ul class="list-unstyled d-flex flex-wrap lg:justify-content-center gap-2 mb-0">
-                  <li><a class="u-url" href="https://github.com/example" rel="me" title="GitHub" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a></li>
-                  <li><a class="u-url" href="https://twitter.com/example" rel="me" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
+                  <li><a class="u-url" href="https://github.com/example" title="GitHub" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a></li>
+                  <li><a class="u-url" href="https://twitter.com/example" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
                 </ul>
               </div>
             </div>
@@ -327,8 +334,8 @@
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-remote/current-skin" title="Current skin">Next<i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">: Current skin</span></a>
       </nav>
     </div>
-    <details class="chulapa-series-index chulapa-disclosure mt-2">
-      <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>Explore our looks<span class="visually-hidden">: Demos</span></summary>
+    <details class="chulapa-series-index mt-2">
+      <summary>Explore our looks<span class="visually-hidden">: Demos</span></summary>
       <nav aria-label="Demos">
         <ol class="mb-0 ps-6">
         <li><span class="chulapa-series-item fw-bold" aria-current="page">chulapa2 components sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
@@ -462,8 +469,8 @@
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-remote/current-skin" title="Current skin">Next<i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">: Current skin</span></a>
       </nav>
     </div>
-    <details class="chulapa-series-index chulapa-disclosure mt-2">
-      <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>Explore our looks<span class="visually-hidden">: Demos</span></summary>
+    <details class="chulapa-series-index mt-2">
+      <summary>Explore our looks<span class="visually-hidden">: Demos</span></summary>
       <nav aria-label="Demos">
         <ol class="mb-0 ps-6">
         <li><span class="chulapa-series-item fw-bold" aria-current="page">chulapa2 components sink <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
@@ -488,7 +495,7 @@
     "@context": "https://schema.org",
     "@type": "VideoObject",
     "@id": "https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video",
-    "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-remote/sink#webpage" },
+    "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-remote/sink" },
     "name": "Menorca - Isla Bonita",
     "thumbnailUrl": "https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg",
     "uploadDate": "2019-07-27T19:44:00+00:00",
@@ -584,8 +591,8 @@ Leaflet’s square corners.</p>
               <p class="chulapa-citation-text ps-5 mb-0">
                 Guest Author. (2020, December 31). chulapa2 components sink. <cite>chulapa2 remote</cite>. <a class="text-break" href="https://dieghernan.github.io/chulapa2-remote/sink">https://dieghernan.github.io/chulapa2-remote/sink</a>
               </p>
-              <details class="chulapa-disclosure mt-3">
-                <summary><i class="bi bi-chevron-right chulapa-disclosure-marker" aria-hidden="true"></i>BibTeX</summary>
+              <details class="mt-3">
+                <summary>BibTeX</summary>
                 <div class="language-bibtex highlighter-rouge mt-3">
                   <div class="highlight">
                     <pre class="highlight"><code><span class="nc">@misc</span>{<span class="nl">post20201231-chulapa-sink</span>,
@@ -718,17 +725,6 @@ Leaflet’s square corners.</p>
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://picsum.photos/id/1031/800/600" alt="" loading="lazy">
-                  <div class="card-body">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/">Dean Village</a></p>
-                  </div>
-                  <div class="card-footer bg-transparent small">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2019-05-02T00:00:00+00:00">May 02, 2019</time>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100 overflow-hidden">
                   <div class="card-img-top d-flex align-items-center justify-content-center bg-subtle-primary fg-primary" aria-hidden="true"><i class="bi bi-journal-text fs-3xl"></i></div>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/20261201_media-and-callouts/">Media and callouts</a></p>
@@ -748,6 +744,17 @@ Leaflet’s square corners.</p>
                   </div>
                   <div class="card-footer bg-transparent small">
                     <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2019-08-03T00:00:00+00:00">August 03, 2019</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100 overflow-hidden">
+                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://picsum.photos/id/1031/800/600" alt="" loading="lazy">
+                  <div class="card-body">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/">Dean Village</a></p>
+                  </div>
+                  <div class="card-footer bg-transparent small">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2019-05-02T00:00:00+00:00">May 02, 2019</time>
                   </div>
                 </div>
               </li>

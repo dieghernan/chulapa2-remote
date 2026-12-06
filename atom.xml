@@ -174,8 +174,8 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
         &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
       &lt;/nav&gt;
     &lt;/div&gt;
-    &lt;details class=&quot;chulapa-series-index chulapa-disclosure mt-2&quot;&gt;
-      &lt;summary&gt;&lt;i class=&quot;bi bi-chevron-right chulapa-disclosure-marker&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
+    &lt;details class=&quot;chulapa-series-index mt-2&quot;&gt;
+      &lt;summary&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
       &lt;nav aria-label=&quot;Demos&quot;&gt;
         &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
         &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;chulapa2 components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
@@ -329,8 +329,8 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
         &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
       &lt;/nav&gt;
     &lt;/div&gt;
-    &lt;details class=&quot;chulapa-series-index chulapa-disclosure mt-2&quot;&gt;
-      &lt;summary&gt;&lt;i class=&quot;bi bi-chevron-right chulapa-disclosure-marker&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
+    &lt;details class=&quot;chulapa-series-index mt-2&quot;&gt;
+      &lt;summary&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
       &lt;nav aria-label=&quot;Demos&quot;&gt;
         &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
         &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;chulapa2 components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
@@ -357,7 +357,7 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
     &quot;@context&quot;: &quot;https://schema.org&quot;,
     &quot;@type&quot;: &quot;VideoObject&quot;,
     &quot;@id&quot;: &quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video&quot;,
-    &quot;isPartOf&quot;: { &quot;@id&quot;: &quot;https://dieghernan.github.io/chulapa2-remote/sink#webpage&quot; },
+    &quot;isPartOf&quot;: { &quot;@id&quot;: &quot;https://dieghernan.github.io/chulapa2-remote/sink&quot; },
     &quot;name&quot;: &quot;Menorca - Isla Bonita&quot;,
     &quot;thumbnailUrl&quot;: &quot;https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg&quot;,
     &quot;uploadDate&quot;: &quot;2019-07-27T19:44:00+00:00&quot;,
@@ -478,8 +478,8 @@ Leaflet’s square corners.&lt;/p&gt;
         &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
       &lt;/nav&gt;
     &lt;/div&gt;
-    &lt;details class=&quot;chulapa-series-index chulapa-disclosure mt-2&quot;&gt;
-      &lt;summary&gt;&lt;i class=&quot;bi bi-chevron-right chulapa-disclosure-marker&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
+    &lt;details class=&quot;chulapa-series-index mt-2&quot;&gt;
+      &lt;summary&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
       &lt;nav aria-label=&quot;Demos&quot;&gt;
         &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
         &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;chulapa2 components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
