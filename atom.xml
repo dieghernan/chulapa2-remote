@@ -15,7 +15,8 @@
   
   <rights>(c) 2026, Your Name</rights>
   
-  <entry>
+  
+  <entry xml:lang="es">
     <title type="text">Un post en español</title>
     <link href="https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/" rel="alternate" type="text/html" title="Un post en español" />
     <published>2026-12-01T00:00:00+00:00</published>
@@ -73,7 +74,16 @@ them with one line of Liquid. Callouts are Kramdown classes on any block.&lt;/p&
 &lt;div class=&quot;my-5&quot; itemscope=&quot;&quot; itemtype=&quot;https://schema.org/VideoObject&quot; itemid=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video&quot;&gt;
   &lt;meta itemprop=&quot;name&quot; content=&quot;Menorca - Isla Bonita&quot; /&gt;
   &lt;link itemprop=&quot;thumbnailUrl&quot; href=&quot;https://i.ytimg.com/vi/1hXYuWTWVww/hqdefault.jpg&quot; /&gt;
-  &lt;iframe class=&quot;d-block w-100 ratio-16x9 rounded-5 border-0&quot; itemprop=&quot;embedUrl&quot; src=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; title=&quot;Menorca - Isla Bonita&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+  &lt;link itemprop=&quot;embedUrl&quot; href=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; /&gt;
+  &lt;div class=&quot;ratio-16x9 position-relative overflow-hidden rounded-5 bg-2&quot; data-chulapa-youtube=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; data-video-title=&quot;Menorca - Isla Bonita&quot; data-play-label=&quot;Play Menorca - Isla Bonita&quot;&gt;
+    &lt;img class=&quot;d-block w-100 h-100 object-fit-cover&quot; src=&quot;https://i.ytimg.com/vi/1hXYuWTWVww/hqdefault.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;
+    &lt;a class=&quot;chulapa-youtube-activation d-flex position-absolute top-0 start-0 w-100 h-100 align-items-center justify-content-center border-0 bg-transparent&quot; href=&quot;https://www.youtube.com/watch?v=1hXYuWTWVww&quot; aria-label=&quot;Watch Menorca - Isla Bonita on YouTube&quot;&gt;
+      &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;72&quot; height=&quot;72&quot;&gt;
+        &lt;path fill=&quot;#FF0033&quot; d=&quot;M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z&quot;&gt;&lt;/path&gt;
+        &lt;path fill=&quot;#FFFFFF&quot; d=&quot;M6.4 5.209v4.818l4.157-2.408z&quot;&gt;&lt;/path&gt;
+      &lt;/svg&gt;
+    &lt;/a&gt;
+  &lt;/div&gt;
 &lt;/div&gt;
 
 &lt;p&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;provider&lt;/code&gt; also accepts &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;vimeo&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;dailymotion&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;google-drive&lt;/code&gt; and
@@ -99,12 +109,12 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
 
 &lt;div class=&quot;chulapa-masonry my-5&quot;&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
 &lt;/div&gt;
 
 &lt;h3 id=&quot;carousel&quot;&gt;Carousel&lt;/h3&gt;
@@ -114,17 +124,17 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
 
 &lt;div class=&quot;carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5&quot; id=&quot;chulapa-carousel-228&quot; role=&quot;region&quot; aria-roledescription=&quot;carousel&quot; aria-label=&quot;Images&quot; data-bs-autoplay=&quot;true&quot; data-bs-interval=&quot;5000&quot;&gt;
   &lt;div class=&quot;carousel-inner&quot;&gt;&lt;div class=&quot;carousel-item active&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 1 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 2 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 3 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 4 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 5 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 6 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;
   &lt;/div&gt;
   &lt;div class=&quot;d-flex flex-wrap align-items-center justify-content-center gap-3&quot;&gt;
@@ -164,12 +174,11 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
 &lt;!-- chulapa-search-skip --&gt;
 &lt;div class=&quot;chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5&quot;&gt;
   &lt;div class=&quot;chulapa-series&quot;&gt;
-    
     &lt;p class=&quot;fw-bold mb-0&quot;&gt;Demos&lt;/p&gt;
     &lt;p class=&quot;mb-0&quot;&gt;Demo 1 of 2&lt;/p&gt;
     &lt;div class=&quot;chulapa-series-controls&quot;&gt;
       &lt;progress class=&quot;chulapa-series-progress&quot; value=&quot;1&quot; max=&quot;2&quot; aria-label=&quot;Demos progress, Demo 1 of 2&quot;&gt;1 of 2&lt;/progress&gt;
-      &lt;nav class=&quot;chulapa-series-nav&quot; aria-label=&quot;Demos previous and next&quot;&gt;
+      &lt;nav class=&quot;chulapa-series-nav mt-1 d-grid grid-cols-2 gap-1&quot; aria-label=&quot;Demos previous and next&quot;&gt;
         &lt;button type=&quot;button&quot; class=&quot;btn-outline btn-sm chulapa-series-link&quot; disabled=&quot;&quot;&gt;&lt;i class=&quot;bi bi-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Previous&lt;/button&gt;
         &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
       &lt;/nav&gt;
@@ -178,8 +187,8 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
       &lt;summary&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
       &lt;nav aria-label=&quot;Demos&quot;&gt;
         &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
-        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;chulapa2 components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a class=&quot;chulapa-series-item&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold fg-3&quot; aria-current=&quot;page&quot;&gt;&lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt; components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a class=&quot;chulapa-series-item fw-bold text-decoration-none&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
         &lt;/ol&gt;
       &lt;/nav&gt;
     &lt;/details&gt;
@@ -319,12 +328,11 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
 &lt;!-- chulapa-search-skip --&gt;
 &lt;div class=&quot;chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5&quot;&gt;
   &lt;div class=&quot;chulapa-series&quot;&gt;
-    
     &lt;p class=&quot;fw-bold mb-0&quot;&gt;Demos&lt;/p&gt;
     &lt;p class=&quot;mb-0&quot;&gt;Demo 1 of 2&lt;/p&gt;
     &lt;div class=&quot;chulapa-series-controls&quot;&gt;
       &lt;progress class=&quot;chulapa-series-progress&quot; value=&quot;1&quot; max=&quot;2&quot; aria-label=&quot;Demos progress, Demo 1 of 2&quot;&gt;1 of 2&lt;/progress&gt;
-      &lt;nav class=&quot;chulapa-series-nav&quot; aria-label=&quot;Demos previous and next&quot;&gt;
+      &lt;nav class=&quot;chulapa-series-nav mt-1 d-grid grid-cols-2 gap-1&quot; aria-label=&quot;Demos previous and next&quot;&gt;
         &lt;button type=&quot;button&quot; class=&quot;btn-outline btn-sm chulapa-series-link&quot; disabled=&quot;&quot;&gt;&lt;i class=&quot;bi bi-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Previous&lt;/button&gt;
         &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
       &lt;/nav&gt;
@@ -333,8 +341,8 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
       &lt;summary&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
       &lt;nav aria-label=&quot;Demos&quot;&gt;
         &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
-        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;chulapa2 components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a class=&quot;chulapa-series-item&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold fg-3&quot; aria-current=&quot;page&quot;&gt;&lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt; components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a class=&quot;chulapa-series-item fw-bold text-decoration-none&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
         &lt;/ol&gt;
       &lt;/nav&gt;
     &lt;/details&gt;
@@ -350,7 +358,16 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
   &lt;meta itemprop=&quot;uploadDate&quot; content=&quot;2019-07-27T19:44:00+00:00&quot; /&gt;
   &lt;meta itemprop=&quot;description&quot; content=&quot;Aerial footage of Menorca, filmed in 2019 with a Mavic Pro drone.&quot; /&gt;
   &lt;meta itemprop=&quot;duration&quot; content=&quot;PT2M52S&quot; /&gt;
-  &lt;iframe class=&quot;d-block w-100 ratio-16x9 rounded-5 border-0&quot; itemprop=&quot;embedUrl&quot; src=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; title=&quot;Menorca - Isla Bonita&quot; loading=&quot;lazy&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture; web-share&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+  &lt;link itemprop=&quot;embedUrl&quot; href=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; /&gt;
+  &lt;div class=&quot;ratio-16x9 position-relative overflow-hidden rounded-5 bg-2&quot; data-chulapa-youtube=&quot;https://www.youtube-nocookie.com/embed/1hXYuWTWVww&quot; data-video-title=&quot;Menorca - Isla Bonita&quot; data-play-label=&quot;Play Menorca - Isla Bonita&quot;&gt;
+    &lt;img class=&quot;d-block w-100 h-100 object-fit-cover&quot; src=&quot;https://img.youtube.com/vi/1hXYuWTWVww/hqdefault.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;
+    &lt;a class=&quot;chulapa-youtube-activation d-flex position-absolute top-0 start-0 w-100 h-100 align-items-center justify-content-center border-0 bg-transparent&quot; href=&quot;https://www.youtube.com/watch?v=1hXYuWTWVww&quot; aria-label=&quot;Watch Menorca - Isla Bonita on YouTube&quot;&gt;
+      &lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;72&quot; height=&quot;72&quot;&gt;
+        &lt;path fill=&quot;#FF0033&quot; d=&quot;M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z&quot;&gt;&lt;/path&gt;
+        &lt;path fill=&quot;#FFFFFF&quot; d=&quot;M6.4 5.209v4.818l4.157-2.408z&quot;&gt;&lt;/path&gt;
+      &lt;/svg&gt;
+    &lt;/a&gt;
+  &lt;/div&gt;
 &lt;/div&gt;
 &lt;script type=&quot;application/ld+json&quot;&gt;
   {
@@ -375,12 +392,12 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
 &lt;h3 id=&quot;external&quot;&gt;External&lt;/h3&gt;
 
 &lt;div class=&quot;chulapa-masonry my-5&quot;&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
-  &lt;img class=&quot;d-block w-100 rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;img class=&quot;chulapa-masonry-img&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
 &lt;/div&gt;
 
 &lt;h3 id=&quot;internal&quot;&gt;Internal&lt;/h3&gt;
@@ -391,17 +408,17 @@ the site’s own images through &lt;code class=&quot;language-plaintext highligh
 
 &lt;div class=&quot;carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5&quot; id=&quot;chulapa-carousel-228&quot; role=&quot;region&quot; aria-roledescription=&quot;carousel&quot; aria-label=&quot;Images&quot; data-bs-autoplay=&quot;true&quot; data-bs-interval=&quot;4000&quot;&gt;
   &lt;div class=&quot;carousel-inner&quot;&gt;&lt;div class=&quot;carousel-item active&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 1 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1015/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 2 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1016/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 3 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1018/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 4 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1019/800/1000&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 5 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1036/1200/800&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;&lt;div class=&quot;carousel-item&quot; role=&quot;group&quot; aria-roledescription=&quot;slide&quot; aria-label=&quot;Image 6 of 6&quot;&gt;
-      &lt;img class=&quot;d-block object-fit-cover rounded-5&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
+      &lt;img class=&quot;chulapa-carousel-img&quot; src=&quot;https://picsum.photos/id/1039/800/1200&quot; alt=&quot;&quot; loading=&quot;lazy&quot; /&gt;
     &lt;/div&gt;
   &lt;/div&gt;
   &lt;div class=&quot;d-flex flex-wrap align-items-center justify-content-center gap-3&quot;&gt;
@@ -468,12 +485,11 @@ Leaflet’s square corners.&lt;/p&gt;
 &lt;!-- chulapa-search-skip --&gt;
 &lt;div class=&quot;chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5&quot;&gt;
   &lt;div class=&quot;chulapa-series&quot;&gt;
-    
     &lt;p class=&quot;fw-bold mb-0&quot;&gt;Demos&lt;/p&gt;
     &lt;p class=&quot;mb-0&quot;&gt;Demo 1 of 2&lt;/p&gt;
     &lt;div class=&quot;chulapa-series-controls&quot;&gt;
       &lt;progress class=&quot;chulapa-series-progress&quot; value=&quot;1&quot; max=&quot;2&quot; aria-label=&quot;Demos progress, Demo 1 of 2&quot;&gt;1 of 2&lt;/progress&gt;
-      &lt;nav class=&quot;chulapa-series-nav&quot; aria-label=&quot;Demos previous and next&quot;&gt;
+      &lt;nav class=&quot;chulapa-series-nav mt-1 d-grid grid-cols-2 gap-1&quot; aria-label=&quot;Demos previous and next&quot;&gt;
         &lt;button type=&quot;button&quot; class=&quot;btn-outline btn-sm chulapa-series-link&quot; disabled=&quot;&quot;&gt;&lt;i class=&quot;bi bi-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Previous&lt;/button&gt;
         &lt;a class=&quot;btn-outline btn-sm chulapa-series-link&quot; href=&quot;/chulapa2-remote/current-skin&quot; title=&quot;Current skin&quot;&gt;Next&lt;i class=&quot;bi bi-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;visually-hidden&quot;&gt;: Current skin&lt;/span&gt;&lt;/a&gt;
       &lt;/nav&gt;
@@ -482,8 +498,8 @@ Leaflet’s square corners.&lt;/p&gt;
       &lt;summary&gt;Explore our looks&lt;span class=&quot;visually-hidden&quot;&gt;: Demos&lt;/span&gt;&lt;/summary&gt;
       &lt;nav aria-label=&quot;Demos&quot;&gt;
         &lt;ol class=&quot;mb-0 ps-6&quot;&gt;
-        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold&quot; aria-current=&quot;page&quot;&gt;chulapa2 components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
-        &lt;li&gt;&lt;a class=&quot;chulapa-series-item&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;span class=&quot;chulapa-series-item fw-bold fg-3&quot; aria-current=&quot;page&quot;&gt;&lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt; components sink &lt;i class=&quot;bi bi-arrow-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a class=&quot;chulapa-series-item fw-bold text-decoration-none&quot; href=&quot;/chulapa2-remote/current-skin&quot;&gt;Current skin&lt;/a&gt;&lt;/li&gt;
         &lt;/ol&gt;
       &lt;/nav&gt;
     &lt;/details&gt;

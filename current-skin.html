@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,7 +30,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-remote/current-skin",
             "url": "https://dieghernan.github.io/chulapa2-remote/current-skin",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-remote/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-remote/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-remote/#series-demos" }
+            ],
             "inLanguage": "en-US",
             "name": "Current skin",
             "description": "Bootstrap components with the current skin",
@@ -67,6 +70,9 @@
         ]
       }
     </script>
+    <!-- Preload Chulapa Bold font -->
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-remote/assets/fonts/chulapa/Chulapa-Bold.woff2" 
+          as="font" type="font/woff2" crossorigin="anonymous">
     <script src="https://dieghernan.github.io/chulapa2-remote/assets/js/color-mode.js"></script>
     <!-- start custom head snippets -->
 
@@ -82,7 +88,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&amp;family=Mona+Sans:ital,wght@0,200..900;1,200..900&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;display=swap">
-    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-remote/assets/css/main.css">
+    <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa2-remote/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-remote/assets/css/custom.css">
     <!-- start custom head snippets -->
 
@@ -106,7 +112,8 @@
           <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon" aria-hidden="true"></span>
           </button>
-          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title"
+                  data-more-label="More">
             <div class="drawer-header">
               <h2 class="drawer-title" id="primary-menu-title"><span><span class="chulapa">chulapa2</span> remote</span></h2>
               <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
@@ -144,7 +151,8 @@
                 <li class="nav-item position-relative" id="site-color-mode-control" hidden>
                   <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
                           data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
-                          aria-label="Color mode">
+                          aria-label="Color mode"
+                          data-state-label="Color mode: %mode%">
                     <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
                     <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
@@ -165,33 +173,42 @@
           </dialog>
         </div>
       </nav>
-      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+      <dialog class="dialog dialog-lg dialog-scrollable sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
         <div class="dialog-header">
           <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
+               data-status-suggested="Suggested results"
+               data-status-none="No results for “%query%”"
+               data-status-one="1 result"
+               data-status-other="%count% results"
+               data-status-unavailable="Search is not available right now."
                data-index="/chulapa2-remote/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-remote/search.html" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
-              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+              <label class="form-control form-adorn">
+                <div class="form-adorn-icon" aria-hidden="true">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                </div>
+                <input class="form-ghost" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
+              </label>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-remote/search.html">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/current-skin" hidden></a>
-      
-<data class="dt-published" value="2015-03-03T00:00:00+00:00" hidden></data>
-<data class="dt-updated" value="2018-02-07T00:00:00+00:00" hidden></data>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/current-skin" hidden>https://dieghernan.github.io/chulapa2-remote/current-skin</a>
+      <data class="dt-published" value="2015-03-03T00:00:00+00:00" hidden></data>
+      <data class="dt-updated" value="2018-02-07T00:00:00+00:00" hidden></data>
       <header class="chulapa-header text-center chulapa-hero chulapa-splash d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -205,11 +222,11 @@
       <div class="container">
         <div class="row my-1 small">
           <div class="col lg:col-5 lg:offset-2">
-            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+            <nav class="chulapa-breadcrumb" aria-label="Breadcrumb">
               <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-remote/">chulapa2 remote</a></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-remote/"><span><span class="chulapa">chulapa2</span> remote</span></a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/current-skin">Current skin</a></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/current-skin"><span>Current skin</span></a></li>
               </ol>
             </nav>
             <p class="chulapa-page-date mb-0">
@@ -245,12 +262,11 @@
               <!-- chulapa-search-skip -->
 <div class="chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5">
   <div class="chulapa-series">
-    
     <p class="fw-bold mb-0">Demos</p>
     <p class="mb-0">Demo 2 of 2</p>
     <div class="chulapa-series-controls">
       <progress class="chulapa-series-progress" value="2" max="2" aria-label="Demos progress, Demo 2 of 2">2 of 2</progress>
-      <nav class="chulapa-series-nav" aria-label="Demos previous and next">
+      <nav class="chulapa-series-nav mt-1 d-grid grid-cols-2 gap-1" aria-label="Demos previous and next">
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-remote/sink" title="chulapa2 components sink"><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous<span class="visually-hidden">: chulapa2 components sink</span></a>
         <button type="button" class="btn-outline btn-sm chulapa-series-link" disabled="">Next<i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </nav>
@@ -259,8 +275,8 @@
       <summary>Explore our looks<span class="visually-hidden">: Demos</span></summary>
       <nav aria-label="Demos">
         <ol class="mb-0 ps-6">
-        <li><a class="chulapa-series-item" href="/chulapa2-remote/sink">chulapa2 components sink</a></li>
-        <li><span class="chulapa-series-item fw-bold" aria-current="page">Current skin <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-remote/sink"><span class="chulapa">chulapa2</span> components sink</a></li>
+        <li><span class="chulapa-series-item fw-bold fg-3" aria-current="page">Current skin <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
         </ol>
       </nav>
     </details>
@@ -273,13 +289,13 @@ configuration.</p>
 
 <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-folder2-open small" aria-hidden="true"></i>
-            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Categories">
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" data-chulapa-terms="categories" aria-label="Categories">
               <li><a class="badge theme-secondary p-category" href="https://dieghernan.github.io/chulapa2-remote/categories#skins" rel="tag">skins</a></li>
             </ul>
           </div>
 <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-tag small" aria-hidden="true"></i>
-            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" data-chulapa-terms="tags" aria-label="Tags">
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#skin" rel="tag">skin</a></li>
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#bootstrap" rel="tag">bootstrap</a></li>
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#current-theme" rel="tag">current-theme</a></li>
@@ -308,7 +324,8 @@ configuration.</p>
   </nav>
 
   <!-- Navbars -->
-  <section class="vstack gap-5" aria-labelledby="bsd-navbars"><h2 id="bsd-navbars" aria-label="Navbars">Navbars<a href="#bsd-navbars" class="chulapa-heading-anchor" title="Permalink to Navbars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navbars</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-navbars">
+    <h2 id="bsd-navbars" aria-label="Navbars">Navbars<a href="#bsd-navbars" class="chulapa-heading-anchor" title="Permalink to Navbars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navbars</span></a></h2>
     <nav class="navbar md:navbar-expand bg-primary rounded-5" data-bs-theme="dark" aria-label="Primary navbar example">
       <div class="container-fluid">
         <a class="navbar-brand" href="#bsd-navbars">Primary</a>
@@ -329,7 +346,8 @@ configuration.</p>
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -364,7 +382,8 @@ configuration.</p>
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -399,7 +418,8 @@ configuration.</p>
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -434,7 +454,8 @@ configuration.</p>
                 <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
                 <div class="menu">
                   <a class="menu-item" href="#bsd-forms">Action</a>
-                  <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+                  <a class="menu-item" href="#bsd-navs">Another action</a>
+                  <hr class="menu-divider" />
                   <a class="menu-item" href="#bsd-helpers">Separated link</a>
                 </div>
               </li>
@@ -452,8 +473,10 @@ configuration.</p>
   </section>
 
   <!-- Buttons -->
-  <section class="vstack gap-5" aria-labelledby="bsd-buttons"><h2 id="bsd-buttons" aria-label="Buttons">Buttons<a href="#bsd-buttons" class="chulapa-heading-anchor" title="Permalink to Buttons"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Buttons</span></a></h2>
-    <div><h3 class="h6 fg-2">.btn-solid</h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-buttons">
+    <h2 id="bsd-buttons" aria-label="Buttons">Buttons<a href="#bsd-buttons" class="chulapa-heading-anchor" title="Permalink to Buttons"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Buttons</span></a></h2>
+    <div>
+      <h3 class="h6 fg-2">.btn-solid</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-solid theme-primary">Primary</button>
         <button type="button" class="btn-solid theme-secondary">Secondary</button>
@@ -466,7 +489,8 @@ configuration.</p>
         <button type="button" class="btn-link">Link</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-outline</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-outline</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-outline theme-primary">Primary</button>
         <button type="button" class="btn-outline theme-secondary">Secondary</button>
@@ -478,7 +502,8 @@ configuration.</p>
         <button type="button" class="btn-outline theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-subtle</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-subtle</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-subtle theme-primary">Primary</button>
         <button type="button" class="btn-subtle theme-secondary">Secondary</button>
@@ -490,7 +515,8 @@ configuration.</p>
         <button type="button" class="btn-subtle theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-text</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-text</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-text theme-primary">Primary</button>
         <button type="button" class="btn-text theme-secondary">Secondary</button>
@@ -502,7 +528,8 @@ configuration.</p>
         <button type="button" class="btn-text theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">.btn-styled</h3>
+    <div>
+      <h3 class="h6 fg-2">.btn-styled</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-solid btn-styled theme-primary">Primary</button>
         <button type="button" class="btn-solid btn-styled theme-secondary">Secondary</button>
@@ -514,7 +541,8 @@ configuration.</p>
         <button type="button" class="btn-solid btn-styled theme-inverse">Inverse</button>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">Disabled</h3>
+    <div>
+      <h3 class="h6 fg-2">Disabled</h3>
       <div class="d-flex flex-wrap gap-2">
         <button type="button" class="btn-solid theme-primary" disabled="">Primary</button>
         <button type="button" class="btn-solid theme-secondary" disabled="">Secondary</button>
@@ -680,7 +708,8 @@ configuration.</p>
   </section>
 
   <!-- Typography -->
-  <section class="vstack gap-5" aria-labelledby="bsd-typography"><h2 id="bsd-typography" aria-label="Typography">Typography<a href="#bsd-typography" class="chulapa-heading-anchor" title="Permalink to Typography"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Typography</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-typography">
+    <h2 id="bsd-typography" aria-label="Typography">Typography<a href="#bsd-typography" class="chulapa-heading-anchor" title="Permalink to Typography"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Typography</span></a></h2>
     <div class="row g-5">
       <div class="col-12 md:col-6">
         <p class="h1">Heading 1</p>
@@ -722,7 +751,8 @@ configuration.</p>
         </p>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">Font size scale</h3>
+    <div>
+      <h3 class="h6 fg-2">Font size scale</h3>
       <p class="fs-xs lh-sm mb-1 text-truncate">.fs-xs Sphinx of black quartz</p>
       <p class="fs-sm lh-sm mb-1 text-truncate">.fs-sm Sphinx of black quartz</p>
       <p class="fs-md lh-sm mb-1 text-truncate">.fs-md Sphinx of black quartz</p>
@@ -762,7 +792,8 @@ configuration.</p>
       </div>
     </div>
     <div class="row g-5">
-      <div class="col-12 md:col-4"><h3 class="h6 fg-2">Unstyled and inline lists</h3>
+      <div class="col-12 md:col-4">
+        <h3 class="h6 fg-2">Unstyled and inline lists</h3>
         <ul class="list-unstyled">
           <li>This list has no bullets</li>
           <li>Nested lists keep theirs
@@ -775,7 +806,8 @@ configuration.</p>
           <li class="list-inline-item">items</li>
         </ul>
       </div>
-      <div class="col-12 md:col-8"><h3 class="h6 fg-2">Description list</h3>
+      <div class="col-12 md:col-8">
+        <h3 class="h6 fg-2">Description list</h3>
         <dl class="row">
           <dt class="col-12 sm:col-3">Description lists</dt>
           <dd class="col-12 sm:col-9">A description list is perfect for defining terms.</dd>
@@ -784,10 +816,12 @@ configuration.</p>
         </dl>
       </div>
     </div>
-    <div><h3 class="h6 fg-2">Code block</h3>
+    <div>
+      <h3 class="h6 fg-2">Code block</h3>
 <pre><code>&lt;button class="btn-solid theme-primary"&gt;Save&lt;/button&gt;</code></pre>
     </div>
-    <article class="prose border rounded-5 p-5" aria-labelledby="bsd-prose-title"><h3 id="bsd-prose-title" aria-label="Prose wrapper">Prose wrapper<a href="#bsd-prose-title" class="chulapa-heading-anchor" title="Permalink to Prose wrapper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Prose wrapper</span></a></h3>
+    <article class="prose border rounded-5 p-5" aria-labelledby="bsd-prose-title">
+      <h3 id="bsd-prose-title" aria-label="Prose wrapper">Prose wrapper<a href="#bsd-prose-title" class="chulapa-heading-anchor" title="Permalink to Prose wrapper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Prose wrapper</span></a></h3>
       <p>The <code>.prose</code> class styles long-form content without component classes. It suits <a href="#bsd-typography">Markdown output</a> and adds rhythm to lists, quotes and tables.</p>
       <ul>
         <li>Lists get consistent spacing.</li>
@@ -801,7 +835,8 @@ configuration.</p>
   </section>
 
   <!-- Tables -->
-  <section class="vstack gap-5" aria-labelledby="bsd-tables"><h2 id="bsd-tables" aria-label="Tables">Tables<a href="#bsd-tables" class="chulapa-heading-anchor" title="Permalink to Tables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tables</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-tables">
+    <h2 id="bsd-tables" aria-label="Tables">Tables<a href="#bsd-tables" class="chulapa-heading-anchor" title="Permalink to Tables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tables</span></a></h2>
     <div class="table-responsive">
       <div class="table-responsive"><table class="table table-hover">
         <caption>Theme rows with <code>.table-hover</code></caption>
@@ -922,7 +957,8 @@ configuration.</p>
   </section>
 
   <!-- Forms -->
-  <section class="vstack gap-5" aria-labelledby="bsd-forms"><h2 id="bsd-forms" aria-label="Forms">Forms<a href="#bsd-forms" class="chulapa-heading-anchor" title="Permalink to Forms"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Forms</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-forms">
+    <h2 id="bsd-forms" aria-label="Forms">Forms<a href="#bsd-forms" class="chulapa-heading-anchor" title="Permalink to Forms"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Forms</span></a></h2>
     <form class="row g-5" data-bs-validate="" novalidate="">
       <fieldset class="col-12 lg:col-6 vstack gap-4">
         <legend>Legend</legend>
@@ -1150,7 +1186,8 @@ configuration.</p>
     </form>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Input groups</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Input groups</h3>
         <div class="input-group">
           <span class="input-group-text" id="bsd-at">@</span>
           <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="bsd-at" />
@@ -1185,7 +1222,8 @@ configuration.</p>
           <input type="text" class="form-control" aria-label="Sm input group" />
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Floating labels</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Floating labels</h3>
         <div class="form-floating">
           <label for="bsd-floating-email">Email address</label>
           <input type="email" class="form-control" id="bsd-floating-email" placeholder="name@example.com" />
@@ -1209,7 +1247,8 @@ configuration.</p>
     </div>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Form adornments</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Form adornments</h3>
         <div class="form-field">
           <label for="bsd-adorn-search" class="form-label">Search</label>
           <label class="form-control form-adorn">
@@ -1233,7 +1272,8 @@ configuration.</p>
           </div>
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">One-time codes</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">One-time codes</h3>
         <div class="form-field">
           <label for="bsd-otp" class="form-label">Verification code</label>
           <div class="otp" data-bs-otp="">
@@ -1250,7 +1290,8 @@ configuration.</p>
     </div>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Combobox</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Combobox</h3>
         <div class="form-field">
           <label for="bsd-combobox" class="form-label">Country</label>
           <div class="combobox" data-bs-toggle="combobox" data-bs-name="country">
@@ -1292,7 +1333,8 @@ configuration.</p>
           </div>
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5">Datepicker</h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5">Datepicker</h3>
         <div class="form-field">
           <label for="bsd-datepicker" class="form-label">Appointment date</label>
           <input type="text" class="form-control" id="bsd-datepicker" data-bs-toggle="datepicker" autocomplete="off" data-bs-locale="en-US" data-bs-date-format="{&quot;month&quot;:&quot;2-digit&quot;,&quot;day&quot;:&quot;2-digit&quot;,&quot;year&quot;:&quot;numeric&quot;}" placeholder="MM/DD/YYYY" aria-describedby="bsd-datepicker-help" />
@@ -1322,9 +1364,11 @@ configuration.</p>
   </section>
 
   <!-- Navs -->
-  <section class="vstack gap-5" aria-labelledby="bsd-navs"><h2 id="bsd-navs" aria-label="Navs">Navs<a href="#bsd-navs" class="chulapa-heading-anchor" title="Permalink to Navs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navs</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-navs">
+    <h2 id="bsd-navs" aria-label="Navs">Navs<a href="#bsd-navs" class="chulapa-heading-anchor" title="Permalink to Navs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Navs</span></a></h2>
     <div class="row g-5">
-      <div class="col-12 lg:col-6"><h3 class="h5" id="tabs" aria-label="Tabs">Tabs<a href="#tabs" class="chulapa-heading-anchor" title="Permalink to Tabs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tabs</span></a></h3>
+      <div class="col-12 lg:col-6">
+        <h3 class="h5" id="tabs" aria-label="Tabs">Tabs<a href="#tabs" class="chulapa-heading-anchor" title="Permalink to Tabs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Tabs</span></a></h3>
         <ul class="nav nav-tabs" role="tablist">
           <li class="nav-item" role="presentation">
             <button class="nav-link active" id="bsd-home-tab" data-bs-toggle="tab" data-bs-target="#bsd-home" type="button" role="tab" aria-controls="bsd-home" aria-selected="true">Home</button>
@@ -1339,7 +1383,8 @@ configuration.</p>
             <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
             <div class="menu">
               <a class="menu-item" href="#bsd-navs">Action</a>
-              <a class="menu-item" href="#bsd-navs">Another action</a><hr class="menu-divider" />
+              <a class="menu-item" href="#bsd-navs">Another action</a>
+              <hr class="menu-divider" />
               <a class="menu-item" href="#bsd-navs">Separated link</a>
             </div>
           </li>
@@ -1353,7 +1398,8 @@ configuration.</p>
           </div>
         </div>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-4"><h3 class="h5" id="pills" aria-label="Pills and underline">Pills and underline<a href="#pills" class="chulapa-heading-anchor" title="Permalink to Pills and underline"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pills and underline</span></a></h3>
+      <div class="col-12 lg:col-6 vstack gap-4">
+        <h3 class="h5" id="pills" aria-label="Pills and underline">Pills and underline<a href="#pills" class="chulapa-heading-anchor" title="Permalink to Pills and underline"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pills and underline</span></a></h3>
         <ul class="nav nav-pills">
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="#bsd-navs">Active</a></li>
           <li class="nav-item">
@@ -1428,7 +1474,8 @@ configuration.</p>
     </div>
 
     <div class="row g-5">
-      <div class="col-12 lg:col-6 vstack gap-3"><h3 class="h5" id="breadcrumbs" aria-label="Breadcrumbs">Breadcrumbs<a href="#breadcrumbs" class="chulapa-heading-anchor" title="Permalink to Breadcrumbs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Breadcrumbs</span></a></h3>
+      <div class="col-12 lg:col-6 vstack gap-3">
+        <h3 class="h5" id="breadcrumbs" aria-label="Breadcrumbs">Breadcrumbs<a href="#breadcrumbs" class="chulapa-heading-anchor" title="Permalink to Breadcrumbs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Breadcrumbs</span></a></h3>
         <nav aria-label="Breadcrumb with chevron dividers">
           <ol class="breadcrumb">
             <li class="breadcrumb-item"><a class="breadcrumb-link" href="#bootstrap-demo">Home</a></li>
@@ -1448,7 +1495,8 @@ configuration.</p>
           </ol>
         </nav>
       </div>
-      <div class="col-12 lg:col-6 vstack gap-3"><h3 class="h5" id="pagination" aria-label="Pagination">Pagination<a href="#pagination" class="chulapa-heading-anchor" title="Permalink to Pagination"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pagination</span></a></h3>
+      <div class="col-12 lg:col-6 vstack gap-3">
+        <h3 class="h5" id="pagination" aria-label="Pagination">Pagination<a href="#pagination" class="chulapa-heading-anchor" title="Permalink to Pagination"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Pagination</span></a></h3>
         <nav aria-label="Lg pagination">
           <ul class="pagination pagination-lg flex-wrap">
             <li class="page-item disabled"><span class="page-link" aria-label="Previous"><span aria-hidden="true">&laquo;</span></span></li>
@@ -1485,7 +1533,8 @@ configuration.</p>
       </div>
     </div>
 
-    <div class="row g-5"><h3 class="h5" id="stepper" aria-label="Stepper">Stepper<a href="#stepper" class="chulapa-heading-anchor" title="Permalink to Stepper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stepper</span></a></h3>
+    <div class="row g-5">
+      <h3 class="h5" id="stepper" aria-label="Stepper">Stepper<a href="#stepper" class="chulapa-heading-anchor" title="Permalink to Stepper"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stepper</span></a></h3>
       <div class="col-12 lg:col-2 vstack gap-3">
         <ol class="stepper" aria-label="Vertical publication steps">
           <li class="stepper-item active">Draft</li>
@@ -1534,10 +1583,13 @@ configuration.</p>
   </section>
 
   <!-- Indicators -->
-  <section class="vstack gap-5" aria-labelledby="bsd-indicators"><h2 id="bsd-indicators" aria-label="Indicators">Indicators<a href="#bsd-indicators" class="chulapa-heading-anchor" title="Permalink to Indicators"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Indicators</span></a></h2><h3 class="h5" id="alerts" aria-label="Alerts">Alerts<a href="#alerts" class="chulapa-heading-anchor" title="Permalink to Alerts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Alerts</span></a></h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-indicators">
+    <h2 id="bsd-indicators" aria-label="Indicators">Indicators<a href="#bsd-indicators" class="chulapa-heading-anchor" title="Permalink to Indicators"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Indicators</span></a></h2>
+    <h3 class="h5" id="alerts" aria-label="Alerts">Alerts<a href="#alerts" class="chulapa-heading-anchor" title="Permalink to Alerts"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Alerts</span></a></h3>
     <div class="alert theme-warning flex-column align-items-stretch" role="alert">
       <p class="alert-heading h4 mb-2">Warning!</p>
-      <p>Best check yourself, you're not looking too good. Nulla vitae elit libero, a pharetra augue. <a href="#bsd-indicators" class="alert-link">Read the alert link</a>.</p><hr class="my-3" />
+      <p>Best check yourself, you're not looking too good. Nulla vitae elit libero, a pharetra augue. <a href="#bsd-indicators" class="alert-link">Read the alert link</a>.</p>
+      <hr class="my-3" />
       <p>Use margin utilities to keep additional content tidy.</p>
     </div>
     <div class="row g-4">
@@ -1597,7 +1649,9 @@ configuration.</p>
           <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
         </div>
       </div>
-    </div><h3 class="h5" id="badges" aria-label="Badges">Badges<a href="#badges" class="chulapa-heading-anchor" title="Permalink to Badges"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Badges</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="badges" aria-label="Badges">Badges<a href="#badges" class="chulapa-heading-anchor" title="Permalink to Badges"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Badges</span></a></h3>
     <div class="d-flex flex-wrap gap-2">
       <span class="badge  theme-primary">Primary</span>
       <span class="badge  theme-secondary">Secondary</span>
@@ -1644,7 +1698,9 @@ configuration.</p>
       <span class="badge theme-contrast">Contrast badge</span>
       <span class="badge theme-subtle">Subtle badge</span>
       <span class="badge theme-muted">Muted badge</span>
-    </div><h3 class="h5" id="chips" aria-label="Chips">Chips<a href="#chips" class="chulapa-heading-anchor" title="Permalink to Chips"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Chips</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="chips" aria-label="Chips">Chips<a href="#chips" class="chulapa-heading-anchor" title="Permalink to Chips"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Chips</span></a></h3>
     <div class="d-flex flex-wrap gap-2">
       <span class="chip">Default chip</span>
       <span class="chip theme-primary">Primary</span>
@@ -1655,7 +1711,9 @@ configuration.</p>
       <span class="chip"><i class="chip-icon bi bi-geo-alt" aria-hidden="true"></i> With icon</span>
       <span class="chip"><img class="chip-img" src="https://dieghernan.github.io/chulapa2-remote/assets/img/kitchen-sink/forest.webp" alt="" /> With image</span>
       <span class="chip">Dismissible <button type="button" class="chip-dismiss" aria-label="Remove chip"><i class="bi bi-x-lg" aria-hidden="true"></i></button></span>
-    </div><h3 class="h5" id="avatars" aria-label="Avatars">Avatars<a href="#avatars" class="chulapa-heading-anchor" title="Permalink to Avatars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Avatars</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="avatars" aria-label="Avatars">Avatars<a href="#avatars" class="chulapa-heading-anchor" title="Permalink to Avatars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Avatars</span></a></h3>
     <div class="d-flex flex-wrap align-items-center gap-3">
       <span class="avatar avatar-xs theme-primary" role="img" aria-label="Avatar xs">CH</span>
       <span class="avatar avatar-sm theme-primary" role="img" aria-label="Avatar sm">CH</span>
@@ -1685,7 +1743,9 @@ configuration.</p>
         <span class="avatar"><img class="avatar-img" src="https://dieghernan.github.io/chulapa2-remote/assets/img/kitchen-sink/forest.webp" alt="Member 3" /></span>
         <span class="avatar theme-secondary" role="img" aria-label="5 more members">+5</span>
       </div>
-    </div><h3 class="h5" id="spinners" aria-label="Spinners">Spinners<a href="#spinners" class="chulapa-heading-anchor" title="Permalink to Spinners"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spinners</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="spinners" aria-label="Spinners">Spinners<a href="#spinners" class="chulapa-heading-anchor" title="Permalink to Spinners"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spinners</span></a></h3>
     <div class="d-flex flex-wrap align-items-center gap-3">
       <span class="spinner-border fg-primary" role="status"><span class="visually-hidden">Loading...</span></span>
       <span class="spinner-border fg-secondary" role="status"><span class="visually-hidden">Loading...</span></span>
@@ -1711,7 +1771,9 @@ configuration.</p>
         <span class="spinner-border spinner-sm" aria-hidden="true"></span>
         <span role="status">Loading...</span>
       </button>
-    </div><h3 class="h5" id="placeholders" aria-label="Placeholders">Placeholders<a href="#placeholders" class="chulapa-heading-anchor" title="Permalink to Placeholders"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Placeholders</span></a></h3>
+    </div>
+
+    <h3 class="h5" id="placeholders" aria-label="Placeholders">Placeholders<a href="#placeholders" class="chulapa-heading-anchor" title="Permalink to Placeholders"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Placeholders</span></a></h3>
     <div class="row g-4">
       <div class="col-12 md:col-6">
         <div class="card" aria-hidden="true">
@@ -1747,7 +1809,8 @@ configuration.</p>
   </section>
 
   <!-- Progress -->
-  <section class="vstack gap-4" aria-labelledby="bsd-progress"><h2 id="bsd-progress" aria-label="Progress">Progress<a href="#bsd-progress" class="chulapa-heading-anchor" title="Permalink to Progress"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Progress</span></a></h2>
+  <section class="vstack gap-4" aria-labelledby="bsd-progress">
+    <h2 id="bsd-progress" aria-label="Progress">Progress<a href="#bsd-progress" class="chulapa-heading-anchor" title="Permalink to Progress"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Progress</span></a></h2>
     <div class="progress" role="progressbar" aria-label="Basic progress 25" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
       <div class="progress-bar w-25">25%</div>
     </div>
@@ -1786,7 +1849,9 @@ configuration.</p>
   </section>
 
   <!-- Containers -->
-  <section class="vstack gap-5" aria-labelledby="bsd-containers"><h2 id="bsd-containers" aria-label="Containers">Containers<a href="#bsd-containers" class="chulapa-heading-anchor" title="Permalink to Containers"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Containers</span></a></h2><h3 class="h5">List groups</h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-containers">
+    <h2 id="bsd-containers" aria-label="Containers">Containers<a href="#bsd-containers" class="chulapa-heading-anchor" title="Permalink to Containers"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Containers</span></a></h2>
+    <h3 class="h5">List groups</h3>
     <div class="row g-4">
       <div class="col-12 lg:col-4">
         <ul class="list-group">
@@ -1865,7 +1930,9 @@ configuration.</p>
           <li class="list-group-item">from the md container width</li>
         </ul>
       </div>
-    </div><h3 class="h5">Cards</h3>
+    </div>
+
+    <h3 class="h5">Cards</h3>
     <div class="row g-4">
       <div class="col-12 md:col-6">
         <div class="card theme-primary h-100">
@@ -2105,7 +2172,9 @@ configuration.</p>
           <div class="card-footer"><small class="fg-2">Last updated 3 mins ago</small></div>
         </div>
       </div>
-    </div><h3 class="h5">Accordions</h3>
+    </div>
+
+    <h3 class="h5">Accordions</h3>
     <p class="fs-sm fg-2 mb-1"><code>.accordion</code></p>
     <div class="accordion">
       <details class="accordion-item" name="bsd-accordion-1" open="">
@@ -2177,7 +2246,9 @@ configuration.</p>
         </summary>
         <div class="accordion-body"><strong>This is accordion body 3.</strong> Native <code>&lt;details&gt;</code> elements with a shared <code>name</code> keep one item open.</div>
       </details>
-    </div><h3 class="h5">Carousel</h3>
+    </div>
+
+    <h3 class="h5">Carousel</h3>
     <div id="bsd-carousel" class="carousel slide" aria-label="Illustrated landscapes">
       <div class="d-flex justify-content-between align-items-center mb-3">
         <div class="carousel-indicators">
@@ -2211,7 +2282,9 @@ configuration.</p>
   </section>
 
   <!-- Overlays -->
-  <section class="vstack gap-5" aria-labelledby="bsd-overlays"><h2 id="bsd-overlays" aria-label="Dialogs and overlays">Dialogs and overlays<a href="#bsd-overlays" class="chulapa-heading-anchor" title="Permalink to Dialogs and overlays"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Dialogs and overlays</span></a></h2><h3 class="h5">Dialogs</h3>
+  <section class="vstack gap-5" aria-labelledby="bsd-overlays">
+    <h2 id="bsd-overlays" aria-label="Dialogs and overlays">Dialogs and overlays<a href="#bsd-overlays" class="chulapa-heading-anchor" title="Permalink to Dialogs and overlays"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Dialogs and overlays</span></a></h2>
+    <h3 class="h5">Dialogs</h3>
     <div class="d-flex flex-wrap gap-2">
       <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#bsd-dialog-default">Default</button>
       <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#bsd-dialog-static">Static</button>
@@ -2336,7 +2409,9 @@ configuration.</p>
         <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
         <button type="button" class="btn-solid theme-primary">Save changes</button>
       </div>
-    </dialog><h3 class="h5">Drawers</h3>
+    </dialog>
+
+    <h3 class="h5">Drawers</h3>
     <div class="d-flex flex-wrap gap-2">
       <button class="btn-outline theme-primary" type="button" data-bs-toggle="drawer" data-bs-target="#bsd-drawer-start" aria-controls="bsd-drawer-start">Drawer start</button>
       <button class="btn-outline theme-primary" type="button" data-bs-toggle="drawer" data-bs-target="#bsd-drawer-end" aria-controls="bsd-drawer-end">Drawer end</button>
@@ -2388,7 +2463,9 @@ configuration.</p>
       <div class="drawer-body">
         <p>Some text as placeholder. In real life you can have the elements you have chosen. Like, text, images, lists, etc.</p>
       </div>
-    </dialog><h3 class="h5">Menus</h3>
+    </dialog>
+
+    <h3 class="h5">Menus</h3>
     <div class="d-flex flex-wrap gap-2">
       <div>
         <button type="button" class="btn-solid theme-secondary" data-bs-toggle="menu" data-bs-placement="bottom-start" aria-expanded="false">Menu bottom-start</button>
@@ -2397,7 +2474,8 @@ configuration.</p>
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2408,7 +2486,8 @@ configuration.</p>
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2419,7 +2498,8 @@ configuration.</p>
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2430,7 +2510,8 @@ configuration.</p>
           <a class="menu-item active" aria-current="true" href="#bsd-overlays">Active item</a>
           <a class="menu-item" href="#bsd-overlays">Action</a>
           <button class="menu-item theme-danger" type="button">Danger action</button>
-          <button class="menu-item" type="button" disabled="">Disabled</button><hr class="menu-divider" />
+          <button class="menu-item" type="button" disabled="">Disabled</button>
+          <hr class="menu-divider" />
           <span class="menu-text">Plain menu text</span>
         </div>
       </div>
@@ -2438,7 +2519,8 @@ configuration.</p>
         <button type="button" class="btn-solid theme-secondary" data-bs-toggle="menu" aria-expanded="false">Icons and descriptions</button>
         <div class="menu">
           <button class="menu-item" type="button"><i class="menu-item-icon bi bi-copy" aria-hidden="true"></i> Copy</button>
-          <button class="menu-item" type="button"><i class="menu-item-icon bi bi-scissors" aria-hidden="true"></i> Cut</button><hr class="menu-divider" />
+          <button class="menu-item" type="button"><i class="menu-item-icon bi bi-scissors" aria-hidden="true"></i> Cut</button>
+          <hr class="menu-divider" />
           <button class="menu-item" type="button">
             <span class="menu-item-content">Publish now <small class="menu-item-description">Make this page visible immediately</small></span>
           </button>
@@ -2464,7 +2546,8 @@ configuration.</p>
               <a class="menu-item" href="#bsd-overlays">Edit action</a>
               <a class="menu-item" href="#bsd-overlays">Another edit action</a>
             </div>
-          </div><hr class="menu-divider" />
+          </div>
+          <hr class="menu-divider" />
           <a class="menu-item" href="#bsd-overlays">Preferences</a>
         </div>
       </div>
@@ -2487,7 +2570,9 @@ configuration.</p>
       <span class="menu-header">Static translucent menu</span>
       <a class="menu-item" href="#bsd-overlays">Action</a>
       <a class="menu-item" href="#bsd-overlays">Another action</a>
-    </div><h3 class="h5">Popovers and tooltips</h3>
+    </div>
+
+    <h3 class="h5">Popovers and tooltips</h3>
     <div class="d-flex flex-wrap gap-2">
       <button type="button" class="btn-solid theme-secondary" data-bs-toggle="popover" data-bs-placement="top" data-bs-title="Popover title" data-bs-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Popover on top</button>
       <button type="button" class="btn-solid theme-secondary" data-bs-toggle="popover" data-bs-placement="right" data-bs-title="Popover title" data-bs-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Popover on right</button>
@@ -2499,7 +2584,9 @@ configuration.</p>
       <button type="button" class="btn-outline theme-secondary" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="Tooltip on right">Tooltip on right</button>
       <button type="button" class="btn-outline theme-secondary" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Tooltip on bottom">Tooltip on bottom</button>
       <button type="button" class="btn-outline theme-secondary" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-title="Tooltip on left">Tooltip on left</button>
-    </div><h3 class="h5">Toasts</h3>
+    </div>
+
+    <h3 class="h5">Toasts</h3>
     <div class="toast-container position-static vstack gap-3">
       <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
         <div class="toast-header">
@@ -2558,7 +2645,9 @@ configuration.</p>
         </div>
         <div class="toast-body">A blurred, translucent surface.</div>
       </div>
-    </div><h3 class="h5">Collapse and toggler</h3>
+    </div>
+
+    <h3 class="h5">Collapse and toggler</h3>
     <div class="d-flex flex-wrap gap-2">
       <a class="btn-solid theme-primary" data-bs-toggle="collapse" href="#bsd-collapse" role="button" aria-expanded="false" aria-controls="bsd-collapse">Link with href</a>
       <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#bsd-collapse-horizontal" aria-expanded="false" aria-controls="bsd-collapse-horizontal">Horizontal collapse</button>
@@ -2575,7 +2664,8 @@ configuration.</p>
   </section>
 
   <!-- Helpers -->
-  <section class="vstack gap-5" aria-labelledby="bsd-helpers"><h2 id="bsd-helpers" aria-label="Helpers and utilities">Helpers and utilities<a href="#bsd-helpers" class="chulapa-heading-anchor" title="Permalink to Helpers and utilities"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Helpers and utilities</span></a></h2>
+  <section class="vstack gap-5" aria-labelledby="bsd-helpers">
+    <h2 id="bsd-helpers" aria-label="Helpers and utilities">Helpers and utilities<a href="#bsd-helpers" class="chulapa-heading-anchor" title="Permalink to Helpers and utilities"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Helpers and utilities</span></a></h2>
     <div class="row g-4">
       <div class="col-6 md:col-3">
         <div class="bg-1 border rounded-5 p-4">.bg-1</div>
@@ -2739,13 +2829,13 @@ configuration.</p>
             <div class="d-flex flex-column gap-2">
               <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-folder2-open small" aria-hidden="true"></i>
-            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Categories">
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" data-chulapa-terms="categories" aria-label="Categories">
               <li><a class="badge theme-secondary p-category" href="https://dieghernan.github.io/chulapa2-remote/categories#skins" rel="tag">skins</a></li>
             </ul>
           </div>
               <div class="d-flex align-items-baseline gap-2">
             <i class="bi bi-tag small" aria-hidden="true"></i>
-            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" aria-label="Tags">
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0" data-chulapa-terms="tags" aria-label="Tags">
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#skin" rel="tag">skin</a></li>
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#bootstrap" rel="tag">bootstrap</a></li>
               <li><a class="badge theme-primary p-category" href="https://dieghernan.github.io/chulapa2-remote/tags#current-theme" rel="tag">current-theme</a></li>
@@ -2782,10 +2872,10 @@ configuration.</p>
       <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/chulapa_giscus.js"></script>
     </main>
 
-    <footer class="chulapa-footer mt-auto py-3">
+    <footer class="chulapa-footer mt-auto py-6">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-8 mb-2">
             <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
@@ -2805,7 +2895,12 @@ configuration.</p>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/navbar.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/sidetoc.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/chulapa_search.js"></script>
-    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js" data-chulapa-clipboard
+            data-label="Copy code to clipboard"
+            data-copied="Copied!"
+            data-copied-spoken="Code copied to clipboard"
+            data-failed="Unable to copy"
+            data-failed-spoken="Unable to copy code"></script>
     <!-- start custom scripts to be placed at the bottom of the page -->
 
 

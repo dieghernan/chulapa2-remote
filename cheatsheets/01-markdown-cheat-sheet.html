@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,7 +30,10 @@
             "@type": "WebPage",
             "@id": "https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet",
             "url": "https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet",
-            "isPartOf": { "@id": "https://dieghernan.github.io/chulapa2-remote/#website" },
+            "isPartOf": [
+              { "@id": "https://dieghernan.github.io/chulapa2-remote/#website" },
+              { "@id": "https://dieghernan.github.io/chulapa2-remote/#series-cheatsheets" }
+            ],
             "inLanguage": "en-US",
             "name": "Markdown cheatsheet",
             "description": "A demo page checking Markdown",
@@ -67,6 +70,9 @@
         ]
       }
     </script>
+    <!-- Preload Chulapa Bold font -->
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-remote/assets/fonts/chulapa/Chulapa-Bold.woff2" 
+          as="font" type="font/woff2" crossorigin="anonymous">
     <script src="https://dieghernan.github.io/chulapa2-remote/assets/js/color-mode.js"></script>
     <!-- start custom head snippets -->
 
@@ -82,7 +88,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&amp;family=Mona+Sans:ital,wght@0,200..900;1,200..900&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;display=swap">
-    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-remote/assets/css/main.css">
+    <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa2-remote/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-remote/assets/css/custom.css">
     <!-- start custom head snippets -->
 
@@ -106,7 +112,8 @@
           <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon" aria-hidden="true"></span>
           </button>
-          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title"
+                  data-more-label="More">
             <div class="drawer-header">
               <h2 class="drawer-title" id="primary-menu-title"><span><span class="chulapa">chulapa2</span> remote</span></h2>
               <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
@@ -144,7 +151,8 @@
                 <li class="nav-item position-relative" id="site-color-mode-control" hidden>
                   <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
                           data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
-                          aria-label="Color mode">
+                          aria-label="Color mode"
+                          data-state-label="Color mode: %mode%">
                     <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
                     <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
@@ -165,35 +173,44 @@
           </dialog>
         </div>
       </nav>
-      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+      <dialog class="dialog dialog-lg dialog-scrollable sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
         <div class="dialog-header">
           <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
+               data-status-suggested="Suggested results"
+               data-status-none="No results for “%query%”"
+               data-status-one="1 result"
+               data-status-other="%count% results"
+               data-status-unavailable="Search is not available right now."
                data-index="/chulapa2-remote/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-remote/search.html" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
-              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+              <label class="form-control form-adorn">
+                <div class="form-adorn-icon" aria-hidden="true">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                </div>
+                <input class="form-ghost" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
+              </label>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-remote/search.html">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-entry" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet" hidden></a>
-      
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet" hidden>https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet</a>
       <span class="p-author h-card" hidden>
-  <span class="p-name">Your Name</span>
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">Your Name</span>
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center chulapa-hero d-flex align-items-center position-relative z-0">
         <div class="container py-7">
           <div class="row justify-content-center">
@@ -207,11 +224,11 @@
       <div class="container">
         <div class="row my-1 small">
           <div class="col lg:col-5 lg:offset-2">
-            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+            <nav class="chulapa-breadcrumb" aria-label="Breadcrumb">
               <ol class="breadcrumb">
                 <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets">Cheatsheets</a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet">Markdown cheatsheet</a></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet"><span>Markdown cheatsheet</span></a></li>
               </ol>
             </nav>
           </div>
@@ -229,12 +246,11 @@
               <!-- chulapa-search-skip -->
 <div class="chulapa-series-indices chulapa-series-columns-1 bg-1 rounded-5 p-4 small mb-5">
   <div class="chulapa-series">
-    
     <p class="fw-bold mb-0">Markdown and kramdown cheatsheets</p>
     <p class="mb-0">Part 1 of 2</p>
     <div class="chulapa-series-controls">
       <progress class="chulapa-series-progress" value="1" max="2" aria-label="Markdown and kramdown cheatsheets progress, Part 1 of 2">1 of 2</progress>
-      <nav class="chulapa-series-nav" aria-label="Markdown and kramdown cheatsheets previous and next">
+      <nav class="chulapa-series-nav mt-1 d-grid grid-cols-2 gap-1" aria-label="Markdown and kramdown cheatsheets previous and next">
         <button type="button" class="btn-outline btn-sm chulapa-series-link" disabled=""><i class="bi bi-chevron-left" aria-hidden="true"></i>Previous</button>
         <a class="btn-outline btn-sm chulapa-series-link" href="/chulapa2-remote/cheatsheets/02-kramdown-cheat-sheet" title="kramdown cheatsheet">Next<i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">: kramdown cheatsheet</span></a>
       </nav>
@@ -243,18 +259,22 @@
       <summary>All the cheatsheets<span class="visually-hidden">: Markdown and kramdown cheatsheets</span></summary>
       <nav aria-label="Markdown and kramdown cheatsheets">
         <ol class="mb-0 ps-6">
-        <li><span class="chulapa-series-item fw-bold" aria-current="page">Markdown cheatsheet <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
-        <li><a class="chulapa-series-item" href="/chulapa2-remote/cheatsheets/02-kramdown-cheat-sheet">kramdown cheatsheet</a></li>
+        <li><span class="chulapa-series-item fw-bold fg-3" aria-current="page">Markdown cheatsheet <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
+        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-remote/cheatsheets/02-kramdown-cheat-sheet">kramdown cheatsheet</a></li>
         </ol>
       </nav>
     </details>
   </div>
 </div>
-<!-- /chulapa-search-skip --><h2 id="whats-markdown" aria-label="What’s Markdown?">What’s Markdown?<a href="#whats-markdown" class="chulapa-heading-anchor" title="Permalink to What’s Markdown?"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What’s Markdown?</span></a></h2>
+<!-- /chulapa-search-skip -->
+
+<h2 id="whats-markdown" aria-label="What’s Markdown?">What’s Markdown?<a href="#whats-markdown" class="chulapa-heading-anchor" title="Permalink to What’s Markdown?"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to What’s Markdown?</span></a></h2>
 
 <p>Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents. Created by <a href="https://daringfireball.net/projects/markdown/">John Gruber</a> in 2004, Markdown is now one of the world’s most popular markup languages.</p>
 
-<p><a href="https://www.markdownguide.org/basic-syntax/">https://www.markdownguide.org/basic-syntax/</a></p><h2 id="markdown-cheatsheet" aria-label="Markdown cheatsheet">Markdown cheatsheet<a href="#markdown-cheatsheet" class="chulapa-heading-anchor" title="Permalink to Markdown cheatsheet"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Markdown cheatsheet</span></a></h2>
+<p><a href="https://www.markdownguide.org/basic-syntax/">https://www.markdownguide.org/basic-syntax/</a></p>
+
+<h2 id="markdown-cheatsheet" aria-label="Markdown cheatsheet">Markdown cheatsheet<a href="#markdown-cheatsheet" class="chulapa-heading-anchor" title="Permalink to Markdown cheatsheet"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Markdown cheatsheet</span></a></h2>
 
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Text can be <span class="gs">**bold**</span>, _italic_, or ~~strikethrough~~.
 </code></pre></div></div>
@@ -286,7 +306,19 @@ and this paragraph.
 <span class="gu">##### Heading 5</span>
 
 <span class="gu">###### Heading 6</span>
-</code></pre></div></div><h1 id="heading-1" aria-label="Heading 1">Heading 1<a href="#heading-1" class="chulapa-heading-anchor" title="Permalink to Heading 1"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 1</span></a></h1><h2 id="heading-2" aria-label="Heading 2">Heading 2<a href="#heading-2" class="chulapa-heading-anchor" title="Permalink to Heading 2"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 2</span></a></h2><h3 id="heading-3" aria-label="Heading 3">Heading 3<a href="#heading-3" class="chulapa-heading-anchor" title="Permalink to Heading 3"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 3</span></a></h3><h4 id="heading-4" aria-label="Heading 4">Heading 4<a href="#heading-4" class="chulapa-heading-anchor" title="Permalink to Heading 4"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 4</span></a></h4><h5 id="heading-5" aria-label="Heading 5">Heading 5<a href="#heading-5" class="chulapa-heading-anchor" title="Permalink to Heading 5"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 5</span></a></h5><h6 id="heading-6" aria-label="Heading 6">Heading 6<a href="#heading-6" class="chulapa-heading-anchor" title="Permalink to Heading 6"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 6</span></a></h6>
+</code></pre></div></div>
+
+<h1 id="heading-1" aria-label="Heading 1">Heading 1<a href="#heading-1" class="chulapa-heading-anchor" title="Permalink to Heading 1"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 1</span></a></h1>
+
+<h2 id="heading-2" aria-label="Heading 2">Heading 2<a href="#heading-2" class="chulapa-heading-anchor" title="Permalink to Heading 2"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 2</span></a></h2>
+
+<h3 id="heading-3" aria-label="Heading 3">Heading 3<a href="#heading-3" class="chulapa-heading-anchor" title="Permalink to Heading 3"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 3</span></a></h3>
+
+<h4 id="heading-4" aria-label="Heading 4">Heading 4<a href="#heading-4" class="chulapa-heading-anchor" title="Permalink to Heading 4"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 4</span></a></h4>
+
+<h5 id="heading-5" aria-label="Heading 5">Heading 5<a href="#heading-5" class="chulapa-heading-anchor" title="Permalink to Heading 5"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 5</span></a></h5>
+
+<h6 id="heading-6" aria-label="Heading 6">Heading 6<a href="#heading-6" class="chulapa-heading-anchor" title="Permalink to Heading 6"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 6</span></a></h6>
 
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; This is a blockquote following a heading.</span>
 <span class="gt">&gt;</span>
@@ -406,7 +438,9 @@ And a task list:
   <li>
     <p>And another item.</p>
 
-    <p>You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.</p><h1 id="and-a-header" aria-label="And a header">And a header<a href="#and-a-header" class="chulapa-heading-anchor" title="Permalink to And a header"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to And a header</span></a></h1>
+    <p>You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.</p>
+
+    <h1 id="and-a-header" aria-label="And a header">And a header<a href="#and-a-header" class="chulapa-heading-anchor" title="Permalink to And a header"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to And a header</span></a></h1>
   </li>
 </ol>
 
@@ -531,9 +565,13 @@ Another
 ---
 </span></code></pre></div></div>
 
-<p>There’s a horizontal rule below this.</p><hr />
+<p>There’s a horizontal rule below this.</p>
 
-<p>Another</p><hr />
+<hr />
+
+<p>Another</p>
+
+<hr />
 
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gs">**Small image**</span>
 
@@ -550,7 +588,9 @@ Another
 
 <p><strong>Large image</strong></p>
 
-<p><img src="https://picsum.photos/id/180/800/400" alt="Sample photo from Lorem Picsum" /></p><h3 id="definition-lists-can-be-used-with-html-syntax" aria-label="Definition lists can be used with HTML syntax.">Definition lists can be used with HTML syntax.<a href="#definition-lists-can-be-used-with-html-syntax" class="chulapa-heading-anchor" title="Permalink to Definition lists can be used with HTML syntax."><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Definition lists can be used with HTML syntax.</span></a></h3>
+<p><img src="https://picsum.photos/id/180/800/400" alt="Sample photo from Lorem Picsum" /></p>
+
+<h3 id="definition-lists-can-be-used-with-html-syntax" aria-label="Definition lists can be used with HTML syntax.">Definition lists can be used with HTML syntax.<a href="#definition-lists-can-be-used-with-html-syntax" class="chulapa-heading-anchor" title="Permalink to Definition lists can be used with HTML syntax."><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Definition lists can be used with HTML syntax.</span></a></h3>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;dl&gt;</span>
 <span class="nt">&lt;dt&gt;</span>Name<span class="nt">&lt;/dt&gt;</span>
@@ -615,10 +655,10 @@ Another
       </div>
     </main>
 
-    <footer class="chulapa-footer mt-auto py-3">
+    <footer class="chulapa-footer mt-auto py-6">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-8 mb-2">
             <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
@@ -637,7 +677,12 @@ Another
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/navbar.js"></script>
     <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/chulapa_search.js"></script>
-    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js"></script>
+    <script type="module" src="https://dieghernan.github.io/chulapa2-remote/assets/js/clipboard/chulapa_clipboard.js" data-chulapa-clipboard
+            data-label="Copy code to clipboard"
+            data-copied="Copied!"
+            data-copied-spoken="Code copied to clipboard"
+            data-failed="Unable to copy"
+            data-failed-spoken="Unable to copy code"></script>
     <!-- start custom scripts to be placed at the bottom of the page -->
 
 

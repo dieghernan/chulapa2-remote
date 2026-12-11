@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -120,6 +120,9 @@
         ]
       }
     </script>
+    <!-- Preload Chulapa Bold font -->
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-remote/assets/fonts/chulapa/Chulapa-Bold.woff2" 
+          as="font" type="font/woff2" crossorigin="anonymous">
     <script src="https://dieghernan.github.io/chulapa2-remote/assets/js/color-mode.js"></script>
     <!-- start custom head snippets -->
 
@@ -135,7 +138,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&amp;family=Mona+Sans:ital,wght@0,200..900;1,200..900&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;display=swap">
-    <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-remote/assets/css/main.css">
+    <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa2-remote/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/chulapa2-remote/assets/css/custom.css">
     <!-- start custom head snippets -->
 
@@ -159,7 +162,8 @@
           <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon" aria-hidden="true"></span>
           </button>
-          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title"
+                  data-more-label="More">
             <div class="drawer-header">
               <h2 class="drawer-title" id="primary-menu-title"><span><span class="chulapa">chulapa2</span> remote</span></h2>
               <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
@@ -197,7 +201,8 @@
                 <li class="nav-item position-relative" id="site-color-mode-control" hidden>
                   <button class="nav-link" type="button" id="site-color-mode" data-bs-toggle="menu"
                           data-bs-placement="bottom-end" aria-expanded="false" aria-controls="site-color-mode-options"
-                          aria-label="Color mode">
+                          aria-label="Color mode"
+                          data-state-label="Color mode: %mode%">
                     <span class="bi bi-sun-fill" id="site-color-mode-icon" aria-hidden="true"></span>
                     <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
@@ -218,34 +223,44 @@
           </dialog>
         </div>
       </nav>
-      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+      <dialog class="dialog dialog-lg dialog-scrollable sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
         <div class="dialog-header">
           <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
+               data-status-suggested="Suggested results"
+               data-status-none="No results for “%query%”"
+               data-status-one="1 result"
+               data-status-other="%count% results"
+               data-status-unavailable="Search is not available right now."
                data-index="/chulapa2-remote/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/chulapa2-remote/search.html" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
-              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+              <label class="form-control form-adorn">
+                <div class="form-adorn-icon" aria-hidden="true">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                </div>
+                <input class="form-ghost" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
+              </label>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/chulapa2-remote/search.html">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-feed" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/categories" hidden></a>
+      <a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/categories" hidden>https://dieghernan.github.io/chulapa2-remote/categories</a>
       <span class="p-author h-card" hidden>
-  <span class="p-name">Your Name</span>
-  <span class="p-region">Madrid, Spain</span>
-</span>
+        <span class="p-name">Your Name</span>
+        <span class="p-region">Madrid, Spain</span>
+      </span>
       <header class="chulapa-header text-center">
         <div class="container pt-7">
           <div class="row justify-content-center">
@@ -260,11 +275,11 @@
       <div class="container">
         <div class="row my-1 small">
           <div class="col lg:col-8 lg:offset-2">
-            <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
+            <nav class="chulapa-breadcrumb" aria-label="Breadcrumb">
               <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-remote/">chulapa2 remote</a></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/chulapa2-remote/"><span><span class="chulapa">chulapa2</span> remote</span></a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/categories">Categories</a></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/chulapa2-remote/categories"><span>Categories</span></a></li>
               </ol>
             </nav>
           </div>
@@ -289,11 +304,13 @@
   </a>
 </nav>
 <section class="chulapa-cloudcategory pt-12" id="picture">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>picture</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>picture</h2>
     <span class="badge theme-secondary">3</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20191127_acueduct-of-segovia/">The Aqueduct of Segovia</a></h3>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20191127_acueduct-of-segovia/">The Aqueduct of Segovia</a></h3>
       <p class="mb-1 p-summary">20 centuries ago</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2019-11-27T00:00:00+00:00">November 27, 2019</time></span>
@@ -302,11 +319,12 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-remote/20191127_acueduct-of-segovia/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://picsum.photos/id/1040/1024/768" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://picsum.photos/id/1040/1024/768" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/">Dean Village</a></h3>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/">Dean Village</a></h3>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2019-05-02T00:00:00+00:00">May 02, 2019</time></span>
         <span><i class="bi bi-clock me-1" aria-hidden="true"></i>&lt; 1’<span class="visually-hidden"> reading time</span></span>
@@ -314,11 +332,12 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://picsum.photos/id/1031/800/600" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://picsum.photos/id/1031/800/600" alt="" loading="lazy">
     </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20181109_urban_art/">Urban art</a></h3>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20181109_urban_art/">Urban art</a></h3>
       <p class="mb-1 p-summary">Creativity is everywhere</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2018-11-09T00:00:00+00:00">November 09, 2018</time></span>
@@ -327,7 +346,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-remote/20181109_urban_art/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://picsum.photos/id/1067/800/600" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://picsum.photos/id/1067/800/600" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -335,11 +354,17 @@
   </div>
 </section>
 <section class="chulapa-cloudcategory pt-12" id="demo">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>demo</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>demo</h2>
     <span class="badge theme-secondary">2</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/">Un post en español</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Your Name</span>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/">Un post en español</a></h3>
       <p class="mb-1 p-summary">El idioma de cada página</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-12-01T00:00:00+00:00">December 01, 2026</time></span>
@@ -349,7 +374,12 @@
     </div>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20261201_media-and-callouts/">Media and callouts</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Your Name</span>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20261201_media-and-callouts/">Media and callouts</a></h3>
       <p class="mb-1 p-summary">Videos, Spotify, galleries and the five callouts</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2026-12-01T00:00:00+00:00">December 01, 2026</time></span>
@@ -363,11 +393,17 @@
   </div>
 </section>
 <section class="chulapa-cloudcategory pt-12" id="tutorial">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>tutorial</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>tutorial</h2>
     <span class="badge theme-secondary">2</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet">Markdown cheatsheet</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Your Name</span>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/01-markdown-cheat-sheet">Markdown cheatsheet</a></h3>
       <p class="mb-1 p-summary">The basic syntax of your page</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-clock me-1" aria-hidden="true"></i>3’<span class="visually-hidden"> reading time</span></span>
@@ -376,7 +412,12 @@
     </div>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/02-kramdown-cheat-sheet">kramdown cheatsheet</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Your Name</span>
+      <span class="p-region">Madrid, Spain</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/cheatsheets/02-kramdown-cheat-sheet">kramdown cheatsheet</a></h3>
       <p class="mb-1 p-summary">Beyond Markdown</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-clock me-1" aria-hidden="true"></i>2’<span class="visually-hidden"> reading time</span></span>
@@ -389,11 +430,19 @@
   </div>
 </section>
 <section class="chulapa-cloudcategory pt-12" id="skins">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>skins</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>skins</h2>
     <span class="badge theme-secondary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/sink"><span class="chulapa">chulapa2</span> components sink</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Guest Author</span>
+      <a class="u-url" href="https://example.com/guest/">Guest Author</a>
+      <data class="u-photo" value="https://github.com/dieghernan.png"></data>
+      <span class="p-region">Madrid</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/sink"><span class="chulapa">chulapa2</span> components sink</a></h3>
       <p class="mb-1 p-summary">Every <span class="chulapa">chulapa2</span> feature rebuilt so far</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2020-12-31T00:00:00+00:00">December 31, 2020</time></span>
@@ -402,7 +451,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-remote/sink" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://picsum.photos/id/1018/2000/2000" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://picsum.photos/id/1018/2000/2000" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -410,11 +459,19 @@
   </div>
 </section>
 <section class="chulapa-cloudcategory pt-12" id="landing-page">
-  <div class="d-flex align-items-center gap-2 border-bottom mb-4"><h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>landing-page</h2>
+  <div class="d-flex align-items-center gap-2 border-bottom mb-4">
+    <h2 class="fs-lg my-0"><i class="bi bi-folder2-open me-2" aria-hidden="true"></i>landing-page</h2>
     <span class="badge theme-secondary">1</span>
   </div>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
-    <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20190803_landing-page/">A landing page</a></h3>
+    <span class="p-author h-card" hidden>
+      <span class="p-name">Octocat</span>
+      <a class="u-url" href="https://github.com/github/">Octocat</a>
+      <data class="u-photo" value="https://github.com/octocat.png"></data>
+      <span class="p-region">Pennsylvania, United States</span>
+    </span>
+    <div class="col">
+      <h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/chulapa2-remote/20190803_landing-page/">A landing page</a></h3>
       <p class="mb-1 p-summary">With image header</p>
       <p class="small d-flex flex-wrap align-items-center gap-2 mb-0">
         <span><i class="bi bi-calendar me-1" aria-hidden="true"></i><time class="dt-published" datetime="2019-08-03T00:00:00+00:00">August 03, 2019</time></span>
@@ -423,7 +480,7 @@
       </p>
     </div>
     <a class="col-2 position-relative" href="https://dieghernan.github.io/chulapa2-remote/20190803_landing-page/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://picsum.photos/id/1015/1200/400" alt="" loading="lazy">
+      <img class="chulapa-cloud-img u-photo" src="https://picsum.photos/id/1015/1200/400" alt="" loading="lazy">
     </a>
   </article>
   <div class="text-end">
@@ -436,10 +493,10 @@
       </div>
     </main>
 
-    <footer class="chulapa-footer mt-auto py-3">
+    <footer class="chulapa-footer mt-auto py-6">
       <div class="container text-center">
         <nav aria-label="Footer links">
-          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-8 mb-2">
             <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2-remote" title="Repo on GitHub" aria-label="Repo on GitHub"><i class="bi bi-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://github.com/dieghernan/chulapa2" title="Repo on GitHub test" aria-label="Repo on GitHub test"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
             <li><a class="d-flex" href="https://dieghernan.github.io/chulapa2-remote/atom.xml" title="RSS" aria-label="RSS"><i class="fa fa-rss fs-xl" aria-hidden="true"></i></a></li>
