@@ -13,3 +13,6 @@ mientras el resto del sitio sigue en inglés.
 ```yaml
 lang: es
 ```
+
+<div data-disfora-comments data-page-url="{{ page.url | absolute_url }}"></div>
+<script src="https://disfora.com/public/disfora.js" data-floating-button="false" async></script>
