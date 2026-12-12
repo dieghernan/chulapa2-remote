@@ -102,12 +102,10 @@ algolia:
       - desc(subtitle)
 
 comments:
-  provider: giscus         # disqus, cusdis, giscus, cactus or welcomments
-  disqus_shortname: #Your site id : check your address https://{{ disqus.shortname }}.disqus.com/admin/
-  cactus_shortname: #Your site id as registered with Cactus.chat
-  # cusdis_app_id: your-app-id
-  # cusdis_host: https://comments.example.org
-  # website_id: your-welcomments-id
+  # Disfora verifies the shared dieghernan.github.io homepage.
+  provider: disfora
+  disfora:
+    floating_button: false
 
 # B. Navigation
 # Configure your navbar and the footer of your site
