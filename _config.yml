@@ -1,47 +1,128 @@
-github: [metadata]
+# Remote-theme example configuration, built with chulapa2.
+# Every option is described in the configuration reference:
+# https://dieghernan.github.io/chulapa2/docs/configuration
 
-remote_theme: dieghernan/chulapa2
-# theme: chulapa-jekyll
+# =============================================================================
+# 1. Getting started
+# =============================================================================
 
-# Find errors on this file with http://www.yamllint.com/
+title               :     chulapa2 remote #default["repository_name"]
+description         :     chulapa2 remote-theme example #default [your-repository-tagline]
+subtitle            :     chulapa2 remote-theme example #default [your-repository-tagline]
+title_separator     :     #default [" | "]
+locale              :     #default["en-US"] format language-TERRITORY , e.g. fr, en-GB, es-MX, pt-BR
 
-# chulapa2 docs: https://github.com/dieghernan/chulapa2#readme
-
-# A. Site Settings /SEO options
-# Overall options for your site, would affect your site SEO
-# Default values are explained
-locale                  :     #default["en-US"] format language-TERRITORY , e.g. fr, en-GB, es-MX, pt-BR
-title                   : chulapa2 remote #default["repository_name"]
-title_separator         :     #default [" | "]
-subtitle                : chulapa2 remote-theme example #default [your-repository-tagline]
-description             : chulapa2 remote-theme example #default [your-repository-tagline]
-url                     : "https://dieghernan.github.io"
-baseurl                 : "/chulapa2-remote"
-repository              : dieghernan/chulapa2-remote # Needs to be set (e.g. dieghernan/chulapa)
-words_per_minute        :     #default[200]
-timezone                :     #"Europe/Madrid ,see https://jekyllrb.com/docs/configuration/options/ and https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-
-# SEO
-# og_locale: en_US
-# og_locale_alternate: [es_ES, fr_FR]
-og_image                :     #default[author.avatar (see below)] or [github-avatar]
-# Describe the site image above. These values apply when a page uses that image.
-# og_image_alt: A street in Madrid
-# og_image_width: 1200
-# og_image_height: 630
-# og_image_type: image/jpeg
-twitter_site            :     #Avoid @
 author:
-  name                  :  Your Name   # Name Surname Company
+  name              :     Your Name   # Name Surname Company
   # url: /about/ # Author profile.
-  avatar                :     # Try a square file. Info: Your github avatar on https://github.com/[USERNAME].png
-  location              :  "Madrid, Spain"   # New York, USA
+  avatar            :     # Try a square file. Info: Your github avatar on https://github.com/[USERNAME].png
+  location          :     "Madrid, Spain"   # New York, USA
 #  links:
 #    - url:  #A link or email: https://twitter.com/jack, mail@example.com
 #      icon: # A Bootstrap Icons class: bi bi-twitter-x - see https://icons.getbootstrap.com/
 #    - url:  # Another link
 #      icon: # Another Bootstrap Icons class
 
+chulapa-skin:
+  highlight         :     # default["default"]
+  skin              :     media # Optional predefined skins
+  use-dual-mode     :     true
+  autothemer        :     false # Bool: Use autotheming
+  # vars:
+  #   font-family-base: "Rubik, sans-serif"
+  #   headings-font-family: "Raleway, sans-serif"
+  # For more Sass variables, see docs/variable-dictionary.
+
+# Optional second skin (see docs/22-choose-skin).
+# chulapa-skin-dark:
+#   skin: gitdev-dark
+#   highlight: github.dark
+#   autothemer: false
+#   vars: {}
+
+# =============================================================================
+# 2. Personalization
+# =============================================================================
+
+navbar:
+  style             :     # Defaults to the classic navbar.
+  expand            :     # At which device size expand the navbar menu. sm, md, lg, xl, always or never. default[md]
+  brand:
+    title:     '<span class="chulapa">chulapa2</span> remote' # Title in navbar. HTML is allowed
+    url:     # default["url/baseurl"]
+    img             :     # Small brand image, such as 30 × 30 px.
+  nav:
+    - title: Blog # Label
+      url: /blog/ # url
+    - title: Cheatsheets
+      url: /cheatsheets
+    - title: Extras
+      child:
+        - title: Tags
+          url: /tags
+        - title: Categories
+          url: /categories
+        - title: Archive
+          url: /archive
+        - title: Current skin
+          url: /current-skin
+        - title: Minimal header
+          url: /minimal-header
+        - title: Diagrams and photo viewers
+          url: /theme-22
+        - title: Metadata and video examples
+          url: /theme-options
+    - title: Docs
+      url: https://github.com/dieghernan/chulapa2#readme
+    - title: Source code
+      url: https://github.com/dieghernan/chulapa2-remote
+#  - title   : # Label submenu
+#    child:
+#    - title: # Child label
+#      url  : # child url
+#    - title: # Child label
+#      url  : # child url
+
+footer:
+  links:
+    - label: Repo on GitHub # Label
+      icon: bi bi-github # A Bootstrap Icons class
+      url: https://github.com/dieghernan/chulapa2-remote # A link or email: https://x.com/jack, mail@example.com
+    - label: Repo on GitHub test # Label
+      icon: fab fa-github # A Bootstrap Icons class
+      url: https://github.com/dieghernan/chulapa2 # A link or email: https://x
+    - label: "RSS"
+      icon: fa fa-rss
+      url: "./atom.xml"
+  copyright         :     # default is © <year> <name>
+
+# Google Fonts https://fonts.google.com/, add as many as you need
+googlefonts:
+  # - url: 'https://fonts.googleapis.com/css2?family=Raleway&family=Rubik&display=swap'
+
+# =============================================================================
+# 3. Advanced settings
+# =============================================================================
+
+remote_theme: dieghernan/chulapa2
+
+# Address and site-wide defaults.
+url                 :     "https://dieghernan.github.io"
+baseurl             :     "/chulapa2-remote"
+repository          :     dieghernan/chulapa2-remote # Needs to be set (e.g. dieghernan/chulapa)
+timezone            :     #"Europe/Madrid ,see https://jekyllrb.com/docs/configuration/options/ and https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+words_per_minute    :     #default[200]
+
+# Sharing and structured data.
+# og_locale: en_US
+# og_locale_alternate: [es_ES, fr_FR]
+og_image            :     #default[author.avatar (see below)] or [github-avatar]
+# Describe the site image above. These values apply when a page uses that image.
+# og_image_alt: A street in Madrid
+# og_image_width: 1200
+# og_image_height: 630
+# og_image_type: image/jpeg
+twitter_site        :     #Avoid @
 # Optional JSON-LD publisher (see docs/02-config#publisher).
 # publisher:
 #   type: Organization
@@ -50,39 +131,50 @@ author:
 #   logo: /assets/img/logo.png
 #   image: /assets/img/publisher.jpg
 
-fa_version: 7 # Defaults to 7. Set to 6 or 5 to use an older version.
-fa_kit_code: # Optional Font Awesome kit code. Without a kit, load the free hosted version.
-fa_v4_support: # Set to true for v4 compatibility with hosted stylesheets. With a kit, configure compatibility in the kit settings.
+# Icons.
+fa_version          :     7 # Defaults to 7. Set to 6 or 5 to use an older version.
+fa_kit_code         :     # Optional Font Awesome kit code. Without a kit, load the free hosted version.
+fa_v4_support       :     # Set to true for v4 compatibility with hosted stylesheets. With a kit, configure compatibility in the kit settings.
 # fa5_kit_code: your-kit-code # Legacy kit key. Takes precedence over fa_kit_code.
-# Web tracking - Google services https://analytics.google.com/analytics/web/
+
+# Analytics.
 # gtag_id is the preferred option, see https://developers.google.com/analytics/devguides/collection/gtagjs/migration?hl=en
 # analytics provided for backwards compatibility
-gtag_id                 :
-analytics_id            :
+gtag_id             :
+analytics_id        :
 
 # goatcounter: https://YOUR-CODE.goatcounter.com/count # Production builds only.
 
-# Search: a navbar icon opens a dialog (also Ctrl+K or Cmd+K), and
-# _pages/search.md lists every result. chulapa2 supports minisearch and fusejs;
-# lunr is retired, and algolia, google and simplesearch are not available yet.
-search:
-  provider              : minisearch # minisearch or fusejs
-  label                 :  #default ["Search"] Name of the navbar icon and placeholder of the search box
-  landing_page          : /search.html # Matches the search page permalink.
-  maxwords              : 10000  #default [30] Words of each page's text in the index
-  show_attrib           :  #default [true] false hides "Powered by MiniSearch"
+# Disfora verifies the shared dieghernan.github.io homepage.
+comments:
+  provider          :     disfora
+  disfora:
+    verification_token: # Set only when verifying this site with a meta tag.
+    ratings         :     true
+    floating_button :     true
+    floating_button_position: bottom-left
+    lang            :     en
 
-google_cse_id: #Your cse id
+# The navbar search dialog also opens with Ctrl+K or Cmd+K.
+# The search page lists all results.
+search:
+  provider          :     minisearch
+  label:     #default ["Search"] Name of the navbar icon and placeholder of the search box
+  landing_page      :     /search.html # Matches the search page permalink.
+  maxwords          :     10000  #default [30] Words of each page's text in the index
+  show_attrib       :     #default [true] false hides "Powered by MiniSearch"
+
+google_cse_id       :     #Your cse id
 # This site uses jekyll-algolia plugin https://community.algolia.com/jekyll-algolia/
 # Recommended additional configuration provided, could be modified. Add your own parameters
 algolia:
-  application_id        :
-  index_name            :
-  search_only_api_key   :
-  files_to_exclude:         #Optional
+  application_id    :
+  index_name        :
+  search_only_api_key:
+  files_to_exclude  :     #Optional
     - _layouts/*.html
     - _includes/*.html
-  extensions_to_index:      #Optional
+  extensions_to_index: #Optional
     - html
     - md
   # nodes_to_index: 'p,h2,h3,h4,li' # CSS selector for rendered elements. The plugin defaults to p.
@@ -101,125 +193,33 @@ algolia:
       - desc(content)
       - desc(subtitle)
 
-comments:
-  # Disfora verifies the shared dieghernan.github.io homepage.
-  provider: disfora
-  disfora:
-    floating_button: false
-
-# B. Navigation
-# Configure your navbar and the footer of your site
-
-# Navbar:
-#   "brand" options would be set on the left side of your navbar
-#   "nav" would be set on the right side. Two-level nav links available
-navbar:
-  style     :  #default is the classical top navbar, set "fab" for a floating action button navbar or "dual"
-  expand    :  # At which device size expand the navbar menu. sm, md, lg, xl, always or never. default[md]
-  brand:
-    title   : '<span class="chulapa">chulapa2</span> remote' # Title in navbar. HTML is allowed
-    url     :  # default["url/baseurl"]
-    img     :  # An small image, try 30x30px
-  nav:
-  - title   : Blog # Label
-    url     : /blog/ # url
-  - title   : Cheatsheets
-    url     : /cheatsheets
-  - title   : Extras
-    child   :
-      - title : Tags
-        url   : /tags
-      - title : Categories
-        url   : /categories
-      - title : Archive
-        url   : /archive
-      - title : Current skin
-        url   : /current-skin
-      - title : Minimal header
-        url   : /minimal-header
-      - title : Diagrams and photo viewers
-        url   : /theme-22
-      - title : Metadata and video examples
-        url   : /theme-options
-  - title   : Docs
-    url     : https://github.com/dieghernan/chulapa2#readme
-  - title   : Source code
-    url     : https://github.com/dieghernan/chulapa2-remote
-#  - title   : # Label submenu
-#    child:
-#    - title: # Child label
-#      url  : # child url
-#    - title: # Child label
-#      url  : # child url
-#Social links to be placed on your site footer
-footer:
-  links:
-    - label : Repo on GitHub # Label
-      icon  : bi bi-github # A Bootstrap Icons class
-      url   : https://github.com/dieghernan/chulapa2-remote # A link or email: https://x.com/jack, mail@example.com
-    - label : Repo on GitHub test # Label
-      icon  : fab fa-github # A Bootstrap Icons class
-      url   : https://github.com/dieghernan/chulapa2 # A link or email: https://x
-    - label: "RSS"
-      icon: fa fa-rss
-      url:  "./atom.xml"
-  copyright: # default is © <year> <name>
-
-# C. Theme Settings
-# Google Fonts https://fonts.google.com/, add as many as you need
-googlefonts:
-  # - url: 'https://fonts.googleapis.com/css2?family=Raleway&family=Rubik&display=swap'
-
-# Theme and colors
-chulapa-skin:
-  highlight     :  # default["default"]
-  skin         :  media # Optional predefined skins
-  use-dual-mode: true
-  autothemer    :  false # Bool: Use autotheming
-  # vars:
-  #   font-family-base: "Rubik, sans-serif"
-  #   headings-font-family: "Raleway, sans-serif"
-  # For more Sass variables, see docs/variable-dictionary.
-
-
-# Optional second skin (see docs/22-choose-skin).
-# chulapa-skin-dark:
-#   skin: gitdev-dark
-#   highlight: github.dark
-#   autothemer: false
-#   vars: {}
-
-# D. Jekyll Defaults and collections: see https://jekyllrb.com/
-
 # Blog pagination: on this site /blog/index.html. https://jekyllrb.com/docs/pagination/
-paginate: 4
-paginate_path: "/blog/page:num/"
-paginator_maxnum: 3  #default[3] Custom: max of number to be displayed on the paginator
+paginate            :     4
+paginate_path       :     "/blog/page:num/"
+paginator_maxnum    :     3  #default[3] Custom: max of number to be displayed on the paginator
 
 # Collections https://jekyllrb.com/docs/step-by-step/09-collections/
 collections:
   cheatsheet:
-    output: true
-    permalink: /cheatsheets/:name
+    output          :     true
+    permalink       :     /cheatsheets/:name
 collections_dir     :
-permalink           : /:year:month:day_:title/
-
+permalink           :     /:year:month:day_:title/
 
 # Optional series map used by the series navigation snippet.
 # Set each series label here and use its ID with a unique integer order in each page's front matter.
 series:
   cheatsheets:
-    label: Markdown and kramdown cheatsheets
-    part_label: Part
-    index_label: All the cheatsheets
+    label:     Markdown and kramdown cheatsheets
+    part_label      :     Part
+    index_label     :     All the cheatsheets
   demos:
-    label: Demos
-    part_label: Demo
-    index_label: Explore our looks
+    label:     Demos
+    part_label      :     Demo
+    index_label     :     Explore our looks
 # Defaults https://jekyllrb.com/docs/configuration/front-matter-defaults/
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
     values:
       layout: "default"
@@ -227,8 +227,7 @@ defaults:
       include_on_search   : false
       cloudtag_url        : /tags #This is where the link on tags would redirect
       cloudcategory_url   : /categories #This is where the link on categories would redirect
-  -
-    scope:
+  - scope:
       path: ""
       type: "posts"
     values:
@@ -254,8 +253,7 @@ defaults:
       breadcrumb_list   :
         - label: Blog
           url: /blog/
-  -
-    scope:
+  - scope:
       path: ""
       type: "cheatsheet"
     values:
@@ -273,17 +271,8 @@ defaults:
   #   values:
   #     image_col: gallery
 
-# D.4. Optional jekyll-feed plugin (see docs/57-jekyll-feed).
-# Install and enable jekyll-feed separately. Use a path distinct from the theme's feeds.
-# feed:
-#   path: /feed.xml
-
-# XX. Other settings - no need to modify
-# HTML Compression
-# - https://jch.penibelst.de/
-compress_html:
-  clippings: all
-  blanklines: true
+# Jekyll.
+github: [metadata]
 
 plugins:
   - jekyll-github-metadata
@@ -292,7 +281,6 @@ plugins:
   - jekyll-sitemap
   - jekyll-remote-theme
   # - jekyll-feed # Enable only if you use the separate feed plugin.
-
 
 # Exclude these files from production site
 exclude:
@@ -304,28 +292,39 @@ exclude:
   - .Rproj.user
 
 include:
- - _pages
+  - _pages
+
+# Optional jekyll-feed plugin.
+# Install and enable jekyll-feed separately. Use a path distinct from the theme's feeds.
+# feed:
+#   path: /feed.xml
+
+# HTML Compression
+# - https://jch.penibelst.de/
+compress_html:
+  clippings         :     all
+  blanklines        :     true
 
 # Conversion
-markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
+markdown            :     kramdown
+highlighter         :     rouge
+lsi                 :     false
+excerpt_separator   :     "\n\n"
+incremental         :     false
 
 # Markdown Processing
 kramdown:
-  input: GFM
-  hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  footnote_backlink: '&uarr;'
-  entity_output: as_char
-  toc_levels: 2..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
+  input             :     GFM
+  hard_wrap         :     false
+  auto_ids          :     true
+  footnote_nr       :     1
+  footnote_backlink :     '&uarr;'
+  entity_output     :     as_char
+  toc_levels        :     2..6
+  smart_quotes      :     lsquo,rsquo,ldquo,rdquo
+  enable_coderay    :     false
 
 # Sass/SCSS
 sass:
-  sass_dir: _sass
-  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  sass_dir          :     _sass
+  style             :     compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
