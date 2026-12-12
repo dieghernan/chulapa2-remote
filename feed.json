@@ -15,7 +15,7 @@
       "id": "https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/",
       "url": "https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/",
       "title": "Un post en español",
-      "content_html": "<p>Este post fija <code class=\"language-plaintext highlighter-rouge\">lang: es</code> en su front matter. La página se declara en\nespañol y la fecha de la cabecera usa los nombres de los meses en español,\nmientras el resto del sitio sigue en inglés.</p>\n\n<div class=\"language-yaml highlighter-rouge\"><div class=\"highlight\"><pre class=\"highlight\"><code><span class=\"na\">lang</span><span class=\"pi\">:</span> <span class=\"s\">es</span>\n</code></pre></div></div>\n\n<div data-disfora-comments=\"\" data-page-url=\"https://dieghernan.github.io/chulapa2-remote/20261201_un-post-en-espanol/\"></div>\n<script src=\"https://disfora.com/public/disfora.js\" data-floating-button=\"false\" async=\"\"></script>\n\n",
+      "content_html": "<p>Este post fija <code class=\"language-plaintext highlighter-rouge\">lang: es</code> en su front matter. La página se declara en\nespañol y la fecha de la cabecera usa los nombres de los meses en español,\nmientras el resto del sitio sigue en inglés.</p>\n\n<div class=\"language-yaml highlighter-rouge\"><div class=\"highlight\"><pre class=\"highlight\"><code><span class=\"na\">lang</span><span class=\"pi\">:</span> <span class=\"s\">es</span>\n</code></pre></div></div>\n",
       "date_published": "2026-12-01T00:00:00+00:00",
       "summary": "Este post fija lang: es en su front matter. La página se declara en español y la fecha de la cabecera usa los nombres de los meses en español, mientras el resto del sitio sigue en inglés.",
       "tags": ["demo","language"],
