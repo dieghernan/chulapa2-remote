@@ -323,6 +323,12 @@ kramdown:
   toc_levels        :     2..6
   smart_quotes      :     lsquo,rsquo,ldquo,rdquo
   enable_coderay    :     false
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+    span:
+      line_numbers: false
 
 # Sass/SCSS
 sass:

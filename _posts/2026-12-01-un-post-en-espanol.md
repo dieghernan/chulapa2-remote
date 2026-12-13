@@ -2,7 +2,6 @@
 title: Un post en español
 subtitle: El idioma de cada página
 lang: es
-show_comments: false
 categories: [demo]
 tags: [demo, language]
 ---
