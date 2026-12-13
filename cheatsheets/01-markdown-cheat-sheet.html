@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-12 -->
+    <!-- Page build 2026-12-13 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -70,9 +70,8 @@
         ]
       }
     </script>
-    <!-- Preload Chulapa Bold font -->
-    <link rel="preload" href="https://dieghernan.github.io/chulapa2-remote/assets/fonts/chulapa/Chulapa-Bold.woff2" 
-          as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-remote/assets/fonts/chulapa/Chulapa-Bold.woff2" as="font" type="font/woff2"
+          crossorigin>
     <script src="https://dieghernan.github.io/chulapa2-remote/assets/js/color-mode.js"></script>
     <!-- start custom head snippets -->
 
@@ -261,7 +260,7 @@
       <nav aria-label="Markdown and kramdown cheatsheets">
         <ol class="mb-0 ps-6">
         <li><span class="chulapa-series-item fw-bold fg-3" aria-current="page">Markdown cheatsheet <i class="bi bi-arrow-left" aria-hidden="true"></i></span></li>
-        <li><a class="chulapa-series-item fw-bold text-decoration-none" href="/chulapa2-remote/cheatsheets/02-kramdown-cheat-sheet">kramdown cheatsheet</a></li>
+        <li><a class="chulapa-series-item text-decoration-none" href="/chulapa2-remote/cheatsheets/02-kramdown-cheat-sheet">kramdown cheatsheet</a></li>
         </ol>
       </nav>
     </details>
@@ -277,26 +276,42 @@
 
 <h2 id="markdown-cheatsheet" aria-label="Markdown cheatsheet">Markdown cheatsheet<a href="#markdown-cheatsheet" class="chulapa-heading-anchor" title="Permalink to Markdown cheatsheet"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Markdown cheatsheet</span></a></h2>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Text can be <span class="gs">**bold**</span>, _italic_, or ~~strikethrough~~.
-</code></pre></div></div>
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>Text can be <span class="gs">**bold**</span>, _italic_, or ~~strikethrough~~.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>Text can be <strong>bold</strong>, <em>italic</em>, or <del>strikethrough</del>.</p>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">Link to another page</span><span class="p">](</span><span class="sx">./02-kramdown-cheat-sheet.html</span><span class="p">)</span>.
-</code></pre></div></div>
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre><span class="p">[</span><span class="nv">Link to another page</span><span class="p">](</span><span class="sx">./02-kramdown-cheat-sheet.html</span><span class="p">)</span>.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p><a href="./02-kramdown-cheat-sheet.html">Link to another page</a>.</p>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>There should be whitespace between this paragraph
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>There should be whitespace between this paragraph
 
 and this paragraph.
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>There should be whitespace between this paragraph</p>
 
 <p>and this paragraph.</p>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gh"># Heading 1</span>
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+</pre></td><td class="rouge-code"><pre><span class="gh"># Heading 1</span>
 
 <span class="gu">## Heading 2</span>
 
@@ -307,7 +322,7 @@ and this paragraph.
 <span class="gu">##### Heading 5</span>
 
 <span class="gu">###### Heading 6</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <h1 id="heading-1" aria-label="Heading 1">Heading 1<a href="#heading-1" class="chulapa-heading-anchor" title="Permalink to Heading 1"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 1</span></a></h1>
 
@@ -321,10 +336,13 @@ and this paragraph.
 
 <h6 id="heading-6" aria-label="Heading 6">Heading 6<a href="#heading-6" class="chulapa-heading-anchor" title="Permalink to Heading 6"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Heading 6</span></a></h6>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; This is a blockquote following a heading.</span>
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre><span class="gt">&gt; This is a blockquote following a heading.</span>
 <span class="gt">&gt;</span>
 <span class="gt">&gt; When something is important enough, you do it even if the odds are not in your favor.</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <blockquote>
   <p>This is a blockquote following a heading.</p>
@@ -332,7 +350,34 @@ and this paragraph.
   <p>When something is important enough, you do it even if the odds are not in your favor.</p>
 </blockquote>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">js
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+</pre></td><td class="rouge-code"><pre><span class="p">```</span><span class="nl">js
 </span><span class="c1">// Javascript code with syntax highlighting.</span>
 <span class="kd">var</span> <span class="nx">fun</span> <span class="o">=</span> <span class="kd">function</span> <span class="nf">lang</span><span class="p">(</span><span class="nx">l</span><span class="p">)</span> <span class="p">{</span>
   <span class="nx">dateformat</span><span class="p">.</span><span class="nx">i18n</span> <span class="o">=</span> <span class="nf">require</span><span class="p">(</span><span class="dl">'</span><span class="s1">./lang/</span><span class="dl">'</span> <span class="o">+</span> <span class="nx">l</span><span class="p">)</span>
@@ -359,22 +404,41 @@ and this paragraph.
 <span class="nt">&lt;/body&gt;</span>
 <span class="nt">&lt;/html&gt;</span>
 <span class="p">```</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// Javascript code with syntax highlighting.</span>
+<div class="language-js highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre><span class="c1">// Javascript code with syntax highlighting.</span>
 <span class="kd">var</span> <span class="nx">fun</span> <span class="o">=</span> <span class="kd">function</span> <span class="nf">lang</span><span class="p">(</span><span class="nx">l</span><span class="p">)</span> <span class="p">{</span>
   <span class="nx">dateformat</span><span class="p">.</span><span class="nx">i18n</span> <span class="o">=</span> <span class="nf">require</span><span class="p">(</span><span class="dl">'</span><span class="s1">./lang/</span><span class="dl">'</span> <span class="o">+</span> <span class="nx">l</span><span class="p">)</span>
   <span class="k">return</span> <span class="kc">true</span><span class="p">;</span>
 <span class="p">}</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Ruby code with syntax highlighting</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+</pre></td><td class="rouge-code"><pre><span class="c1"># Ruby code with syntax highlighting</span>
 <span class="no">GitHubPages</span><span class="o">::</span><span class="no">Dependencies</span><span class="p">.</span><span class="nf">gems</span><span class="p">.</span><span class="nf">each</span> <span class="k">do</span> <span class="o">|</span><span class="n">gem</span><span class="p">,</span> <span class="n">version</span><span class="o">|</span>
   <span class="n">s</span><span class="p">.</span><span class="nf">add_dependency</span><span class="p">(</span><span class="n">gem</span><span class="p">,</span> <span class="s2">"= </span><span class="si">#{</span><span class="n">version</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="k">end</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!--HTML code syntax highlighter--&gt;</span>
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+</pre></td><td class="rouge-code"><pre><span class="c">&lt;!--HTML code syntax highlighter--&gt;</span>
 <span class="cp">&lt;!DOCTYPE html&gt;</span>
 <span class="nt">&lt;html&gt;</span>
 <span class="nt">&lt;body&gt;</span>
@@ -384,9 +448,40 @@ and this paragraph.
 
 <span class="nt">&lt;/body&gt;</span>
 <span class="nt">&lt;/html&gt;</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">*</span> This is an unordered list.
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+</pre></td><td class="rouge-code"><pre><span class="p">*</span> This is an unordered list.
 <span class="p">*</span> This is an unordered list.
 <span class="p">*</span> This is an unordered list.
 
@@ -417,7 +512,7 @@ And a task list:
 -</span> [x] This is a complete item
 <span class="p">-</span> [ ] This is an incomplete item
 
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <ul>
   <li>This is an unordered list.</li>
@@ -472,26 +567,45 @@ And a task list:
   <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox check" disabled="disabled" />This is an incomplete item</li>
 </ul>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+</pre></td><td class="rouge-code"><pre>
 Use an emoji here: 👍🏻⭐️🏆
 
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>Use an emoji here: 👍🏻⭐️🏆</p>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>To quickly turn a URL or email address into a link, enclose it in angle brackets.
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+</pre></td><td class="rouge-code"><pre>To quickly turn a URL or email address into a link, enclose it in angle brackets.
 
 <span class="nv">&lt;https://www.markdownguide.org&gt;</span>
 <span class="nv">&lt;fake@example.com&gt;</span>
 
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>To quickly turn a URL or email address into a link, enclose it in angle brackets.</p>
 
 <p><a href="https://www.markdownguide.org">https://www.markdownguide.org</a>
 <a href="mailto:fake@example.com">fake@example.com</a></p>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Here's a simple footnote,[^1] and here's a longer one.[^bignote]
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+</pre></td><td class="rouge-code"><pre>Here's a simple footnote,[^1] and here's a longer one.[^bignote]
 
 <span class="p">[</span><span class="ss">^1</span><span class="p">]:</span> <span class="sx">This</span> is the first footnote.
 
@@ -502,11 +616,21 @@ Use an emoji here: 👍🏻⭐️🏆
     `{ my code }`
 
     Add as many paragraphs as you like.
-</span></code></pre></div></div>
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>Here’s a simple footnote,<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> and here’s a longer one.<sup id="fnref:bignote"><a href="#fn:bignote" class="footnote" rel="footnote" role="doc-noteref">2</a></sup></p>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+</pre></td><td class="rouge-code"><pre>
 A table
 
 | <span class="gs">**id**</span> | <span class="gs">**name**</span> | <span class="gs">**age**</span> | <span class="gs">**gender**</span> |
@@ -516,7 +640,7 @@ A table
 | 3      | Shayna   | 18      | F          |
 | 4      | Fechin   | 18      | M          |
 
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>A table</p>
 
@@ -557,14 +681,21 @@ A table
   </tbody>
 </table></div>
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>There's a horizontal rule below this.
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre>There's a horizontal rule below this.
 <span class="p">
 * * *
 </span>
 Another
 <span class="p">
 ---
-</span></code></pre></div></div>
+</span></pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p>There’s a horizontal rule below this.</p>
 
@@ -574,14 +705,21 @@ Another
 
 <hr />
 
-<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gs">**Small image**</span>
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+</pre></td><td class="rouge-code"><pre><span class="gs">**Small image**</span>
 
 <span class="p">![</span><span class="nv">Sample photo from Lorem Picsum</span><span class="p">](</span><span class="sx">https://picsum.photos/id/237/120/120</span><span class="p">)</span>
 
 <span class="gs">**Large image**</span>
 
 <span class="p">![</span><span class="nv">Sample photo from Lorem Picsum</span><span class="p">](</span><span class="sx">https://picsum.photos/id/180/800/400</span><span class="p">)</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <p><strong>Small image</strong></p>
 
@@ -593,7 +731,17 @@ Another
 
 <h3 id="definition-lists-can-be-used-with-html-syntax" aria-label="Definition lists can be used with HTML syntax.">Definition lists can be used with HTML syntax.<a href="#definition-lists-can-be-used-with-html-syntax" class="chulapa-heading-anchor" title="Permalink to Definition lists can be used with HTML syntax."><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Definition lists can be used with HTML syntax.</span></a></h3>
 
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;dl&gt;</span>
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+</pre></td><td class="rouge-code"><pre><span class="nt">&lt;dl&gt;</span>
 <span class="nt">&lt;dt&gt;</span>Name<span class="nt">&lt;/dt&gt;</span>
 <span class="nt">&lt;dd&gt;</span>Godzilla<span class="nt">&lt;/dd&gt;</span>
 <span class="nt">&lt;dt&gt;</span>Born<span class="nt">&lt;/dt&gt;</span>
@@ -603,7 +751,7 @@ Another
 <span class="nt">&lt;dt&gt;</span>Color<span class="nt">&lt;/dt&gt;</span>
 <span class="nt">&lt;dd&gt;</span>Green<span class="nt">&lt;/dd&gt;</span>
 <span class="nt">&lt;/dl&gt;</span>
-</code></pre></div></div>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <dl>
 <dt>Name</dt>
@@ -616,8 +764,9 @@ Another
 <dd>Green</dd>
 </dl>
 
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Long, single-line code blocks should not wrap. They should horizontally scroll if they are too long. This line should be long enough to demonstrate this.
-</code></pre></div></div>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre>Long, single-line code blocks should not wrap. They should horizontally scroll if they are too long. This line should be long enough to demonstrate this.
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <div class="footnotes" role="doc-endnotes">
   <ol>

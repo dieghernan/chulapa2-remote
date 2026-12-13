@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-12 -->
+    <!-- Page build 2026-12-13 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -104,9 +104,8 @@
         ]
       }
     </script>
-    <!-- Preload Chulapa Bold font -->
-    <link rel="preload" href="https://dieghernan.github.io/chulapa2-remote/assets/fonts/chulapa/Chulapa-Bold.woff2" 
-          as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://dieghernan.github.io/chulapa2-remote/assets/fonts/chulapa/Chulapa-Bold.woff2" as="font" type="font/woff2"
+          crossorigin>
     <script src="https://dieghernan.github.io/chulapa2-remote/assets/js/color-mode.js"></script>
     <!-- start custom head snippets -->
 
@@ -307,8 +306,9 @@ them with one line of Liquid. Callouts are Kramdown classes on any block.</p>
 
 <h2 id="video" aria-label="Video">Video<a href="#video" class="chulapa-heading-anchor" title="Permalink to Video"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Video</span></a></h2>
 
-<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/video.html<span class="w"> </span><span class="na">provider</span><span class="o">=</span><span class="s2">"youtube"</span><span class="w"> </span><span class="na">id</span><span class="o">=</span><span class="s2">"1hXYuWTWVww"</span><span class="w"> </span><span class="na">name</span><span class="o">=</span><span class="s2">"Menorca - Isla Bonita"</span><span class="w"> </span><span class="cp">%}</span>
-</code></pre></div></div>
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/video.html<span class="w"> </span><span class="na">provider</span><span class="o">=</span><span class="s2">"youtube"</span><span class="w"> </span><span class="na">id</span><span class="o">=</span><span class="s2">"1hXYuWTWVww"</span><span class="w"> </span><span class="na">name</span><span class="o">=</span><span class="s2">"Menorca - Isla Bonita"</span><span class="w"> </span><span class="cp">%}</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <div class="my-5" itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video">
   <meta itemprop="name" content="Menorca - Isla Bonita" />
@@ -331,8 +331,9 @@ shortcut for YouTube.</p>
 
 <h2 id="spotify" aria-label="Spotify">Spotify<a href="#spotify" class="chulapa-heading-anchor" title="Permalink to Spotify"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Spotify</span></a></h2>
 
-<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/spotify.html<span class="w"> </span><span class="na">id</span><span class="o">=</span><span class="s2">"51UMKmK4msZFxtUhOu06zs"</span><span class="w"> </span><span class="na">title</span><span class="o">=</span><span class="s2">"Belief by John Mayer on Spotify"</span><span class="w"> </span><span class="cp">%}</span>
-</code></pre></div></div>
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/spotify.html<span class="w"> </span><span class="na">id</span><span class="o">=</span><span class="s2">"51UMKmK4msZFxtUhOu06zs"</span><span class="w"> </span><span class="na">title</span><span class="o">=</span><span class="s2">"Belief by John Mayer on Spotify"</span><span class="w"> </span><span class="cp">%}</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <iframe class="chulapa-spotify d-block w-100 rounded-5 border-0 my-5" src="https://open.spotify.com/embed/track/51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
 <p class="visually-hidden-focusable"><a href="https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs">Open Belief by John Mayer on Spotify</a></p>
@@ -344,8 +345,9 @@ the site’s own images through <code class="language-plaintext highlighter-roug
 
 <h3 id="masonry" aria-label="Masonry">Masonry<a href="#masonry" class="chulapa-heading-anchor" title="Permalink to Masonry"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Masonry</span></a></h3>
 
-<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">external</span><span class="o">=</span><span class="nv">sample_gallery</span><span class="w"> </span><span class="cp">%}</span>
-</code></pre></div></div>
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">external</span><span class="o">=</span><span class="nv">sample_gallery</span><span class="w"> </span><span class="cp">%}</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <div class="chulapa-masonry my-5">
   <img class="chulapa-masonry-img" src="https://picsum.photos/id/1015/1200/800" alt="" loading="lazy" />
@@ -358,8 +360,9 @@ the site’s own images through <code class="language-plaintext highlighter-roug
 
 <h3 id="carousel" aria-label="Carousel">Carousel<a href="#carousel" class="chulapa-heading-anchor" title="Permalink to Carousel"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Carousel</span></a></h3>
 
-<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/carousel.html<span class="w"> </span><span class="na">external</span><span class="o">=</span><span class="nv">sample_gallery</span><span class="w"> </span><span class="na">controls</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">indicators</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
-</code></pre></div></div>
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><div class="table-responsive"><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
+</pre></td><td class="rouge-code"><pre><span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/carousel.html<span class="w"> </span><span class="na">external</span><span class="o">=</span><span class="nv">sample_gallery</span><span class="w"> </span><span class="na">controls</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">indicators</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
+</pre></td></tr></tbody></table></div></code></pre></div></div>
 
 <div class="carousel carousel-auto carousel-center contains-inline chulapa-carousel my-5" id="chulapa-carousel-228" role="region" aria-roledescription="carousel" aria-label="Images" data-bs-autoplay="true" data-bs-interval="5000">
   <div class="carousel-inner"><div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 6">
@@ -510,17 +513,6 @@ the site’s own images through <code class="language-plaintext highlighter-roug
               <li class="carousel-item">
                 <div class="card chulapa-related h-100">
                   <div class="card-body p-5 pb-2">
-                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/sink"><span class="chulapa">chulapa2</span> components sink</a></p>
-                    <p class="card-text small mb-0">Every <span class="chulapa">chulapa2</span> feature rebuilt so far</p>
-                  </div>
-                  <div class="card-footer border-top-0 bg-transparent small fs-xs fg-2">
-                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-12-31T00:00:00+00:00">December 2020</time>
-                  </div>
-                </div>
-              </li>
-              <li class="carousel-item">
-                <div class="card chulapa-related h-100">
-                  <div class="card-body p-5 pb-2">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/20190502_dean-village/">Dean Village</a></p>
                     <p class="card-text small mb-0">Dean Village (from dene, meaning ‘deep valley’) is a former village immediately northwest of the city centre of Edinburgh, Scotland....</p>
                   </div>
@@ -537,6 +529,17 @@ the site’s own images through <code class="language-plaintext highlighter-roug
                   </div>
                   <div class="card-footer border-top-0 bg-transparent small fs-xs fg-2">
                     <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2019-08-03T00:00:00+00:00">August 2019</time>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-item">
+                <div class="card chulapa-related h-100">
+                  <div class="card-body p-5 pb-2">
+                    <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/chulapa2-remote/sink"><span class="chulapa">chulapa2</span> components sink</a></p>
+                    <p class="card-text small mb-0">Every <span class="chulapa">chulapa2</span> feature rebuilt so far</p>
+                  </div>
+                  <div class="card-footer border-top-0 bg-transparent small fs-xs fg-2">
+                    <i class="bi bi-calendar me-1" aria-hidden="true"></i><time datetime="2020-12-31T00:00:00+00:00">December 2020</time>
                   </div>
                 </div>
               </li>
