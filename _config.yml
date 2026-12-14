@@ -104,7 +104,7 @@ googlefonts:
 # 3. Advanced settings
 # =============================================================================
 
-remote_theme: dieghernan/chulapa2@comments/disfora-theme-styles # Testing #244; back to main after the merge.
+remote_theme: dieghernan/chulapa2
 
 # Address and site-wide defaults.
 url                 :     "https://dieghernan.github.io"
