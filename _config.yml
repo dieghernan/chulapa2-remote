@@ -26,7 +26,7 @@ author:
 # Skins, the Auto Themer and the tokens in vars: https://dieghernan.github.io/chulapa2/docs/theming
 chulapa-skin:
   highlight         :     # default[theme] Syntax highlighting palette.
-  skin              :     media # A bundled skin.
+  skin              :     journal # A bundled skin.
   use-dual-mode     :     true # Adds a dark mode: the skin's own, or one generated from it.
   autothemer        :     false # true generates a palette from vars.primary-base.
   # vars:
