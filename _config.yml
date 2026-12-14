@@ -6,34 +6,34 @@
 # 1. Getting started
 # =============================================================================
 
-title               :     chulapa2 remote #default["repository_name"]
-description         :     chulapa2 remote-theme example #default [your-repository-tagline]
-subtitle            :     chulapa2 remote-theme example #default [your-repository-tagline]
-title_separator     :     #default [" | "]
-locale              :     #default["en-US"] format language-TERRITORY , e.g. fr, en-GB, es-MX, pt-BR
+title               :     chulapa2 remote # Your site's name: browser tab, navbar and home page header.
+description         :     chulapa2 remote-theme example # A sentence for search engines, feeds and the home page header.
+subtitle            :     chulapa2 remote-theme example # A short tagline for the home page tab and the feeds.
+title_separator     :     # Joins the page and site names in the browser tab. Default: ·
+lang                :     # default[en-US] The language you write in, e.g. es-ES
 
 author:
-  name              :     Your Name   # Name Surname Company
-  # url: /about/ # Author profile.
-  avatar            :     # Try a square file. Info: Your github avatar on https://github.com/[USERNAME].png
-  location          :     "Madrid, Spain"   # New York, USA
-#  links:
-#    - url:  #A link or email: https://twitter.com/jack, mail@example.com
-#      icon: # A Bootstrap Icons class: bi bi-twitter-x - see https://icons.getbootstrap.com/
-#    - url:  # Another link
-#      icon: # Another Bootstrap Icons class
+  name              :     Your Name # Shown on posts and in the footer.
+  # url: /about/ # Your About page, or a profile URL.
+  avatar            :     # A square image. Default: your GitHub avatar.
+  location          :     "Madrid, Spain"
+  # links:
+  #   - url: https://github.com/username   # Or an email address.
+  #     icon: bi bi-github                 # An icon from https://icons.getbootstrap.com/
+  #     label: GitHub
 
+# The look of your site. Browse the skins: https://dieghernan.github.io/chulapa2/skins
+# Skins, the Auto Themer and the tokens in vars: https://dieghernan.github.io/chulapa2/docs/theming
 chulapa-skin:
-  highlight         :     # default["default"]
-  skin              :     media # Optional predefined skins
-  use-dual-mode     :     true
-  autothemer        :     false # Bool: Use autotheming
+  highlight         :     # default[theme] Syntax highlighting palette.
+  skin              :     media # A bundled skin.
+  use-dual-mode     :     true # Adds a dark mode: the skin's own, or one generated from it.
+  autothemer        :     false # true generates a palette from vars.primary-base.
   # vars:
-  #   font-family-base: "Rubik, sans-serif"
-  #   headings-font-family: "Raleway, sans-serif"
-  # For more Sass variables, see docs/variable-dictionary.
+  #   body-font-family: "Rubik, sans-serif"
+  #   heading-font-family: "Raleway, sans-serif"
 
-# Optional second skin (see docs/22-choose-skin).
+# A dark mode of your choice, instead of the one from use-dual-mode.
 # chulapa-skin-dark:
 #   skin: gitdev-dark
 #   highlight: github.dark
@@ -45,12 +45,11 @@ chulapa-skin:
 # =============================================================================
 
 navbar:
-  style             :     # Defaults to the classic navbar.
-  expand            :     # At which device size expand the navbar menu. sm, md, lg, xl, always or never. default[md]
+  expand            :     # default[md] sm, md, lg, xl, always or never.
   brand:
-    title:     '<span class="chulapa">chulapa2</span> remote' # Title in navbar. HTML is allowed
-    url:     # default["url/baseurl"]
-    img             :     # Small brand image, such as 30 × 30 px.
+    title           :     '<span class="chulapa">chulapa2</span> remote' # default[title] Accepts inline HTML.
+    url             :     # default[/]
+    img             :     # A small logo, shown at 30x30 px.
   nav:
     - title: Blog # Label
       url: /blog/ # url
@@ -87,43 +86,44 @@ footer:
   links:
     - label: Repo on GitHub # Label
       icon: bi bi-github # A Bootstrap Icons class
-      url: https://github.com/dieghernan/chulapa2-remote # A link or email: https://x.com/jack, mail@example.com
+      url: https://github.com/dieghernan/chulapa2-remote # A link or email address.
     - label: Repo on GitHub test # Label
-      icon: fab fa-github # A Bootstrap Icons class
-      url: https://github.com/dieghernan/chulapa2 # A link or email: https://x
+      icon: fab fa-github # A Font Awesome class, loaded by fa_version.
+      url: https://github.com/dieghernan/chulapa2
     - label: "RSS"
       icon: fa fa-rss
       url: "./atom.xml"
-  copyright         :     # default is © <year> <name>
+  copyright         :     # default[© year and author] Accepts inline HTML.
 
-# Google Fonts https://fonts.google.com/, add as many as you need
-googlefonts:
+# Fonts from https://fonts.google.com/. Use them with the font tokens in vars.
+google_fonts:
   # - url: 'https://fonts.googleapis.com/css2?family=Raleway&family=Rubik&display=swap'
 
 # =============================================================================
 # 3. Advanced settings
 # =============================================================================
 
+# Theme. Append @TAG or @COMMIT to stay on one version of chulapa2.
 remote_theme: dieghernan/chulapa2
 
 # Address and site-wide defaults.
 url                 :     "https://dieghernan.github.io"
 baseurl             :     "/chulapa2-remote"
-repository          :     dieghernan/chulapa2-remote # Needs to be set (e.g. dieghernan/chulapa)
-timezone            :     #"Europe/Madrid ,see https://jekyllrb.com/docs/configuration/options/ and https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-words_per_minute    :     #default[200]
+repository          :     dieghernan/chulapa2-remote
+timezone            :     # e.g. Europe/Madrid
+words_per_minute    :     # default[200] Reading time in the tag and category clouds.
 
 # Sharing and structured data.
-# og_locale: en_US
-# og_locale_alternate: [es_ES, fr_FR]
-og_image            :     #default[author.avatar (see below)] or [github-avatar]
-# Describe the site image above. These values apply when a page uses that image.
-# og_image_alt: A street in Madrid
-# og_image_width: 1200
-# og_image_height: 630
-# og_image_type: image/jpeg
-twitter_site        :     #Avoid @
-# Optional JSON-LD publisher (see docs/02-config#publisher).
+x_handle            :     # X account for the X Card.
+social_image        :     # Default sharing image. Default: your GitHub avatar.
+# social_image_alt: A street in Madrid
+# social_image_width: 1200
+# social_image_height: 630
+# social_image_type: image/jpeg
+social_locale       :     # language_TERRITORY, e.g. en_US
+social_locale_alternates: [] # e.g. [es_ES, fr_FR]
+# Optional JSON-LD publisher. Without it, the publisher is the site author
+# or the GitHub owner, with the home page as its URL.
 # publisher:
 #   type: Organization
 #   name: Example organization
@@ -131,19 +131,13 @@ twitter_site        :     #Avoid @
 #   logo: /assets/img/logo.png
 #   image: /assets/img/publisher.jpg
 
-# Icons.
-fa_version          :     7 # Defaults to 7. Set to 6 or 5 to use an older version.
-fa_kit_code         :     # Optional Font Awesome kit code. Without a kit, load the free hosted version.
-fa_v4_support       :     # Set to true for v4 compatibility with hosted stylesheets. With a kit, configure compatibility in the kit settings.
-# fa5_kit_code: your-kit-code # Legacy kit key. Takes precedence over fa_kit_code.
+# Icons. Bootstrap Icons work without configuration. Font Awesome Free is opt-in.
+fa_version          :     7 # 6 or 7 to load Font Awesome Free.
+fa_kit_code         :     # A hosted Font Awesome Kit. Takes precedence over fa_version.
 
 # Analytics.
-# gtag_id is the preferred option, see https://developers.google.com/analytics/devguides/collection/gtagjs/migration?hl=en
-# analytics provided for backwards compatibility
-gtag_id             :
-analytics_id        :
-
-# goatcounter: https://YOUR-CODE.goatcounter.com/count # Production builds only.
+gtag_id             :     # Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX
+goatcounter         :     # Counting endpoint, e.g. https://example.goatcounter.com/count
 
 # Disfora verifies the shared dieghernan.github.io homepage.
 comments:
@@ -159,14 +153,14 @@ comments:
 # The search page lists all results.
 search:
   provider          :     minisearch
-  label:     #default ["Search"] Name of the navbar icon and placeholder of the search box
+  label             :     # default[Search]
   landing_page      :     /search.html # Matches the search page permalink.
-  maxwords          :     10000  #default [30] Words of each page's text in the index
-  show_attrib       :     #default [true] false hides "Powered by MiniSearch"
+  maxwords          :     10000 # default[30] Words of each page in the local index.
+  show_attrib       :     # default[true]
 
-google_cse_id       :     #Your cse id
-# This site uses jekyll-algolia plugin https://community.algolia.com/jekyll-algolia/
-# Recommended additional configuration provided, could be modified. Add your own parameters
+# Algolia search reads an index that you build and publish yourself.
+# algolia-search.yml builds it with jekyll-algolia, which also reads the
+# indexing options below.
 algolia:
   application_id    :
   index_name        :
@@ -196,7 +190,7 @@ algolia:
 # Blog pagination: on this site /blog/index.html. https://jekyllrb.com/docs/pagination/
 paginate            :     4
 paginate_path       :     "/blog/page:num/"
-paginator_maxnum    :     3  #default[3] Custom: max of number to be displayed on the paginator
+paginator_maxnum    :     3 # default[3] Page numbers shown in the paginator.
 
 # Collections https://jekyllrb.com/docs/step-by-step/09-collections/
 collections:
@@ -265,7 +259,7 @@ defaults:
       breadcrumb_list   :
         - label: Cheatsheets
           url: /cheatsheets
-  # Assign a group to gallery images (see docs/29-add-gallery).
+  # Group gallery images in a folder.
   # - scope:
   #     path: "assets/img/gallery"
   #   values:
@@ -288,7 +282,8 @@ exclude:
   - README.md
   - Gemfile
   - vendor
-  - .Rproj
+  - "*.Rproj"
+  - algolia-search.yml
   - .Rproj.user
 
 include:
@@ -298,12 +293,6 @@ include:
 # Install and enable jekyll-feed separately. Use a path distinct from the theme's feeds.
 # feed:
 #   path: /feed.xml
-
-# HTML Compression
-# - https://jch.penibelst.de/
-compress_html:
-  clippings         :     all
-  blanklines        :     true
 
 # Conversion
 markdown            :     kramdown
@@ -330,7 +319,7 @@ kramdown:
     span:
       line_numbers: false
 
-# Sass/SCSS
+# Dart Sass compiles the theme stylesheets and assets/css/custom.scss.
 sass:
-  sass_dir          :     _sass
-  style             :     compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style             :     compressed
+  sourcemap         :     never # Without it, Jekyll also publishes a .map file per stylesheet.
