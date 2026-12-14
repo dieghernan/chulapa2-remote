@@ -45,7 +45,7 @@ chulapa-skin:
 # =============================================================================
 
 navbar:
-  style             :     fab # Testing chulapa2#253. default[classic] classic, fab or dual.
+  style             :     fab # default[classic] classic, fab or dual.
   expand            :     # default[md] sm, md, lg, xl, always or never.
   brand:
     title           :     '<span class="chulapa">chulapa2</span> remote' # default[title] Accepts inline HTML.
@@ -105,7 +105,7 @@ google_fonts:
 # =============================================================================
 
 # Theme. Append @TAG or @COMMIT to stay on one version of chulapa2.
-remote_theme: dieghernan/chulapa2@feat/navbar-fab-dual # Testing #253; back to main after the merge.
+remote_theme: dieghernan/chulapa2
 
 # Address and site-wide defaults.
 url                 :     "https://dieghernan.github.io"
