@@ -1,6 +1,7 @@
 ---
 header_type: "hero"
-header_img : "https://picsum.photos/id/1018/2000/2000"
+header_image: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=1200&q=80
+header_image_alt: The iron and glass front of the Mercado de San Miguel in Madrid
 title: '<span class="chulapa">chulapa2</span> components sink'
 subtitle: 'Every <span class="chulapa">chulapa2</span> feature rebuilt so far'
 header_type: post
@@ -70,11 +71,11 @@ Visitors compare prices and stay for a second round.
 > Then find a table outside.
 
 <figure class="figure">
-  <img class="figure-img img-fluid rounded" src="https://picsum.photos/id/289/800/500" width="800" height="500" alt="A test photograph">
+  <img class="figure-img img-fluid rounded" src="https://images.unsplash.com/photo-1609780447631-05b93e5a88ea?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80" width="800" height="500" alt="Crates of fruit stacked on a market stall">
   <figcaption class="figure-caption">Stalls at opening time</figcaption>
 </figure>
 
-![A test photograph](https://picsum.photos/id/289/800/500)
+![Lit market stalls on a dark street](https://images.unsplash.com/photo-1549366970-6b64335a55cb?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80)
 
 Stalls at closing time, after the last round of the day.
 {: .caption}
@@ -206,3 +207,7 @@ Leaflet's square corners.
     L.marker([40.4153, -3.7074]).addTo(map).bindPopup("Plaza Mayor").openPopup();
   });
 </script>
+
+{% include photo-credit.html id="market-header" %}
+{% include photo-credit.html id="market-opening" %}
+{% include photo-credit.html id="market-closing" %}
