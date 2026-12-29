@@ -29,4 +29,4 @@ This page shows Bootstrap 6 components with the skin set in `_config.yml`,
 in the menu to see its dark mode. For the components of
 <span class="chulapa">chulapa2</span>, see the [components sink](./sink).
 
-{% include demos/bootstrap-demo.html  -%}
+{% include snippets/bootstrapdemo.html %}

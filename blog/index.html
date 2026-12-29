@@ -3,79 +3,60 @@ layout: minimal
 title: Blog
 subtitle: Sample posts
 excerpt: The sample posts of the site, newest first.
-show_header: true
 ---
+<div class="h-feed d-contents">
 {% include snippets/microformats-url.html %}
+{% include snippets/author-microformats.html %}
+{% include components/headers.html %}
 <main class="container pb-5 flex-fill">
   <div class="row pt-3 mt-5">
     <section class="col-12 md:col-8 md:offset-2" aria-label="Posts">
-    {% include_cached components/indexcards.html cacheddocs=paginator.posts  cachedlimit=site.paginate %}
+      {% include components/indexcards.html cacheddocs=paginator.posts cachedlimit=site.paginate %}
     </section>
   </div>
 </main>
-{%- assign max_per_page = site.paginator_maxnum | 
-                         default: 3 | at_least: 2 | 
-                         at_most : paginator.total_pages -%}
-                         
-{%- if paginator.page < max_per_page -%}
-  {%- assign init= 1 -%}
-  {%- assign end= max_per_page -%}
-{%- elsif paginator.page == paginator.total_pages  -%}
-  {%- assign init= paginator.total_pages |
-                          minus: max_per_page | plus: 1 -%}
-  {%- assign end= paginator.total_pages -%}
-{%- else -%}
-  {%- assign init= paginator.page | minus: max_per_page | plus: 2 -%}
-  {%- assign end= paginator.page | plus: 1 -%}
-{%- endif -%}
+</div>
 {%- comment -%}
-  First, previous, next and last always show, so the row stays centered and
-  does not move between pages. Those with nowhere to go are disabled: text
-  without a link, out of the keyboard's way.
+  Up to paginator_maxnum page numbers (default 3, at least 2) around the
+  current page, and 3 of them on phones. The arrows that lead nowhere are
+  disabled. First and last appear when there are more than 3 pages.
 {%- endcomment -%}
 {%- if paginator.total_pages > 1 %}
-{%- assign blog_first = site.paginate_path | relative_url | replace: '/page:num/', '' %}
-{%- assign blog_last = site.paginate_path | relative_url | replace: ':num', paginator.total_pages %}
-<nav aria-label="Blog pages" class="container chulapa-pagination my-5">
-  <ul class="md:col-8 md:offset-2 pagination justify-content-around">
-    {%- if paginator.previous_page %}
-    <li class="page-item">
-      <a class="page-link border-0 px-3 sm:px-4" href="{{ blog_first }}"><i class="bi bi-skip-start-fill" aria-hidden="true"></i><span class="visually-hidden">First page</span></a>
-    </li>
-    <li class="page-item">
-      <a class="page-link border-0 px-3 sm:px-4" href="{{ paginator.previous_page_path | relative_url }}"><i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Previous page</span></a>
-    </li>
-    {%- else %}
-    <li class="page-item disabled" aria-hidden="true">
-      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-skip-start-fill"></i></span>
-    </li>
-    <li class="page-item disabled" aria-hidden="true">
-      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-chevron-left"></i></span>
+{%- assign blog_numbers = site.paginator_maxnum | default: 3 | at_least: 2 | at_most: paginator.total_pages %}
+{%- assign blog_last_start = paginator.total_pages | minus: blog_numbers | plus: 1 %}
+{%- assign blog_before = blog_numbers | minus: 1 | divided_by: 2 %}
+{%- assign blog_start = paginator.page | minus: blog_before | at_most: blog_last_start | at_least: 1 %}
+{%- assign blog_end = blog_start | plus: blog_numbers | minus: 1 %}
+{%- assign blog_prelast = paginator.total_pages | minus: 1 %}
+{%- assign blog_middle = paginator.page | at_least: 2 | at_most: blog_prelast %}
+{%- assign blog_first = site.paginate_path | replace: 'page:num/', '' | relative_url %}
+<nav class="container chulapa-pagination my-5" aria-label="Blog pages">
+  <ul class="pagination justify-content-center md:col-8 md:offset-2">
+    {%- if paginator.total_pages > 3 %}
+    <li class="page-item{% unless paginator.previous_page %} disabled{% endunless %}">
+      <a class="page-link border-0 px-3 sm:px-4" {% if paginator.previous_page %}href="{{ blog_first }}"{% else %}role="link" aria-disabled="true"{% endif %}><i class="bi bi-skip-start-fill" aria-hidden="true"></i><span class="visually-hidden">First page</span></a>
     </li>
     {%- endif %}
+    <li class="page-item{% unless paginator.previous_page %} disabled{% endunless %}">
+      <a class="page-link border-0 px-3 sm:px-4" {% if paginator.previous_page %}href="{{ paginator.previous_page_path | relative_url }}"{% else %}role="link" aria-disabled="true"{% endif %}><i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Previous page</span></a>
+    </li>
     <li class="d-flex">
-      <ul class="list-unstyled d-flex justify-content-center">
-        {%- for num in (init..end) %}
-        {%- if num == 1 %}{% assign blog_url = blog_first %}{% else %}{% assign blog_url = site.paginate_path | relative_url | replace: ':num', num %}{% endif %}
-        <li class="page-item{% if num == paginator.page %} active{% endif %}">
-          <a class="page-link border-0 rounded-0" href="{{ blog_url }}"{% if num == paginator.page %} aria-current="page"{% endif %}><span class="visually-hidden">Page </span>{{ num }}</a>
+      <ul class="list-unstyled d-flex justify-content-center chulapa-pagination-inner">
+        {%- for number in (blog_start..blog_end) %}
+        {%- if number == 1 %}{% assign blog_url = blog_first %}{% else %}{% assign blog_url = site.paginate_path | replace: ':num', number | relative_url %}{% endif %}
+        {%- assign blog_distance = number | minus: blog_middle | abs %}
+        <li class="page-item{% if number == paginator.page %} active{% endif %}{% if blog_distance > 1 %} d-none md:d-block{% endif %}">
+          <a class="page-link border-0" href="{{ blog_url }}"{% if number == paginator.page %} aria-current="page"{% endif %}><span class="visually-hidden">Page </span>{{ number }}</a>
         </li>
         {%- endfor %}
       </ul>
     </li>
-    {%- if paginator.next_page %}
-    <li class="page-item">
-      <a class="page-link border-0 px-3 sm:px-4" href="{{ paginator.next_page_path | relative_url }}"><i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Next page</span></a>
+    <li class="page-item{% unless paginator.next_page %} disabled{% endunless %}">
+      <a class="page-link border-0 px-3 sm:px-4" {% if paginator.next_page %}href="{{ paginator.next_page_path | relative_url }}"{% else %}role="link" aria-disabled="true"{% endif %}><i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Next page</span></a>
     </li>
-    <li class="page-item">
-      <a class="page-link border-0 px-3 sm:px-4" href="{{ blog_last }}"><i class="bi bi-skip-end-fill" aria-hidden="true"></i><span class="visually-hidden">Last page</span></a>
-    </li>
-    {%- else %}
-    <li class="page-item disabled" aria-hidden="true">
-      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-chevron-right"></i></span>
-    </li>
-    <li class="page-item disabled" aria-hidden="true">
-      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-skip-end-fill"></i></span>
+    {%- if paginator.total_pages > 3 %}
+    <li class="page-item{% unless paginator.next_page %} disabled{% endunless %}">
+      <a class="page-link border-0 px-3 sm:px-4" {% if paginator.next_page %}href="{{ site.paginate_path | replace: ':num', paginator.total_pages | relative_url }}"{% else %}role="link" aria-disabled="true"{% endif %}><i class="bi bi-skip-end-fill" aria-hidden="true"></i><span class="visually-hidden">Last page</span></a>
     </li>
     {%- endif %}
   </ul>
