@@ -295,21 +295,21 @@ Another
 ```markdown
 **Small image**
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120.webp)
 
 **Large image**
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400.webp)
 ```
 
 
 **Small image**
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120.webp)
 
 **Large image**
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400)
+![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400.webp)
 
 
 ### Definition lists can be used with HTML syntax.
@@ -345,4 +345,16 @@ Another
 Long, single-line code blocks should not wrap. They should horizontally scroll if they are too long. This line should be long enough to demonstrate this.
 ```
 
+## Formulas
 
+MathML writes formulas in HTML, without a script:
+
+```html
+<math display="block">
+  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup>
+</math>
+```
+
+<math display="block">
+  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup>
+</math>

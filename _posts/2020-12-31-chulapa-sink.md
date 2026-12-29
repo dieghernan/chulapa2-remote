@@ -1,13 +1,15 @@
 ---
-header_type: "hero"
-header_img : "https://picsum.photos/id/1018/2000/2000"
+header_image: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=1200&q=80
+header_image_alt: The iron and glass front of the Mercado de San Miguel in Madrid
+image_small: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=600&q=80
 title: '<span class="chulapa">chulapa2</span> components sink'
-subtitle: 'Every <span class="chulapa">chulapa2</span> feature rebuilt so far'
+subtitle: 'The main <span class="chulapa">chulapa2</span> components on one page'
+excerpt: Callouts, code, math, diagrams, galleries, document lists and more, in one post.
 header_type: post
 project_links:
   - label: 'Read the docs'
-    url: https://getbootstrap.com/docs/6.0/getting-started/install/
-    icon: bi bi-bootstrap-fill
+    url: https://dieghernan.github.io/chulapa2/docs
+    icon: bi bi-book
 last_modified_at: 2026-11-20
 tags: [skin, current-theme, header-hero, image, demo, madrid]
 categories: [skins]
@@ -23,20 +25,30 @@ citation: true
 author:
   name: Guest Author
   url: https://example.com/guest/
-  avatar: "https://github.com/dieghernan.png"
+  avatar: "https://github.com/octocat.png"
   location: Madrid
   links:
     - url: https://github.com/example
       icon: bi bi-github
       label: GitHub
-    - url: https://twitter.com/example
-      icon: fab fa-twitter
-      label: Twitter
+    - url: https://x.com/example
+      icon: bi bi-twitter-x
+      label: X
 show_toc: true
 show_sidetoc: true
 mathjax: true
 mermaid: true
 permalink: /sink
+gallery_alts:
+  https://picsum.photos/id/1015/1200/800.webp: A river winding between rocky cliffs
+  https://picsum.photos/id/1016/800/1200.webp: Red rock canyon at sunset
+  https://picsum.photos/id/1018/1200/800.webp: A road below green cliffs in the mist
+  https://picsum.photos/id/1019/800/1000.webp: Dark clouds over the sea
+  https://picsum.photos/id/1036/1200/800.webp: A yellow tent in a snowy mountain camp
+  https://picsum.photos/id/1039/800/1200.webp: A waterfall in a green valley
+  /assets/img/kitchen-sink/dunes.webp: Illustrated dunes
+  /assets/img/kitchen-sink/forest.webp: Illustrated green woodland
+  /assets/img/kitchen-sink/harbor.webp: Illustrated harbor
 series:
   - id: demos
     order: 1
@@ -44,9 +56,6 @@ series:
 
 
 {% include snippets/series-chapters.html %}
-
-* Kramdown index
-{:toc}
 
 ## The market
 
@@ -70,11 +79,11 @@ Visitors compare prices and stay for a second round.
 > Then find a table outside.
 
 <figure class="figure">
-  <img class="figure-img img-fluid rounded" src="https://picsum.photos/id/289/800/500" width="800" height="500" alt="A test photograph">
+  <img class="figure-img img-fluid rounded" src="https://images.unsplash.com/photo-1609780447631-05b93e5a88ea?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80" width="800" height="500" alt="Crates of fruit stacked on a market stall">
   <figcaption class="figure-caption">Stalls at opening time</figcaption>
 </figure>
 
-![A test photograph](https://picsum.photos/id/289/800/500)
+![Lit market stalls on a dark street](https://images.unsplash.com/photo-1549366970-6b64335a55cb?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80)
 
 Stalls at closing time, after the last round of the day.
 {: .caption}
@@ -95,6 +104,21 @@ Card payments may need a [minimum amount](#task-list-and-footnotes).
 
 Do not leave [bags](#task-list-and-footnotes) unattended.
 {: .callout-caution role="note" aria-label="Caution"}
+
+## Disclosures
+
+<details class="my-3">
+  <summary>Additional information</summary>
+  <p>This disclosure opens and closes without JavaScript.</p>
+</details>
+
+## Icons
+
+<p class="d-flex flex-wrap gap-5">
+  <span><i class="bi bi-geo-alt" aria-hidden="true"></i> Madrid</span>
+  <span><i class="bi bi-calendar-event" aria-hidden="true"></i> Saturday</span>
+  <a href="https://icons.getbootstrap.com/"><i class="bi bi-bootstrap" aria-hidden="true"></i> Bootstrap Icons</a>
+</p>
 
 ## Task list and footnotes
 
@@ -128,6 +152,9 @@ $$
 \int_0^1 x\,dx = \frac{1}{2}.
 $$
 
+MathML needs no script. See it in the
+[Markdown cheatsheet]({{ '/cheatsheets/01-markdown-cheat-sheet' | relative_url }}#formulas).
+
 ## Diagrams
 
 ```mermaid
@@ -137,6 +164,14 @@ flowchart LR
   A[Check the hours] -->|Market is open| B[Browse the stalls]
   B --> C[Find a table]
 ```
+
+## Document lists
+
+{% include components/simplelist.html cacheddocs=site.posts cachedlimit=3 heading_level=3 %}
+
+## Search box
+
+{% include search/local.html %}
 
 ## Series navigation
 
@@ -153,28 +188,35 @@ flowchart LR
 
 {% include snippets/spotify.html id="51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" %}
 
+## Images
+
+[![A road below green cliffs in the mist](https://picsum.photos/id/1018/1200/800.webp)](https://picsum.photos/id/1018/1200/800.webp){: data-photoswipe="image"}
+
+A caption is a paragraph with the `caption` class. Select the image to open it full screen.
+{: .caption}
+
 ## Galleries
 
 ### External
 
-{% assign externalgallery = "https://picsum.photos/id/1015/1200/800,https://picsum.photos/id/1016/800/1200,https://picsum.photos/id/1018/1200/800,https://picsum.photos/id/1019/800/1000,https://picsum.photos/id/1036/1200/800,https://picsum.photos/id/1039/800/1200" %}
+{% assign externalgallery = "https://picsum.photos/id/1015/1200/800.webp,https://picsum.photos/id/1016/800/1200.webp,https://picsum.photos/id/1018/1200/800.webp,https://picsum.photos/id/1019/800/1000.webp,https://picsum.photos/id/1036/1200/800.webp,https://picsum.photos/id/1039/800/1200.webp" %}
 
 
-{% include snippets/masonry.html external=externalgallery %}
-
-### Internal
-
-{% include snippets/masonry.html internal="kitchen-sink" index_sort="basename" index_sort_asc=true %}
-
-## Masonry
-
-### Carousel
-
-{% include snippets/carousel.html external=externalgallery interval=4000 controls=true indicators=true %}
+{% include snippets/masonry.html external=externalgallery image_alts=page.gallery_alts photoswipe=true %}
 
 ### Internal
 
-{% include snippets/carousel.html internal="kitchen-sink" index_sort="basename" index_sort_asc=true interval=4000 controls=true indicators=true %}
+{% include snippets/masonry.html internal="kitchen-sink" image_alts=page.gallery_alts photoswipe=true index_sort="basename" index_sort_asc=true %}
+
+## Carousels
+
+### External
+
+{% include snippets/carousel.html external=externalgallery image_alts=page.gallery_alts label="Landscape photos" interval=4000 controls=true indicators=true %}
+
+### Internal
+
+{% include snippets/carousel.html internal="kitchen-sink" image_alts=page.gallery_alts label="Landscape illustrations" index_sort="basename" index_sort_asc=true interval=4000 controls=true indicators=true %}
 
 ## Map
 
@@ -206,3 +248,7 @@ Leaflet's square corners.
     L.marker([40.4153, -3.7074]).addTo(map).bindPopup("Plaza Mayor").openPopup();
   });
 </script>
+
+{% include photo-credit.html id="market-header" %}
+{% include photo-credit.html id="market-opening" %}
+{% include photo-credit.html id="market-closing" %}

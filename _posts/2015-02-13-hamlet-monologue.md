@@ -1,6 +1,7 @@
 ---
 title: To be
 subtitle: ... or not to be?
+excerpt: Hamlet's monologue on life, death and doubt.
 tags: [wikipedia, manuscript]
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Dear diary
+excerpt: A diary entry about Mary, her lamb and going to school every day.
 tags: [random, diary, school, manuscript]
 ---
 

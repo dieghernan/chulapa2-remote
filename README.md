@@ -1,4 +1,4 @@
-# chulapa2 remote-theme example
+# chulapa2 remote
 
 This example uses [chulapa2](https://github.com/dieghernan/chulapa2)
 through `jekyll-remote-theme`. Clone or fork this repository to reuse the
@@ -9,8 +9,8 @@ It contains a basic configuration that gives you a site with:
 - [Sample posts](./_posts/) and a [paginated blog index](./blog/index.html).
 - A [sample collection](./_cheatsheet/) with Markdown and kramdown cheatsheets.
 - Tag and category clouds for the posts.
-- [GitHub Actions workflows](.github/workflows/) for deploying the site.
-- A [demo page](./_pages/current_skin.md) with the Bootstrap components as they look with the current skin settings.
+- A [GitHub Actions workflow](.github/workflows/) for deploying the site.
+- The Expressive skin, with its own dark mode, and a [demo page](./_pages/current_skin.md) with the Bootstrap components in the current skin.
 - A sample 404 page.
 - A sample [`_config.yml`](_config.yml) with the theme and optional settings.
 - A sample [`algolia-search.yml`](algolia-search.yml) for indexing the site in Algolia with GitHub Actions. See the guidance at the top of the file.
@@ -22,5 +22,5 @@ Run `bundle install` and `bundle exec jekyll serve` to preview your site.
 a tag or commit to it, for example `dieghernan/chulapa2@<commit>`, and
 rebuild.
 
-See the [chulapa2 README](https://github.com/dieghernan/chulapa2#readme)
-for the configuration options.
+See the [configuration reference](https://dieghernan.github.io/chulapa2/docs/configuration)
+for every option.

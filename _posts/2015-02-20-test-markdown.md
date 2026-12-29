@@ -1,6 +1,7 @@
 ---
 title: Test markdown
 subtitle: Each post also has a subtitle
+excerpt: Bold text, headings, tables, images and other regular Markdown in a post.
 tags: [markdown, exciting-stuff]
 ---
 
@@ -22,7 +23,7 @@ Here's a useless table:
 
 How about a yummy crepe?
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/292/348/232)
+![Crepes with strawberries, blueberries and cream on a white plate](https://images.unsplash.com/photo-1625624548901-1da0c5223322?auto=compress&fm=webp&fit=crop&w=800&q=80)
 
 Here's a code chunk:
 
@@ -41,3 +42,5 @@ var foo = function(x) {
 }
 foo(3)
 ```
+
+{% include photo-credit.html id="crepes" %}

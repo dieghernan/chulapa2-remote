@@ -1,7 +1,10 @@
 ---
 title: "Dean Village"
+excerpt: A former milling village beside the Water of Leith, in Edinburgh.
 header_type: hero
-header_img: "https://picsum.photos/id/1031/800/600"
+header_image: https://images.unsplash.com/photo-1565011231598-66c1ec39b72c?auto=compress&fm=webp&fit=crop&w=1200&q=80
+header_image_alt: Red sandstone buildings of Dean Village beside the Water of Leith
+image_small: https://images.unsplash.com/photo-1565011231598-66c1ec39b72c?auto=compress&fm=webp&fit=crop&w=600&q=80
 categories: [picture]
 tags: [landscape, trips, downtown, edinburgh, kramdown, bootstrap, wikipedia, demo, image]
 author:
@@ -18,4 +21,6 @@ author:
 That was a blockquote with a footer added via kramdown. See [Bootstrap Typography](https://getbootstrap.com/docs/6.0/content/typography/#sources)
 to learn about the `.blockquote-footer` class.
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/1031/800/600)
+![Red sandstone buildings of Dean Village beside the Water of Leith](https://images.unsplash.com/photo-1565011231598-66c1ec39b72c?auto=compress&fm=webp&fit=crop&w=1200&q=80)
+
+{% include photo-credit.html id="dean-village" %}

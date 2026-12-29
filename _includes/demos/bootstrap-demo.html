@@ -26,6 +26,14 @@
       </ul>
     </div>
   </nav>
+  <script type="module">
+    // Bootstrap counts the sections that fit before the web font loads. Count them again.
+    const { NavOverflow } = await import(document.querySelector("script[data-bootstrap-bundle]").src);
+    await document.fonts.ready;
+    for (const element of document.querySelectorAll('#bootstrap-demo [data-bs-toggle="nav-overflow"]')) {
+      NavOverflow.getOrCreateInstance(element).update();
+    }
+  </script>
 
   <!-- Navbars -->
   <section class="vstack gap-5" aria-labelledby="bsd-navbars">
@@ -33,7 +41,7 @@
     {%- assign navbars = 'primary,dark,light,translucent' | split: ',' -%}
     {%- for variant in navbars %}
     {%- case variant -%}
-      {%- when 'primary' -%}{%- assign navbar_attrs = 'class="navbar md:navbar-expand bg-primary rounded-5" data-bs-theme="dark"' -%}
+      {%- when 'primary' -%}{%- assign navbar_attrs = 'class="navbar md:navbar-expand bg-primary rounded-5"' -%}
       {%- when 'dark' -%}{%- assign navbar_attrs = 'class="navbar md:navbar-expand bg-1 rounded-5" data-bs-theme="dark"' -%}
       {%- when 'light' -%}{%- assign navbar_attrs = 'class="navbar md:navbar-expand bg-1 rounded-5" data-bs-theme="light"' -%}
       {%- else -%}{%- assign navbar_attrs = 'class="navbar navbar-translucent md:navbar-expand border rounded-5"' -%}
@@ -878,7 +886,7 @@
         {%- for size in pager_sizes %}
         <nav aria-label="{{ size | capitalize }} pagination">
           <ul class="pagination{% unless size == 'default' %} pagination-{{ size }}{% endunless %} flex-wrap">
-            <li class="page-item disabled"><span class="page-link" aria-label="Previous"><span aria-hidden="true">&laquo;</span></span></li>
+            <li class="page-item disabled"><span class="page-link"><span aria-hidden="true">&laquo;</span><span class="visually-hidden">Previous</span></span></li>
             <li class="page-item active"><a class="page-link" href="#bsd-navs" aria-current="page">1</a></li>
             {%- for i in (2..5) %}
             <li class="page-item"><a class="page-link" href="#bsd-navs">{{ i }}</a></li>
@@ -1297,7 +1305,7 @@
     {%- endfor %}
 
     <h3 class="h5">Carousel</h3>
-    <div id="bsd-carousel" class="carousel slide" aria-label="Illustrated landscapes">
+    <div id="bsd-carousel" class="carousel" aria-label="Illustrated landscapes">
       <div class="d-flex justify-content-between align-items-center mb-3">
         <div class="carousel-indicators">
           {%- for landscape in landscapes %}

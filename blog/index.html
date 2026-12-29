@@ -2,8 +2,7 @@
 layout: minimal
 title: Blog
 subtitle: 'News and updates'
-excerpt: Latest news
-og_image: /assets/img/site/banner-blog.png
+excerpt: News and updates
 show_header: true
 ---
 <main class="container pb-5 flex-fill">
@@ -17,8 +16,6 @@ show_header: true
                          default: 3 | at_least: 2 | 
                          at_most : paginator.total_pages -%}
                          
-{%- assign prelast = paginator.total_pages | minus: 1 -%}
-
 {%- if paginator.page < max_per_page -%}
   {%- assign init= 1 -%}
   {%- assign end= max_per_page -%}
@@ -30,50 +27,56 @@ show_header: true
   {%- assign init= paginator.page | minus: max_per_page | plus: 2 -%}
   {%- assign end= paginator.page | plus: 1 -%}
 {%- endif -%}
-{%- if paginator.total_pages > 1 -%}
-	{%- if paginator.page == 1 -%}
-		{%- assign prevclass = "invisible" -%}
-		{%- assign firstclass = "invisible" -%}
-	{%- elsif paginator.page == paginator.total_pages -%}
-		{%- assign nextclass = "invisible" -%}
-		{%- assign lastclass ="invisible" -%}
-	{%- elsif paginator.page == 2 -%}
-			{%- assign firstclass = "invisible" -%}
-	{%- elsif paginator.page == prelast -%}
-			{%- assign lastclass ="invisible" -%}
-  {%- else -%}
-	{%- endif -%}
-	            <nav aria-label="Blog pages" class="container chulapa-pagination my-5">
-                <ul class="md:col-8 md:offset-2 pagination justify-content-around">
-                    <li class="page-item {{ firstclass }} ">
-                        <a class="page-link border-0 px-3 sm:px-4" href="{{- site.paginate_path | relative_url | replace: '/page:num/', '' -}}" tabindex="-1">
-                            <i class="bi bi-skip-start-fill" aria-hidden="true"></i><span class="visually-hidden">First page</span>
-                        </a>
-                    </li>
-                    <li class="page-item {{ prevclass }}">
-                        <a class="page-link border-0 px-3 sm:px-4" href="{{- paginator.previous_page_path | relative_url -}}">
-                            <i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Previous page</span>
-                        </a>
-                    </li>
-                    <li class="d-flex flex-grow-1">
-                    <ul class="list-unstyled d-flex flex-grow-1 justify-content-center">
-                      {% for num in (init..end) -%}
-                      
-                        <li class="page-item{% if num == paginator.page %} active{% endif %}">
-                          <a class="page-link border-0 rounded-0"{% if num == paginator.page %} aria-current="page"{% endif %} href="{%- if num == 1 -%}{{- site.paginate_path | relative_url | replace: '/page:num/', '' -}}
-                          {%- else  -%}{{- site.paginate_path | relative_url | replace: ':num', num -}}{%- endif -%}
-                          "><span class="visually-hidden">Page </span>{{- num -}}</a></li>
-                      {%- endfor %}
-                    </ul>
-                    </li>
-                    <li class="page-item {{ nextclass }}">
-                        <a class="page-link border-0 px-3 sm:px-4" href="{{- paginator.next_page_path | relative_url -}}">
-                            <i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Next page</span></a>
-                    </li>
-                    <li class="page-item {{ lastclass }}">
-                        <a class="page-link border-0 px-3 sm:px-4" href="{{- site.paginate_path | relative_url | replace: ':num', paginator.total_pages -}}">
-                            <i class="bi bi-skip-end-fill" aria-hidden="true"></i><span class="visually-hidden">Last page</span></a>
-                    </li>
-                </ul>
-            </nav>
+{%- comment -%}
+  First, previous, next and last always show, so the row stays centered and
+  does not move between pages. Those with nowhere to go are disabled: text
+  without a link, out of the keyboard's way.
+{%- endcomment -%}
+{%- if paginator.total_pages > 1 %}
+{%- assign blog_first = site.paginate_path | relative_url | replace: '/page:num/', '' %}
+{%- assign blog_last = site.paginate_path | relative_url | replace: ':num', paginator.total_pages %}
+<nav aria-label="Blog pages" class="container chulapa-pagination my-5">
+  <ul class="md:col-8 md:offset-2 pagination justify-content-around">
+    {%- if paginator.previous_page %}
+    <li class="page-item">
+      <a class="page-link border-0 px-3 sm:px-4" href="{{ blog_first }}"><i class="bi bi-skip-start-fill" aria-hidden="true"></i><span class="visually-hidden">First page</span></a>
+    </li>
+    <li class="page-item">
+      <a class="page-link border-0 px-3 sm:px-4" href="{{ paginator.previous_page_path | relative_url }}"><i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Previous page</span></a>
+    </li>
+    {%- else %}
+    <li class="page-item disabled" aria-hidden="true">
+      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-skip-start-fill"></i></span>
+    </li>
+    <li class="page-item disabled" aria-hidden="true">
+      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-chevron-left"></i></span>
+    </li>
+    {%- endif %}
+    <li class="d-flex">
+      <ul class="list-unstyled d-flex justify-content-center">
+        {%- for num in (init..end) %}
+        {%- if num == 1 %}{% assign blog_url = blog_first %}{% else %}{% assign blog_url = site.paginate_path | relative_url | replace: ':num', num %}{% endif %}
+        <li class="page-item{% if num == paginator.page %} active{% endif %}">
+          <a class="page-link border-0 rounded-0" href="{{ blog_url }}"{% if num == paginator.page %} aria-current="page"{% endif %}><span class="visually-hidden">Page </span>{{ num }}</a>
+        </li>
+        {%- endfor %}
+      </ul>
+    </li>
+    {%- if paginator.next_page %}
+    <li class="page-item">
+      <a class="page-link border-0 px-3 sm:px-4" href="{{ paginator.next_page_path | relative_url }}"><i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Next page</span></a>
+    </li>
+    <li class="page-item">
+      <a class="page-link border-0 px-3 sm:px-4" href="{{ blog_last }}"><i class="bi bi-skip-end-fill" aria-hidden="true"></i><span class="visually-hidden">Last page</span></a>
+    </li>
+    {%- else %}
+    <li class="page-item disabled" aria-hidden="true">
+      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-chevron-right"></i></span>
+    </li>
+    <li class="page-item disabled" aria-hidden="true">
+      <span class="page-link border-0 bg-transparent px-3 sm:px-4"><i class="bi bi-skip-end-fill"></i></span>
+    </li>
+    {%- endif %}
+  </ul>
+</nav>
 {%- endif %}

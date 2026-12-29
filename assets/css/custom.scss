@@ -2,3 +2,27 @@
 ---
 @charset "utf-8";
 // Your custom css /scss here
+
+// Current skin page: the primary navbar takes the label color of the skin's
+// primary, which is dark on the light primaries of some dark modes.
+#bootstrap-demo .navbar.bg-primary {
+  --bs-navbar-brand-color: var(--bs-primary-contrast);
+  --bs-navbar-brand-hover-color: var(--bs-primary-contrast);
+
+  .navbar-toggler {
+    color: var(--bs-primary-contrast);
+  }
+
+  // Below this width the links are in the drawer, on the page's background.
+  @media (min-width: 768px) {
+    --bs-navbar-color: var(--bs-primary-contrast);
+    --bs-navbar-hover-color: var(--bs-primary-contrast);
+    --bs-navbar-active-color: var(--bs-primary-contrast);
+  }
+}
+
+// Bootstrap does not count this padding when it hides the sections that do
+// not fit: https://github.com/twbs/bootstrap/pull/43390
+#bootstrap-demo .nav-overflow > .nav-pills {
+  padding-inline: 0;
+}

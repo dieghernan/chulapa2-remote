@@ -1,6 +1,7 @@
 ---
 title: Flake it till you make it
 subtitle: Excerpt from Soulshaping by Jeff Brown
+excerpt: On when to finish what we start, and when to step off the path.
 last_modified_at: 2018-09-21
 tags: [random, manuscript]
 ---

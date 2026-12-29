@@ -1,6 +1,7 @@
 ---
 layout: indexcategory
 title: "Cheatsheets"
+excerpt: The Markdown and kramdown syntax used to write your pages.
 include_collection: cheatsheet
 permalink: /cheatsheets
 show_breadcrumb: true
