@@ -11,7 +11,7 @@ This example contains a basic configuration that gives you a site with:
 
 - Sample posts and a [paginated blog index](./blog/).
 - A sample collection with [Markdown and kramdown cheatsheets](./cheatsheets).
-- Tag and category clouds for the posts.
+- Tag and category clouds, and an [archive](./archive) by year.
 - A GitHub Actions workflow for deploying the site.
 - A page with the main [<span class="chulapa">chulapa2</span> components](./sink), and another with the Bootstrap components in the [current skin](./current-skin).
 - A sample 404 page.

@@ -13,9 +13,12 @@ project_links:
     icon: "bi bi-wikipedia"
     label: See on Wikipedia
 author:
-  location: "Acueducto de Segovia, Spain"
+  location: "Segovia, Spain"
 ---
 
-The **Aqueduct of Segovia** (Spanish: *Acueducto de Segovia*; more accurately, the aqueduct bridge) is a Roman aqueduct in Segovia, Spain. It is one of the best-preserved elevated Roman aqueducts and the foremost symbol of Segovia, as evidenced by its presence on the city's coat of arms.
+> The **Aqueduct of Segovia** (Spanish: *Acueducto de Segovia*; more accurately, the aqueduct bridge) is a Roman aqueduct in Segovia, Spain. It is one of the best-preserved elevated Roman aqueducts and the foremost symbol of Segovia, as evidenced by its presence on the city's coat of arms.
+>
+> From [Wikipedia](https://en.wikipedia.org/wiki/Aqueduct_of_Segovia)
+> {: .blockquote-footer }
 
 {% include photo-credit.html id="aqueduct-of-segovia" %}

@@ -1,7 +1,7 @@
 ---
 layout: cloudtag
 title: Tags
-subtitle: Posts by tag
+subtitle: Posts and cheatsheets by tag
 permalink: /tags
 show_breadcrumb   : true
 ---

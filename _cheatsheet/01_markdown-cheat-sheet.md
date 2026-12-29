@@ -1,9 +1,9 @@
 ---
 title: Markdown cheatsheet
-subtitle: The basic syntax of your page
-excerpt: A demo page checking Markdown
+subtitle: The basic syntax of your pages
+excerpt: Text, links, lists, code, tables, images and formulas in Markdown, each with its result.
 categories: [tutorial]
-tags: [starter,syntax,markdown]
+tags: [starter, syntax, markdown]
 series:
   - id: cheatsheets
     order: 1
@@ -11,41 +11,44 @@ series:
 
 {% include snippets/series-chapters.html %}
 
-## What’s Markdown?
+Markdown formats plain text with a few symbols. [John Gruber](https://daringfireball.net/projects/markdown/)
+published it in 2004, and Jekyll turns it into the HTML of your pages. Each
+example shows what you write, and then the result. The
+[Markdown Guide](https://www.markdownguide.org/basic-syntax/) explains the
+syntax in more depth.
 
-Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents. Created by [John Gruber](https://daringfireball.net/projects/markdown/) in 2004, Markdown is now one of the world’s most popular markup languages.
-
-<https://www.markdownguide.org/basic-syntax/>
-
-## Markdown cheatsheet
+## Text
 
 ```markdown
-Text can be **bold**, _italic_, or ~~strikethrough~~.
+Text can be **bold**, _italic_ or ~~strikethrough~~, and `code` keeps its symbols.
+
+A blank line starts a new paragraph.
 ```
 
+Text can be **bold**, _italic_ or ~~strikethrough~~, and `code` keeps its symbols.
 
-Text can be **bold**, _italic_, or ~~strikethrough~~.
+A blank line starts a new paragraph.
 
+You can also type emoji: 👍🏻⭐️🏆
+
+## Links
 
 ```markdown
-[Link to another page](./02-kramdown-cheat-sheet.html).
+[Open the kramdown cheatsheet](./02-kramdown-cheat-sheet)
+
+Angle brackets turn an address into a link: <https://www.markdownguide.org>, <hello@example.com>
 ```
 
-[Link to another page](./02-kramdown-cheat-sheet.html).
+[Open the kramdown cheatsheet](./02-kramdown-cheat-sheet)
+
+Angle brackets turn an address into a link: <https://www.markdownguide.org>, <hello@example.com>
+
+## Headings
+
+The page title is the level 1 heading, so start your sections at level 2 and
+do not skip levels.
 
 ```markdown
-There should be whitespace between this paragraph
-
-and this paragraph.
-```
-
-There should be whitespace between this paragraph
-
-and this paragraph.
-
-```markdown
-# Heading 1
-
 ## Heading 2
 
 ### Heading 3
@@ -57,293 +60,191 @@ and this paragraph.
 ###### Heading 6
 ```
 
-# Heading 1
-
 ## Heading 2
+{: .no_toc}
 
 ### Heading 3
+{: .no_toc}
 
 #### Heading 4
+{: .no_toc}
 
 ##### Heading 5
+{: .no_toc}
 
 ###### Heading 6
+{: .no_toc}
 
+## Quotes
 
 ```markdown
-> This is a blockquote following a heading.
+> This is a quote.
 >
-> When something is important enough, you do it even if the odds are not in your favor.
+> It can have several paragraphs.
 ```
 
-> This is a blockquote following a heading.
+> This is a quote.
 >
-> When something is important enough, you do it even if the odds are not in your favor.
+> It can have several paragraphs.
 
+## Code
 
-~~~ markdown
+Write the language after the opening backticks to color the code:
+
+````markdown
 ```js
-// Javascript code with syntax highlighting.
-var fun = function lang(l) {
-  dateformat.i18n = require('./lang/' + l)
-  return true;
-}
+// JavaScript
+const greet = (name) => `Hello, ${name}`;
 ```
 
 ```ruby
-# Ruby code with syntax highlighting
-GitHubPages::Dependencies.gems.each do |gem, version|
-  s.add_dependency(gem, "= #{version}")
-end
+# Ruby
+puts "Hello, Madrid"
 ```
 
 ```html
-<!--HTML code syntax highlighter-->
-<!DOCTYPE html>
-<html>
-<body>
-
+<!-- HTML -->
 <p>This is a paragraph.</p>
-<p>This is another paragraph.</p>
-
-</body>
-</html>
 ```
-~~~
+````
 
 ```js
-// Javascript code with syntax highlighting.
-var fun = function lang(l) {
-  dateformat.i18n = require('./lang/' + l)
-  return true;
-}
+// JavaScript
+const greet = (name) => `Hello, ${name}`;
 ```
 
 ```ruby
-# Ruby code with syntax highlighting
-GitHubPages::Dependencies.gems.each do |gem, version|
-  s.add_dependency(gem, "= #{version}")
-end
+# Ruby
+puts "Hello, Madrid"
 ```
 
 ```html
-<!--HTML code syntax highlighter-->
-<!DOCTYPE html>
-<html>
-<body>
-
+<!-- HTML -->
 <p>This is a paragraph.</p>
-<p>This is another paragraph.</p>
-
-</body>
-</html>
 ```
 
-```markdown
-* This is an unordered list.
-* This is an unordered list.
-* This is an unordered list.
-
-And a two-level ordered list:
-
-1.  This is an ordered list.
-2.  This is an ordered list.
-    * Unordered sub-list.
-    * Unordered sub-list. 
-12. Actual numbers don't matter, just that it's a number or not.
-4.  And another item.
-
-    You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.
-
-    # And a header
-    
-Unordered list can use asterisks:
-
-* Like this
-- Or minuses
-   -  Minus
-      1. One
-      2. Two
-         + Or pluses
-         
-And a task list:
-
-- [x] This is a complete item
-- [ ] This is an incomplete item
+A long line scrolls instead of wrapping:
 
 ```
-
-* This is an unordered list.
-* This is an unordered list.
-* This is an unordered list.
-
-And a two-level ordered list:
-
-1.  This is an ordered list.
-2.  This is an ordered list.
-    * Unordered sub-list.
-    * Unordered sub-list. 
-12. Actual numbers don't matter, just that it's a number or not.
-4.  And another item.
-
-    You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.
-
-    # And a header
-    
-Unordered list can use asterisks:
-
-* Like this
-- Or minuses
-   -  Minus
-      1. One
-      2. Two
-         + Or pluses
-
-And a task list:
-
-- [x] This is a complete item
-- [ ] This is an incomplete item
-
-```markdown
-
-Use an emoji here: 👍🏻⭐️🏆
-
+This line is long enough to show that code blocks do not wrap: they scroll horizontally when a line does not fit in the column, on phones and on wide screens alike.
 ```
 
-Use an emoji here: 👍🏻⭐️🏆
+## Lists
 
 ```markdown
-To quickly turn a URL or email address into a link, enclose it in angle brackets.
+* Unordered lists use asterisks,
+* minus or plus signs.
 
-<https://www.markdownguide.org>
-<fake@example.com>
+1. Ordered lists use numbers.
+2. Indent a list to nest it.
+    * Like this one.
+    * Or this one.
+7. The numbers you write do not matter, only that they are numbers.
 
+    Indent a paragraph to keep it in its item.
+
+A task list:
+
+- [x] This task is complete
+- [ ] This task is pending
 ```
 
-To quickly turn a URL or email address into a link, enclose it in angle brackets.
+* Unordered lists use asterisks,
+* minus or plus signs.
 
-<https://www.markdownguide.org>
-<fake@example.com>
+1. Ordered lists use numbers.
+2. Indent a list to nest it.
+    * Like this one.
+    * Or this one.
+7. The numbers you write do not matter, only that they are numbers.
+
+    Indent a paragraph to keep it in its item.
+
+A task list:
+
+- [x] This task is complete
+- [ ] This task is pending
+
+## Tables
+
+Colons in the second row align each column:
 
 ```markdown
-Here's a simple footnote,[^1] and here's a longer one.[^bignote]
+| Left | Center | Right |
+|:-----|:------:|------:|
+| Bread | Bakery | 1.20 |
+| Apples | Fruit stall | 2.50 |
+```
+
+| Left | Center | Right |
+|:-----|:------:|------:|
+| Bread | Bakery | 1.20 |
+| Apples | Fruit stall | 2.50 |
+
+## Footnotes
+
+```markdown
+Here is a short footnote,[^1] and here is a longer one.[^bignote]
 
 [^1]: This is the first footnote.
 
-[^bignote]: Here's one with multiple paragraphs and code.
+[^bignote]: This one has several paragraphs and code.
 
-    Indent paragraphs to include them in the footnote.
+    Indent paragraphs to keep them in the footnote.
 
     `{ my code }`
-
-    Add as many paragraphs as you like.
 ```
 
-Here's a simple footnote,[^1] and here's a longer one.[^bignote]
+Here is a short footnote,[^1] and here is a longer one.[^bignote]
 
 [^1]: This is the first footnote.
 
-[^bignote]: Here's one with multiple paragraphs and code.
+[^bignote]: This one has several paragraphs and code.
 
-    Indent paragraphs to include them in the footnote.
+    Indent paragraphs to keep them in the footnote.
 
     `{ my code }`
 
-    Add as many paragraphs as you like.
+The notes collect at the end of the page.
+
+## Horizontal rules
 
 ```markdown
-
-A table
-
-| **id** | **name** | **age** | **gender** |
-|:-------|:--------:|--------:|:----------:|
-| Left   | Center   | Right   | M          |
-| 2      | Oliver   | 25      | M          |
-| 3      | Shayna   | 18      | F          |
-| 4      | Fechin   | 18      | M          |
-
-```
-
-A table
-
-| **id** | **name** | **age** | **gender** |
-|:-------|:--------:|--------:|:----------:|
-| Left   | Center   | Right   | M          |
-| 2      | Oliver   | 25      | M          |
-| 3      | Shayna   | 18      | F          |
-| 4      | Fechin   | 18      | M          |
-
-
-```markdown
-There's a horizontal rule below this.
-
-* * *
-
-Another
+Three hyphens or asterisks, with blank lines around them, draw a rule.
 
 ---
 ```
 
-There's a horizontal rule below this.
-
-* * *
-
-Another
+Three hyphens or asterisks, with blank lines around them, draw a rule.
 
 ---
 
+## Images
+
+The text in brackets describes the image to people who cannot see it:
+
 ```markdown
-**Small image**
+![A black puppy looking up](https://picsum.photos/id/237/120/120.webp)
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120.webp)
-
-**Large image**
-
-![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400.webp)
+![A laptop on a desk](https://picsum.photos/id/180/800/400.webp)
 ```
 
+![A black puppy looking up](https://picsum.photos/id/237/120/120.webp){: loading="lazy" width="120" height="120"}
 
-**Small image**
+![A laptop on a desk](https://picsum.photos/id/180/800/400.webp){: loading="lazy" width="800" height="400"}
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/237/120/120.webp)
+To keep pages fast, see
+[Optimize your images](https://dieghernan.github.io/chulapa2/docs/optimize-images).
 
-**Large image**
+## HTML
 
-![Sample photo from Lorem Picsum](https://picsum.photos/id/180/800/400.webp)
-
-
-### Definition lists can be used with HTML syntax.
+Markdown accepts HTML for what it has no symbols for, such as keys:
 
 ```html
-<dl>
-<dt>Name</dt>
-<dd>Godzilla</dd>
-<dt>Born</dt>
-<dd>1952</dd>
-<dt>Birthplace</dt>
-<dd>Japan</dd>
-<dt>Color</dt>
-<dd>Green</dd>
-</dl>
+Press <kbd>Ctrl</kbd> + <kbd>K</kbd> to search.
 ```
 
-
-<dl>
-<dt>Name</dt>
-<dd>Godzilla</dd>
-<dt>Born</dt>
-<dd>1952</dd>
-<dt>Birthplace</dt>
-<dd>Japan</dd>
-<dt>Color</dt>
-<dd>Green</dd>
-</dl>
-
-
-
-```
-Long, single-line code blocks should not wrap. They should horizontally scroll if they are too long. This line should be long enough to demonstrate this.
-```
+Press <kbd>Ctrl</kbd> + <kbd>K</kbd> to search.
 
 ## Formulas
 

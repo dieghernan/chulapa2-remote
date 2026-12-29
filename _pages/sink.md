@@ -36,8 +36,8 @@ author:
     - url: https://x.com/example
       icon: bi bi-twitter-x
       label: X
-show_toc: true
 show_sidetoc: true
+h_max: 3
 mathjax: true
 mermaid: true
 permalink: /sink
@@ -66,6 +66,11 @@ series:
 
 {% include snippets/series-chapters.html %}
 
+This page shows the main components in use. Open
+[its source](https://github.com/dieghernan/chulapa2-remote/blob/main/_pages/sink.md)
+to copy one, or read [Add rich content](https://dieghernan.github.io/chulapa2/docs/rich-content)
+to learn how each works.
+
 ## The market
 
 The stalls open early, and [the shared tables](#the-tables) fill before noon.
@@ -74,8 +79,8 @@ The stalls open early, and [the shared tables](#the-tables) fill before noon.
 
 Visitors compare prices and stay for a second round.
 
-<figure>
-  <blockquote class="blockquote">
+<figure class="blockquote">
+  <blockquote>
     <p>The market is the heart of the square.</p>
   </blockquote>
   <figcaption class="blockquote-footer">A local vendor</figcaption>
@@ -98,6 +103,13 @@ Stalls at closing time, after the last round of the day.
 {: .caption}
 
 ## Callouts
+
+A class after a paragraph turns it into a callout:
+
+```markdown
+Review the opening hours before you go.
+{: .callout-note}
+```
 
 Review the [opening hours](#task-list-and-footnotes) before you go.
 {: .callout-note role="note" aria-label="Note"}
@@ -176,15 +188,22 @@ flowchart LR
 
 ## Document lists
 
+The three latest posts:
+
 {% include components/simplelist.html cacheddocs=site.posts cachedlimit=3 heading_level=3 %}
 
 ## Search box
+
+A search box for any page, such as the 404 page:
 
 {% include search/local.html %}
 
 ## Series navigation
 
-{% include snippets/series-chapters.html %}
+Pages in a series link to each other. This is the panel of the cheatsheets:
+
+{% assign series_example = site.cheatsheet | first %}
+{% include snippets/series-chapters.html series_page=series_example %}
 
 ## Media
 
@@ -216,7 +235,8 @@ A caption is a paragraph with the `caption` class. Select the image to open it f
 
 Galleries take a comma-separated list of image URLs in `external`, or the
 site's own images through `internal`. `gallery_alts` in the front matter
-describes each image, and `gallery_previews` names a lighter copy for the page.
+describes each image, and `gallery_previews` names a lighter copy to show in
+the page.
 
 ### External
 
@@ -249,8 +269,8 @@ describes each image, and `gallery_previews` names a lighter copy for the page.
 
 ## Map
 
-A Leaflet map, as in Chulapa's skin demo. Its tiles and markers keep
-Leaflet's square corners.
+A [Leaflet](https://leafletjs.com/) map of Madrid. Its script and styles load
+only on this page.
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
   integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">

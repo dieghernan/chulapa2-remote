@@ -7,8 +7,9 @@ tags: [demo, language]
 ---
 
 Este post fija `lang: es` en su front matter. La página se declara en
-español y la fecha de la cabecera usa los nombres de los meses en español,
-mientras el resto del sitio sigue en inglés.
+español y los textos del tema salen en español, como el buscador y los botones
+para compartir. La referencia de la cita, el menú y el resto del sitio siguen
+en inglés.
 
 ```yaml
 lang: es

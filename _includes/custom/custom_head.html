@@ -1,8 +1,10 @@
 {%- comment -%}
-  HTML added at the end of <head>, after the theme stylesheets. Write it
-  below this comment, such as:
-  - A favicon:
-    <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">
-  - The color of the browser's toolbar, to match your navbar:
-    <meta name="theme-color" content="#285d70">
-{%- endcomment -%}
+  HTML added at the end of <head>, after the theme stylesheets. Here, the
+  favicons, the web app manifest and the color of the browser's toolbar,
+  which matches the Expressive skin in light mode.
+{%- endcomment %}
+    <link rel="icon" href="{{ '/favicon.ico' | absolute_url }}" sizes="32x32">
+    <link rel="icon" href="{{ '/icon.svg' | absolute_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | absolute_url }}">
+    <link rel="manifest" href="{{ '/manifest.webmanifest' | absolute_url }}">
+    <meta name="theme-color" content="#fef7ff">

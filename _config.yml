@@ -102,7 +102,7 @@ search:
   show_attrib       :     # default[true]
   algolia_logo      :     # default[true] Check your plan before hiding it.
 
-# Posts on the blog page, blog/index.html.
+# Posts on each page of the blog, blog/index.html.
 paginate            :     4
 paginate_path       :     /blog/page:num/
 paginator_maxnum    :     3 # default[3] Most page numbers shown.
@@ -117,7 +117,7 @@ series:
   demos:
     label: Demos
     part_label: Demo
-    index_label: Explore our looks
+    index_label: All the demos
 
 # Fonts from https://fonts.google.com/. Use them with the font tokens in vars.
 google_fonts: []
@@ -181,7 +181,8 @@ comments:
     ratings         :     true
     floating_button :     true
     floating_button_position: bottom-left
-    lang            :     en # Blank follows the page language.
+    lang            :     # Blank follows the page language.
+    theme_styles    :     # default[true] false keeps the styles of your Disfora dashboard.
 
 # Algolia search reads an index that you build and publish yourself.
 # algolia-search.yml builds it with jekyll-algolia, which also reads the
@@ -260,6 +261,8 @@ defaults:
       type: cheatsheet
     values:
       header_type: hero
+      show_sidetoc: true
+      h_max: 3
       include_on_search: true
       show_sociallinks: true
       show_bottomnavs: true

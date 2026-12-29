@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: Archive
-excerpt: Every post, page and cheatsheet of the site.
+excerpt: Every post, by year, and the cheatsheets.
 permalink: /archive
 include_on_search: true
 include_undated: true

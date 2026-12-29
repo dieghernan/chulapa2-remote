@@ -18,8 +18,8 @@ author:
 > From [Wikipedia](https://en.wikipedia.org/wiki/Dean_Village)
 > {: .blockquote-footer }
 
-That was a blockquote with a footer added via kramdown. See [Bootstrap Typography](https://getbootstrap.com/docs/6.0/content/typography/#sources)
-to learn about the `.blockquote-footer` class.
+The source under the quote is a paragraph with the `blockquote-footer` class. See
+[Quotes with a source](https://dieghernan.github.io/chulapa2/docs/rich-content#quotes-with-a-source).
 
 ![Red sandstone buildings of Dean Village beside the Water of Leith](https://images.unsplash.com/photo-1565011231598-66c1ec39b72c?auto=compress&fm=webp&fit=crop&w=1200&q=80){: loading="lazy" width="1200" height="899"}
 

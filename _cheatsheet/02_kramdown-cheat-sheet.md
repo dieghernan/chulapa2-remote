@@ -1,9 +1,9 @@
 ---
 title: kramdown cheatsheet
-subtitle: Beyond Markdown
-excerpt: kramdown supercharges Markdown with some interesting features.
+subtitle: What kramdown adds to Markdown
+excerpt: Attributes, tables of contents, definition lists, abbreviations and other kramdown syntax, each with its result.
 categories: [tutorial]
-tags: [starter,syntax,kramdown]
+tags: [starter, syntax, kramdown]
 series:
   - id: cheatsheets
     order: 2
@@ -11,242 +11,191 @@ series:
 
 {% include snippets/series-chapters.html %}
 
-## What’s kramdown?
+kramdown is the Markdown processor that Jekyll uses. It reads the syntax in the
+[Markdown cheatsheet](./01-markdown-cheat-sheet) and adds more, such as classes
+and tables of contents. Its [quick reference](https://kramdown.gettalong.org/quickref.html)
+has more examples.
 
-**kramdown** supercharges Markdown with some interesting features.
+## Attributes
 
-**kramdown** is the default Jekyll Markdown processor. When creating your site with Jekyll, you can use the standard Markdown syntax plus some specific **kramdown** syntax. Jekyll renders your Markdown/**kramdown** into HTML.
-
-<https://kramdown.gettalong.org/quickref.html>
+Braces with a colon add a class, an ID or any other attribute. After a
+paragraph, they apply to all of it. Right after formatted text, only to that text:
 
 ```markdown
-The first paragraph.
+Check the opening hours before you go.
+{: #hours .callout-note}
 
-Another paragraph.
+This word is *red*{: .fg-danger}.
 
-This is a paragraph  
-which contains a hard line break.
+This is <span class="chulapa">chulapa2</span> in its typeface.
 
-First level header
-==================
-
-Second level header
--------------------
-
-# H1 header
-
-## H2 header
-
-### H3 header
-
-#### H4 header
-
-##### H5 header
-
-###### H6 header
-
+A [link](https://kramdown.gettalong.org "The kramdown website") can have a title.
 ```
 
-The first paragraph.
+Check the opening hours before you go.
+{: #hours .callout-note}
 
-Another paragraph.
+This word is *red*{: .fg-danger}.
+
+This is <span class="chulapa">chulapa2</span> in its typeface.
+
+A [link](https://kramdown.gettalong.org "The kramdown website") can have a title.
+
+## Line breaks
+
+Two spaces at the end of a line start a new one in the same paragraph:
+
+```markdown
+This is a paragraph  
+with a line break.
+```
 
 This is a paragraph  
-which contains a hard line break.
+with a line break.
 
-First level header
-==================
+## Table of contents
 
-Second level header
--------------------
+This list links to the sections of the page. kramdown replaces its only item:
 
-# H1 header
+```markdown
+* This text does not appear. Use 1. instead of * for a numbered list.
+{:toc}
+```
 
-## H2 header
+* This text does not appear. Use 1. instead of * for a numbered list.
+{:toc}
 
-### H3 header
-
-#### H4 header
-
-##### H5 header
-
-###### H6 header
-
-
-## Create a table of contents
-
-In your `_config.yml`, define the heading levels of the TOC:
+Set the heading levels it lists in `_config.yml`:
 
 ```yaml
 kramdown:
-  ...
   toc_levels: 2..6
-
 ```
 
-Exclude specific headings:
+To leave a heading out of every table of contents, add `no_toc` below it:
 
 ```markdown
-
-## This heading is excluded from the TOC.
-{:.no_toc}
-
+### This heading is not in the table of contents
+{: .no_toc}
 ```
 
-### This heading is excluded from the TOC.
-{:.no_toc}
+### This heading is not in the table of contents
+{: .no_toc}
 
-Add this to generate the table of contents:
+The "On this page" index comes from <span class="chulapa">chulapa2</span>, with
+`show_sidetoc: true`. See
+[Tables of contents](https://dieghernan.github.io/chulapa2/docs/front-matter#tables-of-contents).
+
+## Definition lists
 
 ```markdown
+Stall
+: A table where a vendor sells.
+: Also, a small shop in a market.
 
-* This line is needed, but won't appear. Replace '*' with '1' to create a numbered list.
-{:toc}
-
-
+Vendor
+: The person who sells.
 ```
 
-* This line is needed, but won't appear. Replace '*' with '1' to create a numbered list.
-{:toc}
+Stall
+: A table where a vendor sells.
+: Also, a small shop in a market.
 
+Vendor
+: The person who sells.
 
-```markdown
-> A sample blockquote.
->
-> >Nested blockquotes are
-> >also possible.
->
-> ## Headers work too
-> This is the outer quote again.
+## Tables with sections
 
-
-term
-: definition
-: another definition
-
-another term
-and another term
-: and a definition for the term
-```
-> A sample blockquote.
->
-> >Nested blockquotes are
-> >also possible.
->
-> ## Headers work too
-> This is the outer quote again.
-
-
-term
-: definition
-: another definition
-
-another term
-and another term
-: and a definition for the term
-
+A line of hyphens starts a new table body, and a line of equals signs starts
+the footer:
 
 ```markdown
-| Header1 | Header2 | Header3 |
-|:--------|:-------:|--------:|
-| cell1   | cell2   | cell3   |
-| cell4   | cell5   | cell6   |
+| Stall | Item | Price |
+|:------|:----:|------:|
+| Fruit | Apples | 2.50 |
+| Fruit | Pears | 2.80 |
 |----
-| cell1   | cell2   | cell3   |
-| cell4   | cell5   | cell6   |
+| Bakery | Bread | 1.20 |
 |=====
-| Foot1   | Foot2   | Foot3
-{: .table .table-sm .table-striped}
-
+| Total | | 6.50 |
+{: .table .table-sm}
 ```
 
-| Header1 | Header2 | Header3 |
-|:--------|:-------:|--------:|
-| cell1   | cell2   | cell3   |
-| cell4   | cell5   | cell6   |
+| Stall | Item | Price |
+|:------|:----:|------:|
+| Fruit | Apples | 2.50 |
+| Fruit | Pears | 2.80 |
 |----
-| cell1   | cell2   | cell3   |
-| cell4   | cell5   | cell6   |
+| Bakery | Bread | 1.20 |
 |=====
-| Foot1   | Foot2   | Foot3
-{: .table .table-sm .table-striped}
+| Total | | 6.50 |
+{: .table .table-sm}
 
+A table without attributes takes the theme's style. One with its own
+attributes keeps only the classes you write, so include `.table`.
+
+## Nested quotes
 
 ```markdown
-This is a paragraph
-{::comment}
-This is a comment which is
-completely ignored.
-{:/comment}
-... paragraph continues here.
-
-Extensions can also be used
-inline {::nomarkdown}**see**{:/}!
+> A quote.
+>
+> > Another quote inside it.
+>
+> The first quote continues.
 ```
 
-This is a paragraph
-{::comment}
-This is a comment which is
-completely ignored.
-{:/comment}
-... paragraph continues here.
+> A quote.
+>
+> > Another quote inside it.
+>
+> The first quote continues.
 
-Extensions can also be used
-inline {::nomarkdown}**see**{:/}!
+## Abbreviations
 
+Define an abbreviation once, and every use of it on the page shows its
+meaning on hover:
 
 ```markdown
-A [link](https://kramdown.gettalong.org "hp")
-to the homepage.
+Jekyll writes HTML pages.
 
-A simple note callout **check it out!**
-{: #myid .callout-note}
-
-This is a text with a
-footnote[^1].
-
-[^1]: And here is the definition.
-
-
-This is an HTML
-example.
-
-*[HTML]: Hyper Text Markup Language
-
-
-This is <span class="chulapa">chulapa2</span> in its typeface and *red*{: style="color: red"} text.
+*[HTML]: HyperText Markup Language
 ```
 
-A [link](https://kramdown.gettalong.org "hp")
-to the homepage.
+Jekyll writes HTML pages.
 
-A simple note callout **check it out!**
-{: #myid .callout-note}
+*[HTML]: HyperText Markup Language
 
-This is a text with a
-footnote[^1].
-
-[^1]: And here is the definition.
-
-
-This is an HTML
-example.
-
-*[HTML]: Hyper Text Markup Language
-
-This is <span class="chulapa">chulapa2</span> in its typeface and *red*{: style="color: red"} text.
+## Comments and raw text
 
 ```markdown
-<div markdown="1">This is the first part of a para,
-which is continued here.
--  List
--  List **bold**
+This sentence is visible.
+{::comment}
+This one stays in the source file.
+{:/comment}
+
+Here, {::nomarkdown}**the asterisks**{:/} are not formatting.
+```
+
+This sentence is visible.
+{::comment}
+This one stays in the source file.
+{:/comment}
+
+Here, {::nomarkdown}**the asterisks**{:/} are not formatting.
+
+## Markdown inside HTML
+
+kramdown does not read Markdown inside an HTML block unless it has
+`markdown="1"`:
+
+```html
+<div markdown="1">
+- A list
+- with **bold** text
 </div>
-
 ```
 
-<div markdown="1">This is the first part of a para,
-which is continued here.
--  List
--  List **bold**
+<div markdown="1">
+- A list
+- with **bold** text
 </div>

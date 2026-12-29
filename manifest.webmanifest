@@ -1,0 +1,14 @@
+{
+  "name": "chulapa2 remote",
+  "short_name": "chulapa2 remote",
+  "description": "A demo site that uses chulapa2 as a remote theme.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#fef7ff",
+  "theme_color": "#fef7ff",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "icon-maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
