@@ -23,7 +23,7 @@ Here's a useless table:
 
 How about a yummy crepe?
 
-![Crepes with strawberries, blueberries and cream on a white plate](https://images.unsplash.com/photo-1625624548901-1da0c5223322?auto=compress&fm=webp&fit=crop&w=800&q=80)
+![Crepes with strawberries, blueberries and cream on a white plate](https://images.unsplash.com/photo-1625624548901-1da0c5223322?auto=compress&fm=webp&fit=crop&w=800&q=80){: loading="lazy" width="800" height="533"}
 
 Here's a code chunk:
 

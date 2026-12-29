@@ -5,7 +5,7 @@ excerpt: One of the best-preserved elevated Roman aqueducts, and the symbol of S
 header_type: splash
 header_image: https://images.unsplash.com/photo-1723961712276-fd5789388403?auto=compress&fm=webp&fit=crop&w=1200&q=80
 header_image_alt: The Aqueduct of Segovia above a square with people walking
-image_small: https://images.unsplash.com/photo-1723961712276-fd5789388403?auto=compress&fm=webp&fit=crop&w=600&q=80
+image_small: https://images.unsplash.com/photo-1723961712276-fd5789388403?auto=compress&fm=webp&fit=crop&w=800&q=70
 categories: [picture]
 tags: [landscape, trips, downtown, project-links, wikipedia, image]
 project_links:

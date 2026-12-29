@@ -1,23 +1,25 @@
 ---
 header_image: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=1200&q=80
 header_image_alt: The iron and glass front of the Mercado de San Miguel in Madrid
-image_small: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=600&q=80
+image_small: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=800&q=70
 title: '<span class="chulapa">chulapa2</span> components sink'
 subtitle: 'The main <span class="chulapa">chulapa2</span> components on one page'
-excerpt: Callouts, code, math, diagrams, galleries, document lists and more, in one post.
+excerpt: Callouts, code, math, diagrams, galleries, document lists and more, on one page.
+layout: default
 header_type: post
 project_links:
   - label: 'Read the docs'
     url: https://dieghernan.github.io/chulapa2/docs
     icon: bi bi-book
-last_modified_at: 2026-11-20
-tags: [skin, current-theme, header-hero, image, demo, madrid]
-categories: [skins]
+date: 2020-12-31
+last_modified_at: 2026-12-29
+tags: [demo, image, bootstrap]
+categories: [demo]
 show_tags: true
+show_categories: true
+show_comments: true
+include_on_search: true
 show_breadcrumb: true
-breadcrumb_list:
-  - label: Demos
-    url: /
 show_date: true
 show_sociallinks: true
 show_author: true
@@ -25,7 +27,7 @@ citation: true
 author:
   name: Guest Author
   url: https://example.com/guest/
-  avatar: "https://github.com/octocat.png"
+  avatar: /assets/img/avatars/guest-author.webp
   location: Madrid
   links:
     - url: https://github.com/example
@@ -49,6 +51,13 @@ gallery_alts:
   /assets/img/kitchen-sink/dunes.webp: Illustrated dunes
   /assets/img/kitchen-sink/forest.webp: Illustrated green woodland
   /assets/img/kitchen-sink/harbor.webp: Illustrated harbor
+gallery_previews:
+  https://picsum.photos/id/1015/1200/800.webp: https://picsum.photos/id/1015/600/400.webp
+  https://picsum.photos/id/1016/800/1200.webp: https://picsum.photos/id/1016/400/600.webp
+  https://picsum.photos/id/1018/1200/800.webp: https://picsum.photos/id/1018/600/400.webp
+  https://picsum.photos/id/1019/800/1000.webp: https://picsum.photos/id/1019/400/500.webp
+  https://picsum.photos/id/1036/1200/800.webp: https://picsum.photos/id/1036/600/400.webp
+  https://picsum.photos/id/1039/800/1200.webp: https://picsum.photos/id/1039/400/600.webp
 series:
   - id: demos
     order: 1
@@ -79,11 +88,11 @@ Visitors compare prices and stay for a second round.
 > Then find a table outside.
 
 <figure class="figure">
-  <img class="figure-img img-fluid rounded" src="https://images.unsplash.com/photo-1609780447631-05b93e5a88ea?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80" width="800" height="500" alt="Crates of fruit stacked on a market stall">
+  <img class="figure-img img-fluid rounded" src="https://images.unsplash.com/photo-1609780447631-05b93e5a88ea?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80" width="800" height="500" loading="lazy" alt="Crates of fruit stacked on a market stall">
   <figcaption class="figure-caption">Stalls at opening time</figcaption>
 </figure>
 
-![Lit market stalls on a dark street](https://images.unsplash.com/photo-1549366970-6b64335a55cb?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80)
+![Lit market stalls on a dark street](https://images.unsplash.com/photo-1549366970-6b64335a55cb?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80){: loading="lazy" width="800" height="500"}
 
 Stalls at closing time, after the last round of the day.
 {: .caption}
@@ -186,23 +195,39 @@ flowchart LR
    upload_date="2019-07-27T12:44:00-07:00"
    duration="PT2M52S" %}
 
+```liquid
+{% raw %}{% include snippets/video.html provider="youtube" id="1hXYuWTWVww" name="Menorca - Isla Bonita" %}{% endraw %}
+```
+
 {% include snippets/spotify.html id="51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" %}
+
+```liquid
+{% raw %}{% include snippets/spotify.html id="51UMKmK4msZFxtUhOu06zs" title="Belief by John Mayer on Spotify" %}{% endraw %}
+```
 
 ## Images
 
-[![A road below green cliffs in the mist](https://picsum.photos/id/1018/1200/800.webp)](https://picsum.photos/id/1018/1200/800.webp){: data-photoswipe="image"}
+[![A road below green cliffs in the mist](https://picsum.photos/id/1018/1200/800.webp){: loading="lazy" width="1200" height="800"}](https://picsum.photos/id/1018/1200/800.webp){: data-photoswipe="image"}
 
 A caption is a paragraph with the `caption` class. Select the image to open it full screen.
 {: .caption}
 
 ## Galleries
 
+Galleries take a comma-separated list of image URLs in `external`, or the
+site's own images through `internal`. `gallery_alts` in the front matter
+describes each image, and `gallery_previews` names a lighter copy for the page.
+
 ### External
 
 {% assign externalgallery = "https://picsum.photos/id/1015/1200/800.webp,https://picsum.photos/id/1016/800/1200.webp,https://picsum.photos/id/1018/1200/800.webp,https://picsum.photos/id/1019/800/1000.webp,https://picsum.photos/id/1036/1200/800.webp,https://picsum.photos/id/1039/800/1200.webp" %}
 
 
-{% include snippets/masonry.html external=externalgallery image_alts=page.gallery_alts photoswipe=true %}
+{% include snippets/masonry.html external=externalgallery image_alts=page.gallery_alts image_previews=page.gallery_previews photoswipe=true %}
+
+```liquid
+{% raw %}{% include snippets/masonry.html external=externalgallery image_alts=page.gallery_alts image_previews=page.gallery_previews photoswipe=true %}{% endraw %}
+```
 
 ### Internal
 
@@ -213,6 +238,10 @@ A caption is a paragraph with the `caption` class. Select the image to open it f
 ### External
 
 {% include snippets/carousel.html external=externalgallery image_alts=page.gallery_alts label="Landscape photos" interval=4000 controls=true indicators=true %}
+
+```liquid
+{% raw %}{% include snippets/carousel.html external=externalgallery image_alts=page.gallery_alts label="Landscape photos" interval=4000 controls=true indicators=true %}{% endraw %}
+```
 
 ### Internal
 

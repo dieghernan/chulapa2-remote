@@ -4,8 +4,8 @@ subtitle: Bootstrap components with the current skin
 permalink: /current-skin
 date: 2026-12-29
 header_type: splash
-tags: [skin, bootstrap, current-theme, header-hero, image]
-categories: [skins]
+tags: [demo, image, bootstrap]
+categories: [demo]
 show_date         : true
 show_bottomnavs   : true
 show_sociallinks  : true

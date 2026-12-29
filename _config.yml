@@ -20,15 +20,15 @@ title_separator     :     # Joins the page and site names in the browser tab. De
 lang                :     en-US # The language you write in, e.g. es-ES
 
 author:
-  name              :     Octocat # Shown on posts and in the footer.
-  url               :     https://github.com/octocat # Your About page, or a profile URL.
-  avatar            :     https://github.com/octocat.png # A square image. Default: your GitHub avatar.
-  location          :     San Francisco
+  name              :     Vera Castizo # Shown on posts and in the footer.
+  url               :     https://example.com/ # Your About page, or a profile URL.
+  avatar            :     /assets/img/avatars/vera-castizo.webp # A square image. Default: your GitHub avatar.
+  location          :     Madrid
   x_handle          :     # X account for twitter:creator, with or without @.
   links:
-    - url: https://github.com/octocat # Or an email address.
-      icon: bi bi-github # An icon from https://icons.getbootstrap.com/
-      label: GitHub
+    - url: hello@example.com # An email address or a profile URL.
+      icon: bi bi-envelope # An icon from https://icons.getbootstrap.com/
+      label: Email
 
 # The look of your site. Browse the skins: https://dieghernan.github.io/chulapa2/skins
 # Skins, the Auto Themer and the tokens in vars: https://dieghernan.github.io/chulapa2/docs/theming
@@ -58,28 +58,26 @@ navbar:
   nav:
     - title: Blog
       url: /blog/
-    - title: Cheatsheets
-      url: /cheatsheets
-    - title: Extras
+    - title: Demos
       child:
-        - title: Tags
-          url: /tags
-        - title: Categories
-          url: /categories
-        - title: Archive
-          url: /archive
+        - title: Components
+          url: /sink
         - title: Current skin
           url: /current-skin
-        - title: Minimal header
-          url: /minimal-header
-        - title: Diagrams and photo viewers
-          url: /theme-22
-        - title: Metadata and video examples
-          url: /theme-options
+        - title: Landing page
+          url: /20190803_landing-page/
+        - title: Cheatsheets
+          url: /cheatsheets
+    - title: Explore
+      child:
+        - title: Archive
+          url: /archive
+        - title: Categories
+          url: /categories
+        - title: Tags
+          url: /tags
     - title: Docs
       url: https://dieghernan.github.io/chulapa2/docs
-    - title: Source code
-      url: https://github.com/dieghernan/chulapa2-remote
 
 footer:
   copyright         :     # default[© year and author] Accepts inline HTML.
@@ -87,12 +85,12 @@ footer:
     - label: This site on GitHub
       icon: bi bi-github # A Bootstrap Icons class.
       url: https://github.com/dieghernan/chulapa2-remote
-    - label: chulapa2 on GitHub
-      icon: bi bi-box-seam
-      url: https://github.com/dieghernan/chulapa2
-    - label: RSS
+    - label: chulapa2 documentation
+      icon: bi bi-book
+      url: https://dieghernan.github.io/chulapa2/docs
+    - label: Subscribe
       icon: bi bi-rss
-      url: /atom.xml
+      url: /subscribe/
 
 # Search. The search page is _pages/search.md. The navbar dialog also opens
 # with Ctrl+K or Cmd+K.
