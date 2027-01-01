@@ -4,7 +4,7 @@ excerpt: A former milling village beside the Water of Leith, in Edinburgh.
 header_type: hero
 header_image: https://images.unsplash.com/photo-1565011231598-66c1ec39b72c?auto=compress&fm=webp&fit=crop&w=1200&q=80
 header_image_alt: Red sandstone buildings of Dean Village beside the Water of Leith
-image_small: https://images.unsplash.com/photo-1565011231598-66c1ec39b72c?auto=compress&fm=webp&fit=crop&w=800&q=70
+image_small: https://images.unsplash.com/photo-1565011231598-66c1ec39b72c?auto=compress&fm=webp&fit=crop&w=700&q=65
 categories: [picture]
 tags: [landscape, trips, downtown, edinburgh, kramdown, bootstrap, wikipedia, demo, image]
 author:

@@ -1,7 +1,7 @@
 ---
 header_image: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=1200&q=80
 header_image_alt: The iron and glass front of the Mercado de San Miguel in Madrid
-image_small: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=800&q=70
+image_small: https://images.unsplash.com/photo-1664695407561-72d0d171e44e?auto=compress&fm=webp&fit=crop&w=700&q=65
 title: '<span class="chulapa">chulapa2</span> components sink'
 subtitle: 'The main <span class="chulapa">chulapa2</span> components on one page'
 excerpt: Callouts, code, math, diagrams, galleries, document lists and more, on one page.
