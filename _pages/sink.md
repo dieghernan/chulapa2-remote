@@ -226,7 +226,7 @@ Pages in a series link to each other. This is the panel of the cheatsheets:
 
 ## Images
 
-[![A road below green cliffs in the mist](https://picsum.photos/id/1018/1200/800.webp){: loading="lazy" width="1200" height="800"}](https://picsum.photos/id/1018/1200/800.webp){: data-photoswipe="image"}
+[![A road below green cliffs in the mist](https://picsum.photos/id/1018/1200/800.webp){: loading="lazy" width="1200" height="800" srcset="https://picsum.photos/id/1018/600/400.webp 600w, https://picsum.photos/id/1018/1200/800.webp 1200w" sizes="auto, 100vw"}](https://picsum.photos/id/1018/1200/800.webp){: data-photoswipe="image"}
 
 A caption is a paragraph with the `caption` class. Select the image to open it full screen.
 {: .caption}
@@ -257,10 +257,12 @@ the page.
 
 ### External
 
-{% include snippets/carousel.html external=externalgallery image_alts=page.gallery_alts label="Landscape photos" interval=4000 controls=true indicators=true %}
+The carousel reuses the gallery previews. Select a photo to open the original.
+
+{% include snippets/carousel.html external=externalgallery image_alts=page.gallery_alts image_previews=page.gallery_previews photoswipe=true label="Landscape photos" interval=4000 controls=true indicators=true %}
 
 ```liquid
-{% raw %}{% include snippets/carousel.html external=externalgallery image_alts=page.gallery_alts label="Landscape photos" interval=4000 controls=true indicators=true %}{% endraw %}
+{% raw %}{% include snippets/carousel.html external=externalgallery image_alts=page.gallery_alts image_previews=page.gallery_previews photoswipe=true label="Landscape photos" interval=4000 controls=true indicators=true %}{% endraw %}
 ```
 
 ### Internal
@@ -269,21 +271,43 @@ the page.
 
 ## Map
 
-A [Leaflet](https://leafletjs.com/) map of Madrid. Its script and styles load
-only on this page.
+A [Leaflet](https://leafletjs.com/) map of Madrid. The map loads as you
+approach this section.
 
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
-<div id="sink-leaflet-map" class="leaflet-container my-3" style="height: 22rem" role="region" aria-label="Leaflet map" hidden></div>
+<div id="sink-leaflet-map" class="leaflet-container my-3" style="height: 22rem" role="region" aria-label="Plaza Mayor, Madrid" hidden></div>
 <p><span id="sink-leaflet-status" role="status"></span><a href="https://www.openstreetmap.org/#map=13/40.4153/-3.7074">Open the map on OpenStreetMap</a></p>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+<template id="sink-leaflet-assets">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+</template>
 <script>
-  document.addEventListener("DOMContentLoaded", () => {
+  {
     const container = document.getElementById("sink-leaflet-map");
-    // Leaflet needs its stylesheet to position and clip the map tiles.
-    if (!window.L || getComputedStyle(container).overflowX !== "hidden") return;
+    const status = document.getElementById("sink-leaflet-status");
+    const observer = new IntersectionObserver(async (entries) => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      const assets = document.getElementById("sink-leaflet-assets").content;
+      try {
+        await Promise.all(Array.from(assets.children, asset => new Promise((resolve, reject) => {
+          const node = document.importNode(asset, true);
+          node.onload = resolve;
+          node.onerror = reject;
+          document.head.append(node);
+        })));
+        showMap(container, status);
+      } catch {
+        container.hidden = true;
+        status.textContent = "The interactive map could not be loaded. ";
+      }
+    }, { rootMargin: "600px" });
     container.hidden = false;
+    observer.observe(container);
+  }
+
+  function showMap(container, status) {
     const map = L.map(container, { scrollWheelZoom: false }).setView([40.4153, -3.7074], 13);
     const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
@@ -291,11 +315,11 @@ only on this page.
     let loadedTile = false;
     tiles.once("tileload", () => { loadedTile = true; });
     tiles.once("load", () => {
-      if (!loadedTile) document.getElementById("sink-leaflet-status").textContent = "Map imagery could not be loaded. ";
+      if (!loadedTile) status.textContent = "Map imagery could not be loaded. ";
     });
     tiles.addTo(map);
-    L.marker([40.4153, -3.7074]).addTo(map).bindPopup("Plaza Mayor").openPopup();
-  });
+    L.marker([40.4153, -3.7074], { alt: "Plaza Mayor" }).addTo(map).bindPopup("Plaza Mayor").openPopup();
+  }
 </script>
 
 {% include photo-credit.html id="market-header" %}
