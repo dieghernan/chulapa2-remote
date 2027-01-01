@@ -93,7 +93,7 @@ Visitors compare prices and stay for a second round.
 > Then find a table outside.
 
 <figure class="figure">
-  <img class="figure-img img-fluid rounded" src="https://images.unsplash.com/photo-1609780447631-05b93e5a88ea?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80" width="800" height="500" loading="lazy" alt="Crates of fruit stacked on a market stall">
+  <img class="img-fluid rounded" src="https://images.unsplash.com/photo-1609780447631-05b93e5a88ea?auto=compress&fm=webp&fit=crop&w=800&h=500&q=80" width="800" height="500" loading="lazy" alt="Crates of fruit stacked on a market stall">
   <figcaption class="figure-caption">Stalls at opening time</figcaption>
 </figure>
 

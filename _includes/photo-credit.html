@@ -1,5 +1,5 @@
 {%- assign photo_credit = site.data.photo_credits[include.id] -%}
-<p class="photo-credit mt-5 fst-italic fs-xs fg-secondary">
+<p class="mt-5 fst-italic fs-xs fg-secondary">
   {{ photo_credit.subject | default: 'Header photo' | escape }} by
   {% for author in photo_credit.authors -%}
     {%- unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless -%}

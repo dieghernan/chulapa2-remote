@@ -221,12 +221,15 @@ Three hyphens or asterisks, with blank lines around them, draw a rule.
 
 ## Images
 
-The text in brackets describes the image to people who cannot see it:
+The text in brackets describes the image to people who cannot see it.
+Use kramdown attributes to give the browser the image's width and height
+in pixels so it can reserve space before the image loads. Use `loading="lazy"`
+for images well below the first screen.
 
 ```markdown
-![A black puppy looking up](https://picsum.photos/id/237/120/120.webp)
+![A black puppy looking up](https://picsum.photos/id/237/120/120.webp){: loading="lazy" width="120" height="120"}
 
-![A laptop on a desk](https://picsum.photos/id/180/800/400.webp)
+![A laptop on a desk](https://picsum.photos/id/180/800/400.webp){: loading="lazy" width="800" height="400"}
 ```
 
 ![A black puppy looking up](https://picsum.photos/id/237/120/120.webp){: loading="lazy" width="120" height="120"}
